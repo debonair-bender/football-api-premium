@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-11-29T06:24:15.956939+00:00",
+  "updatedAt": "2026-11-29T20:08:12.596333+00:00",
   "matches": [
     {
       "id": "186094",
@@ -1764,9 +1764,9 @@
       "awayTeam": "Fiorentina",
       "stadium": "Stadio Friuli",
       "city": "Udine",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401875031"
     },
     {
@@ -1779,9 +1779,9 @@
       "awayTeam": "Napoli",
       "stadium": "Mapei Stadium",
       "city": "Reggio Emilia",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401874992"
     },
     {
@@ -1794,9 +1794,9 @@
       "awayTeam": "Monza",
       "stadium": "Olimpico",
       "city": "Roma",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 4,
+      "awayScore": 0,
       "espnId": "401874769"
     },
     {
@@ -1809,9 +1809,9 @@
       "awayTeam": "Juventus",
       "stadium": "Giuseppe Sinigaglia",
       "city": "Como",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401874994"
     },
     {

@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-11-29T06:24:16.606415+00:00",
+  "updatedAt": "2026-11-29T20:08:13.590726+00:00",
   "matches": [
     {
       "id": "202519",
@@ -1928,9 +1928,9 @@
       "awayTeam": "Padova",
       "stadium": "Alberto Braglia",
       "city": "Modena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 0,
       "espnId": "401899523"
     },
     {
@@ -1943,9 +1943,9 @@
       "awayTeam": "Mantova",
       "stadium": "Stadio Druso",
       "city": "Bolzano",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 2,
       "espnId": "401899520"
     },
     {
@@ -1958,9 +1958,9 @@
       "awayTeam": "Cremonese",
       "stadium": "Stadio Luigi Ferraris",
       "city": "Genova",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 2,
       "espnId": "401899521"
     },
     {
@@ -1973,9 +1973,9 @@
       "awayTeam": "Pisa",
       "stadium": "Stadio Città di Arezzo",
       "city": "Arezzo",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899529"
     },
     {

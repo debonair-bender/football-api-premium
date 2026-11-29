@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-11-29T13:25:38.402467Z",
+  "generatedAt": "2026-11-29T20:08:14.276031Z",
   "sources": {
-    "calendarUpdatedAt": "2026-11-29T06:24:16.606415+00:00",
+    "calendarUpdatedAt": "2026-11-29T20:08:13.590726+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -1917,9 +1917,9 @@
       "kickoffUtc": "2026-11-29T14:00:00Z",
       "round": 14,
       "venue": "Alberto Braglia",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": []
     },
@@ -1931,9 +1931,9 @@
       "kickoffUtc": "2026-11-29T14:00:00Z",
       "round": 14,
       "venue": "Stadio Druso",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": []
     },
@@ -1945,9 +1945,9 @@
       "kickoffUtc": "2026-11-29T16:15:00Z",
       "round": 14,
       "venue": "Stadio Luigi Ferraris",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": []
     },
@@ -1959,9 +1959,9 @@
       "kickoffUtc": "2026-11-29T18:30:00Z",
       "round": 14,
       "venue": "Stadio Città di Arezzo",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 1,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": []
     },
