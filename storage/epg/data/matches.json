@@ -1,129 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T22:48:49.729299Z",
+  "updatedAt": "2026-11-29T03:45:43.033787Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
-    {
-      "fixtureId": "serie-a:186220",
-      "calendarId": "186220",
-      "competition": "serie-a",
-      "homeTeam": "Frosinone",
-      "awayTeam": "Parma",
-      "kickoffUtc": "2026-11-28T14:00:00Z",
-      "broadcasts": [
-        {
-          "programmeId": "64fc9f6e9d86e63fb20fe3ec",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-11-28T13:45:00Z",
-          "endUtc": "2026-11-28T16:00:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        }
-      ]
-    },
-    {
-      "fixtureId": "serie-b:202641",
-      "calendarId": "202641",
-      "competition": "serie-b",
-      "homeTeam": "Ascoli",
-      "awayTeam": "Virtus Entella",
-      "kickoffUtc": "2026-11-28T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202642",
-      "calendarId": "202642",
-      "competition": "serie-b",
-      "homeTeam": "Empoli",
-      "awayTeam": "Hellas Verona",
-      "kickoffUtc": "2026-11-28T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202647",
-      "calendarId": "202647",
-      "competition": "serie-b",
-      "homeTeam": "Carrarese",
-      "awayTeam": "Juve Stabia",
-      "kickoffUtc": "2026-11-28T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202648",
-      "calendarId": "202648",
-      "competition": "serie-b",
-      "homeTeam": "Vicenza Virtus",
-      "awayTeam": "Cesena",
-      "kickoffUtc": "2026-11-28T16:15:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-a:186218",
-      "calendarId": "186218",
-      "competition": "serie-a",
-      "homeTeam": "Torino",
-      "awayTeam": "Lazio",
-      "kickoffUtc": "2026-11-28T17:00:00Z",
-      "broadcasts": [
-        {
-          "programmeId": "8129622d6115a3e541113149",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-11-28T16:00:00Z",
-          "endUtc": "2026-11-28T19:52:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        }
-      ]
-    },
-    {
-      "fixtureId": "serie-b:202643",
-      "calendarId": "202643",
-      "competition": "serie-b",
-      "homeTeam": "Palermo",
-      "awayTeam": "Benevento",
-      "kickoffUtc": "2026-11-28T18:30:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-a:186219",
-      "calendarId": "186219",
-      "competition": "serie-a",
-      "homeTeam": "Inter",
-      "awayTeam": "Genoa",
-      "kickoffUtc": "2026-11-28T19:45:00Z",
-      "broadcasts": [
-        {
-          "programmeId": "2c979fec438dc655150803a5",
-          "channelId": "SkySport251.it",
-          "startUtc": "2026-11-28T19:00:00Z",
-          "endUtc": "2026-11-28T23:30:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        },
-        {
-          "programmeId": "bb3e1d654f4e5d2388b7c894",
-          "channelId": "SkySport4K.it",
-          "startUtc": "2026-11-28T19:40:00Z",
-          "endUtc": "2026-11-28T21:45:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        },
-        {
-          "programmeId": "5987b12dc9ba2b24560ec203",
-          "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-11-28T19:40:00Z",
-          "endUtc": "2026-11-28T21:45:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        }
-      ]
-    },
     {
       "fixtureId": "serie-a:186216",
       "calendarId": "186216",
@@ -408,6 +288,87 @@
       "homeTeam": "Mantova",
       "awayTeam": "Ascoli",
       "kickoffUtc": "2026-12-05T14:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186224",
+      "calendarId": "186224",
+      "competition": "serie-a",
+      "homeTeam": "Lazio",
+      "awayTeam": "Atalanta",
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186225",
+      "calendarId": "186225",
+      "competition": "serie-a",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Parma",
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186226",
+      "calendarId": "186226",
+      "competition": "serie-a",
+      "homeTeam": "Napoli",
+      "awayTeam": "Lecce",
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186227",
+      "calendarId": "186227",
+      "competition": "serie-a",
+      "homeTeam": "Genoa",
+      "awayTeam": "Torino",
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186228",
+      "calendarId": "186228",
+      "competition": "serie-a",
+      "homeTeam": "Juventus",
+      "awayTeam": "Udinese",
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186230",
+      "calendarId": "186230",
+      "competition": "serie-a",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Cagliari",
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186231",
+      "calendarId": "186231",
+      "competition": "serie-a",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Inter",
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186232",
+      "calendarId": "186232",
+      "competition": "serie-a",
+      "homeTeam": "Venezia",
+      "awayTeam": "Sassuolo",
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186233",
+      "calendarId": "186233",
+      "competition": "serie-a",
+      "homeTeam": "Monza",
+      "awayTeam": "Como",
+      "kickoffUtc": "2026-12-06T17:30:00Z",
       "broadcasts": []
     }
   ]
