@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-11-28T19:42:43.977756+00:00",
+  "updatedAt": "2026-11-29T06:24:15.956939+00:00",
   "matches": [
     {
       "id": "186094",
@@ -1749,9 +1749,9 @@
       "awayTeam": "Genoa",
       "stadium": "San Siro",
       "city": "Milano",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 4,
+      "awayScore": 0,
       "espnId": "401874977"
     },
     {
@@ -1860,6 +1860,51 @@
       "espnId": "401874984"
     },
     {
+      "id": "186233",
+      "timestamp": 1796479200,
+      "date": "2026-12-05",
+      "time": "14:00",
+      "round": 14,
+      "homeTeam": "Monza",
+      "awayTeam": "Como",
+      "stadium": "U-Power Stadium",
+      "city": "Monza",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401874975"
+    },
+    {
+      "id": "186231",
+      "timestamp": 1796490000,
+      "date": "2026-12-05",
+      "time": "17:00",
+      "round": 14,
+      "homeTeam": "Frosinone",
+      "awayTeam": "Inter",
+      "stadium": "Stadio Benito Stirpe",
+      "city": "Frosinone",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401875023"
+    },
+    {
+      "id": "186226",
+      "timestamp": 1796499900,
+      "date": "2026-12-05",
+      "time": "19:45",
+      "round": 14,
+      "homeTeam": "Napoli",
+      "awayTeam": "Lecce",
+      "stadium": "Stadio Diego Armando Maradona",
+      "city": "Napoli",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401874788"
+    },
+    {
       "id": "186224",
       "timestamp": 1796578200,
       "date": "2026-12-06",
@@ -1883,20 +1928,6 @@
       "awayTeam": "Parma",
       "stadium": "",
       "city": "MILAN",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "186226",
-      "timestamp": 1796578200,
-      "date": "2026-12-06",
-      "time": "17:30",
-      "round": 14,
-      "homeTeam": "Napoli",
-      "awayTeam": "Lecce",
-      "stadium": "STADIO DIEGO ARMANDO MARADONA",
-      "city": "NAPLES",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null
@@ -1944,20 +1975,6 @@
       "awayScore": null
     },
     {
-      "id": "186231",
-      "timestamp": 1796578200,
-      "date": "2026-12-06",
-      "time": "17:30",
-      "round": 14,
-      "homeTeam": "Frosinone",
-      "awayTeam": "Inter",
-      "stadium": "STADIO BENITO STIRPE",
-      "city": "FROSINONE",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "186232",
       "timestamp": 1796578200,
       "date": "2026-12-06",
@@ -1967,20 +1984,6 @@
       "awayTeam": "Sassuolo",
       "stadium": "STADIO PIERLUIGI PENZO",
       "city": "VENICE",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "186233",
-      "timestamp": 1796578200,
-      "date": "2026-12-06",
-      "time": "17:30",
-      "round": 14,
-      "homeTeam": "Monza",
-      "awayTeam": "Como",
-      "stadium": "",
-      "city": "MONZA",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null
