@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-11-30T07:04:33.460355Z",
+  "generatedAt": "2026-11-30T15:29:18.090848Z",
   "sources": {
     "calendarUpdatedAt": "2026-11-30T07:04:32.138408+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
     ],
-    "epgUpdatedAt": "2026-11-30T03:28:09.341287Z",
+    "epgUpdatedAt": "2026-11-30T15:29:15.902497Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -2005,7 +2005,22 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "9420da52f06c85b4e46f0d36",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-06T11:30:00Z",
+          "endUtc": "2026-12-06T12:05:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - ZONA DAZN",
+          "channelAliases": [
+            "Zona DAZN",
+            "Zona DAZN 1"
+          ]
+        }
+      ]
     },
     {
       "id": "serie-a:2026-2027:186224",
@@ -2019,7 +2034,22 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "1517d15f0aea2b9e616aca03",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-06T14:00:00Z",
+          "endUtc": "2026-12-06T15:40:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - ZONA DAZN",
+          "channelAliases": [
+            "Zona DAZN",
+            "Zona DAZN 1"
+          ]
+        }
+      ]
     },
     {
       "id": "serie-a:2026-2027:186228",
@@ -2033,7 +2063,35 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "621a939f8e9ed91a49b328ee",
+          "channelId": "SkySport4K.it",
+          "startUtc": "2026-12-06T17:00:00Z",
+          "endUtc": "2026-12-06T19:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 4K",
+          "channelAliases": [
+            "Sky Sport 4K"
+          ]
+        },
+        {
+          "programmeId": "a74a335cc2ca0ea617f2a314",
+          "channelId": "SkySportCalcio.it",
+          "startUtc": "2026-12-06T17:00:00Z",
+          "endUtc": "2026-12-06T19:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport Calcio",
+          "channelAliases": [
+            "Sky Sport Calcio",
+            "Sky Calcio"
+          ]
+        }
+      ]
     },
     {
       "id": "serie-a:2026-2027:186230",
@@ -2075,7 +2133,22 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "6f4530baba63470d738e900d",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-06T19:45:00Z",
+          "endUtc": "2026-12-06T20:20:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - ZONA DAZN",
+          "channelAliases": [
+            "Zona DAZN",
+            "Zona DAZN 1"
+          ]
+        }
+      ]
     },
     {
       "id": "serie-a:2026-2027:186234",
