@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-11-30T07:04:32.138408+00:00",
+  "updatedAt": "2026-12-01T01:27:42.545626+00:00",
   "matches": [
     {
       "id": "186094",
@@ -1824,9 +1824,9 @@
       "awayTeam": "Atalanta",
       "stadium": "Via Del Mare",
       "city": "Lecce",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 2,
       "espnId": "401875095"
     },
     {
@@ -1839,9 +1839,9 @@
       "awayTeam": "AC Milan",
       "stadium": "Unipol Domus",
       "city": "Cagliari",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401875019"
     },
     {
@@ -1950,34 +1950,6 @@
       "espnId": "401875006"
     },
     {
-      "id": "186230",
-      "timestamp": 1796578200,
-      "date": "2026-12-06",
-      "time": "17:30",
-      "round": 14,
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Cagliari",
-      "stadium": "STADIO ARTEMIO FRANCHI",
-      "city": "FLORENCE",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "186232",
-      "timestamp": 1796578200,
-      "date": "2026-12-06",
-      "time": "17:30",
-      "round": 14,
-      "homeTeam": "Venezia",
-      "awayTeam": "Sassuolo",
-      "stadium": "STADIO PIERLUIGI PENZO",
-      "city": "VENICE",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "186225",
       "timestamp": 1796586300,
       "date": "2026-12-06",
@@ -1991,6 +1963,36 @@
       "homeScore": null,
       "awayScore": null,
       "espnId": "401874995"
+    },
+    {
+      "id": "186232",
+      "timestamp": 1796664600,
+      "date": "2026-12-07",
+      "time": "17:30",
+      "round": 14,
+      "homeTeam": "Venezia",
+      "awayTeam": "Sassuolo",
+      "stadium": "Stadio Pier Luigi Penzo",
+      "city": "Venezia",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401875011"
+    },
+    {
+      "id": "186230",
+      "timestamp": 1796672700,
+      "date": "2026-12-07",
+      "time": "19:45",
+      "round": 14,
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Cagliari",
+      "stadium": "Stadio Artemio Franchi",
+      "city": "Firenze",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401875107"
     },
     {
       "id": "186234",

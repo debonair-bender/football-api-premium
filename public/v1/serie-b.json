@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-11-30T15:29:18.090848Z",
+  "generatedAt": "2026-12-01T01:27:46.218836Z",
   "sources": {
-    "calendarUpdatedAt": "2026-11-30T07:04:32.816481+00:00",
+    "calendarUpdatedAt": "2026-12-01T01:27:44.666540+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -1973,9 +1973,9 @@
       "kickoffUtc": "2026-11-30T19:30:00Z",
       "round": 14,
       "venue": "Stadio Nicola Ceravolo",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": []
     },
