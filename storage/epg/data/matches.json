@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T06:54:32.851076Z",
+  "updatedAt": "2026-12-02T04:31:07.305596Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -271,7 +271,17 @@
       "homeTeam": "Venezia",
       "awayTeam": "Sassuolo",
       "kickoffUtc": "2026-12-07T17:30:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "d3fe81bc450ddd79abba1ac8",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-07T17:30:00Z",
+          "endUtc": "2026-12-07T19:40:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "serie-a:186230",
@@ -280,15 +290,34 @@
       "homeTeam": "Fiorentina",
       "awayTeam": "Cagliari",
       "kickoffUtc": "2026-12-07T19:45:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "f1f90cdbef221d98339b793c",
+          "channelId": "SkySport4K.it",
+          "startUtc": "2026-12-07T19:45:00Z",
+          "endUtc": "2026-12-07T21:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
+        {
+          "programmeId": "64234e5cc7c1b08f94c1a0ae",
+          "channelId": "SkySportCalcio.it",
+          "startUtc": "2026-12-07T19:45:00Z",
+          "endUtc": "2026-12-07T21:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
-      "fixtureId": "serie-b:202660",
-      "calendarId": "202660",
+      "fixtureId": "serie-b:202662",
+      "calendarId": "202662",
       "competition": "serie-b",
-      "homeTeam": "Sampdoria",
-      "awayTeam": "Modena",
-      "kickoffUtc": "2026-12-08T14:00:00Z",
+      "homeTeam": "Benevento",
+      "awayTeam": "Padova",
+      "kickoffUtc": "2026-12-08T11:30:00Z",
       "broadcasts": []
     },
     {
@@ -297,24 +326,6 @@
       "competition": "serie-b",
       "homeTeam": "Hellas Verona",
       "awayTeam": "Avellino",
-      "kickoffUtc": "2026-12-08T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202662",
-      "calendarId": "202662",
-      "competition": "serie-b",
-      "homeTeam": "Benevento",
-      "awayTeam": "Padova",
-      "kickoffUtc": "2026-12-08T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202663",
-      "calendarId": "202663",
-      "competition": "serie-b",
-      "homeTeam": "Ascoli",
-      "awayTeam": "Juve Stabia",
       "kickoffUtc": "2026-12-08T14:00:00Z",
       "broadcasts": []
     },
@@ -373,6 +384,15 @@
       "broadcasts": []
     },
     {
+      "fixtureId": "serie-b:202663",
+      "calendarId": "202663",
+      "competition": "serie-b",
+      "homeTeam": "Ascoli",
+      "awayTeam": "Juve Stabia",
+      "kickoffUtc": "2026-12-08T16:15:00Z",
+      "broadcasts": []
+    },
+    {
       "fixtureId": "champions-league:208430",
       "calendarId": "208430",
       "competition": "champions-league",
@@ -388,6 +408,15 @@
       "homeTeam": "Viking",
       "awayTeam": "Feyenoord",
       "kickoffUtc": "2026-12-08T17:45:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-b:202660",
+      "calendarId": "202660",
+      "competition": "serie-b",
+      "homeTeam": "Sampdoria",
+      "awayTeam": "Modena",
+      "kickoffUtc": "2026-12-08T18:30:00Z",
       "broadcasts": []
     },
     {
@@ -451,6 +480,87 @@
       "homeTeam": "AEK Athens FC",
       "awayTeam": "Galatasaray",
       "kickoffUtc": "2026-12-08T20:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "champions-league:208438",
+      "calendarId": "208438",
+      "competition": "champions-league",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Como",
+      "kickoffUtc": "2026-12-09T17:45:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "champions-league:208466",
+      "calendarId": "208466",
+      "competition": "champions-league",
+      "homeTeam": "Slovan Bratislava",
+      "awayTeam": "Shakhtar Donetsk",
+      "kickoffUtc": "2026-12-09T17:45:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "champions-league:208344",
+      "calendarId": "208344",
+      "competition": "champions-league",
+      "homeTeam": "Liverpool",
+      "awayTeam": "FC Porto",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "champions-league:208349",
+      "calendarId": "208349",
+      "competition": "champions-league",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Real Madrid",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "champions-league:208369",
+      "calendarId": "208369",
+      "competition": "champions-league",
+      "homeTeam": "Lens",
+      "awayTeam": "Bodo/Glimt",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "champions-league:208375",
+      "calendarId": "208375",
+      "competition": "champions-league",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Inter",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "champions-league:208379",
+      "calendarId": "208379",
+      "competition": "champions-league",
+      "homeTeam": "VfB Stuttgart",
+      "awayTeam": "Lille",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "champions-league:208388",
+      "calendarId": "208388",
+      "competition": "champions-league",
+      "homeTeam": "PSV Eindhoven",
+      "awayTeam": "Atletico Madrid",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "champions-league:208477",
+      "calendarId": "208477",
+      "competition": "champions-league",
+      "homeTeam": "Lask Linz",
+      "awayTeam": "Fenerbahçe",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
       "broadcasts": []
     }
   ]
