@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-01T01:27:44.666540+00:00",
+  "updatedAt": "2026-12-02T01:40:37.896654+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2144,18 +2144,19 @@
       "espnId": "401899510"
     },
     {
-      "id": "202660",
-      "timestamp": 1796738400,
+      "id": "202662",
+      "timestamp": 1796729400,
       "date": "2026-12-08",
-      "time": "14:00",
+      "time": "11:30",
       "round": 16,
-      "homeTeam": "Sampdoria",
-      "awayTeam": "Modena",
-      "stadium": "STADIO LUIGI FERRARIS",
-      "city": "GENOA",
-      "status": "DA GIOCARE",
+      "homeTeam": "Benevento",
+      "awayTeam": "Padova",
+      "stadium": "Stadio Ciro Vigorito",
+      "city": "Benevento",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899507"
     },
     {
       "id": "202661",
@@ -2167,34 +2168,6 @@
       "awayTeam": "Avellino",
       "stadium": "",
       "city": "VERONA",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "202662",
-      "timestamp": 1796738400,
-      "date": "2026-12-08",
-      "time": "14:00",
-      "round": 16,
-      "homeTeam": "Benevento",
-      "awayTeam": "Padova",
-      "stadium": "STADIO CIRO VIGORITO",
-      "city": "BENEVENTO",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "202663",
-      "timestamp": 1796738400,
-      "date": "2026-12-08",
-      "time": "14:00",
-      "round": 16,
-      "homeTeam": "Ascoli",
-      "awayTeam": "Juve Stabia",
-      "stadium": "STADIO CINO E LILLO DEL DUCA",
-      "city": "ASCOLI PICENO",
       "status": "DA GIOCARE",
       "homeScore": null,
       "awayScore": null
@@ -2249,11 +2222,12 @@
       "round": 16,
       "homeTeam": "Carrarese",
       "awayTeam": "Pisa",
-      "stadium": "STADIO DEI MARMI",
-      "city": "CARRARA",
-      "status": "DA GIOCARE",
+      "stadium": "Dei Marmi",
+      "city": "Carrara",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899506"
     },
     {
       "id": "202668",
@@ -2263,11 +2237,12 @@
       "round": 16,
       "homeTeam": "Vicenza Virtus",
       "awayTeam": "Mantova",
-      "stadium": "STADIO ROMEO MENTI",
-      "city": "VICENZA",
-      "status": "DA GIOCARE",
+      "stadium": "Romeo Menti di Vicenza",
+      "city": "Vicenza",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899502"
     },
     {
       "id": "202669",
@@ -2282,6 +2257,36 @@
       "status": "DA GIOCARE",
       "homeScore": null,
       "awayScore": null
+    },
+    {
+      "id": "202663",
+      "timestamp": 1796746500,
+      "date": "2026-12-08",
+      "time": "16:15",
+      "round": 16,
+      "homeTeam": "Ascoli",
+      "awayTeam": "Juve Stabia",
+      "stadium": "Stadio Cino e Lillo Del Duca",
+      "city": "Ascoli Piceno",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899508"
+    },
+    {
+      "id": "202660",
+      "timestamp": 1796754600,
+      "date": "2026-12-08",
+      "time": "18:30",
+      "round": 16,
+      "homeTeam": "Sampdoria",
+      "awayTeam": "Modena",
+      "stadium": "Stadio Luigi Ferraris",
+      "city": "Genova",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899500"
     },
     {
       "id": "202670",

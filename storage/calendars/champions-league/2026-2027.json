@@ -2,7 +2,7 @@
   "competition": "UEFA Champions League",
   "season": "2026/2027",
   "total": 234,
-  "updatedAt": "2026-11-26T07:29:57.888098+00:00",
+  "updatedAt": "2026-12-02T01:40:39.815168+00:00",
   "matches": [
     {
       "id": "198857",
@@ -2550,11 +2550,12 @@
       "round": 6,
       "homeTeam": "Villarreal",
       "awayTeam": "Sabah FA",
-      "stadium": "ESTADIO DE LA CERAMICA",
-      "city": "VILLARREAL",
-      "status": "TO BE PLAYED",
+      "stadium": "Estadio de la Cerámica",
+      "city": "Villarreal",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915372"
     },
     {
       "id": "208469",
@@ -2564,11 +2565,12 @@
       "round": 6,
       "homeTeam": "Viking",
       "awayTeam": "Feyenoord",
-      "stadium": "LYSE ARENA",
-      "city": "STAVANGER",
-      "status": "TO BE PLAYED",
+      "stadium": "Viking Stadion",
+      "city": "Stavanger",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915290"
     },
     {
       "id": "208340",
@@ -2578,11 +2580,12 @@
       "round": 6,
       "homeTeam": "Manchester United",
       "awayTeam": "RB Leipzig",
-      "stadium": "OLD TRAFFORD",
-      "city": "MANCHESTER",
-      "status": "TO BE PLAYED",
+      "stadium": "Old Trafford",
+      "city": "Manchester",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915371"
     },
     {
       "id": "208355",
@@ -2592,11 +2595,12 @@
       "round": 6,
       "homeTeam": "Aston Villa",
       "awayTeam": "Paris Saint Germain",
-      "stadium": "VILLA PARK",
-      "city": "BIRMINGHAM",
-      "status": "TO BE PLAYED",
+      "stadium": "Villa Park",
+      "city": "Birmingham",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915286"
     },
     {
       "id": "208374",
@@ -2606,11 +2610,12 @@
       "round": 6,
       "homeTeam": "Bayern München",
       "awayTeam": "Slavia Praha",
-      "stadium": "ALLIANZ ARENA",
-      "city": "MUNICH",
-      "status": "TO BE PLAYED",
+      "stadium": "Allianz Arena",
+      "city": "München",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915284"
     },
     {
       "id": "208409",
@@ -2620,11 +2625,12 @@
       "round": 6,
       "homeTeam": "Napoli",
       "awayTeam": "Club Brugge KV",
-      "stadium": "STADIO DIEGO ARMANDO MARADONA",
-      "city": "NAPLES",
-      "status": "TO BE PLAYED",
+      "stadium": "Stadio Diego Armando Maradona",
+      "city": "Napoli",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915287"
     },
     {
       "id": "208412",
@@ -2634,11 +2640,12 @@
       "round": 6,
       "homeTeam": "AS Roma",
       "awayTeam": "Sporting CP",
-      "stadium": "STADIO OLIMPICO",
-      "city": "ROME",
-      "status": "TO BE PLAYED",
+      "stadium": "Olimpico",
+      "city": "Roma",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915288"
     },
     {
       "id": "208419",
@@ -2648,11 +2655,12 @@
       "round": 6,
       "homeTeam": "Barcelona",
       "awayTeam": "Manchester City",
-      "stadium": "CAMP NOU",
-      "city": "BARCELONA",
-      "status": "TO BE PLAYED",
+      "stadium": "Spotify Camp Nou",
+      "city": "Barcelona",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915285"
     },
     {
       "id": "208453",
@@ -2662,11 +2670,12 @@
       "round": 6,
       "homeTeam": "AEK Athens FC",
       "awayTeam": "Galatasaray",
-      "stadium": "ALLWYN ARENA",
-      "city": "ATHENS",
-      "status": "TO BE PLAYED",
+      "stadium": "OPAP Arena",
+      "city": "Athens",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915289"
     },
     {
       "id": "208438",
