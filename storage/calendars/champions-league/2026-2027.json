@@ -2,7 +2,7 @@
   "competition": "UEFA Champions League",
   "season": "2026/2027",
   "total": 234,
-  "updatedAt": "2026-12-02T01:40:39.815168+00:00",
+  "updatedAt": "2026-12-03T06:37:45.192914+00:00",
   "matches": [
     {
       "id": "198857",
@@ -2685,11 +2685,12 @@
       "round": 6,
       "homeTeam": "Real Betis",
       "awayTeam": "Como",
-      "stadium": "ESTADIO DE LA CARTUJA",
-      "city": "SEVILLA",
-      "status": "TO BE PLAYED",
+      "stadium": "Estadio La Cartuja",
+      "city": "Sevilla",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915283"
     },
     {
       "id": "208466",
@@ -2699,11 +2700,12 @@
       "round": 6,
       "homeTeam": "Slovan Bratislava",
       "awayTeam": "Shakhtar Donetsk",
-      "stadium": "",
-      "city": "BRATISLAVA",
-      "status": "TO BE PLAYED",
+      "stadium": "Národny Futbalovy Stadión",
+      "city": "Bratislava",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915282"
     },
     {
       "id": "208344",
@@ -2713,11 +2715,12 @@
       "round": 6,
       "homeTeam": "Liverpool",
       "awayTeam": "FC Porto",
-      "stadium": "ANFIELD",
-      "city": "LIVERPOOL",
-      "status": "TO BE PLAYED",
+      "stadium": "Anfield",
+      "city": "Liverpool",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915369"
     },
     {
       "id": "208349",
@@ -2727,11 +2730,12 @@
       "round": 6,
       "homeTeam": "Arsenal",
       "awayTeam": "Real Madrid",
-      "stadium": "EMIRATES STADIUM",
-      "city": "LONDON",
-      "status": "TO BE PLAYED",
+      "stadium": "Emirates Stadium",
+      "city": "London",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915367"
     },
     {
       "id": "208369",
@@ -2741,11 +2745,12 @@
       "round": 6,
       "homeTeam": "Lens",
       "awayTeam": "Bodo/Glimt",
-      "stadium": "STADE BOLLAERT-DELELIS",
-      "city": "LENS",
-      "status": "TO BE PLAYED",
+      "stadium": "Stade Bollaert-Delelis",
+      "city": "Lens",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915370"
     },
     {
       "id": "208375",
@@ -2755,11 +2760,12 @@
       "round": 6,
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "Inter",
-      "stadium": "SIGNAL IDUNA PARK",
-      "city": "DORTMUND",
-      "status": "TO BE PLAYED",
+      "stadium": "Signal Iduna Park",
+      "city": "Aue",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915368"
     },
     {
       "id": "208379",
@@ -2769,11 +2775,12 @@
       "round": 6,
       "homeTeam": "VfB Stuttgart",
       "awayTeam": "Lille",
-      "stadium": "MHPARENA",
-      "city": "STUTTGART",
-      "status": "TO BE PLAYED",
+      "stadium": "MHPArena",
+      "city": "Stuttgart",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915365"
     },
     {
       "id": "208388",
@@ -2783,11 +2790,12 @@
       "round": 6,
       "homeTeam": "PSV Eindhoven",
       "awayTeam": "Atletico Madrid",
-      "stadium": "PHILIPS STADION",
-      "city": "EINDHOVEN",
-      "status": "TO BE PLAYED",
+      "stadium": "Philips Stadion",
+      "city": "Eindhoven",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915366"
     },
     {
       "id": "208477",
@@ -2797,11 +2805,12 @@
       "round": 6,
       "homeTeam": "Lask Linz",
       "awayTeam": "Fenerbahçe",
-      "stadium": "RAIFFEISEN ARENA",
-      "city": "LINZ",
-      "status": "TO BE PLAYED",
+      "stadium": "Raiffeisen Arena (Linz)",
+      "city": "Linz",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401915281"
     },
     {
       "id": "208405",
