@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "champions-league",
   "season": "2026-2027",
-  "generatedAt": "2026-12-02T04:31:09.091148Z",
+  "generatedAt": "2026-12-03T05:03:26.288696Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-02T01:40:39.815168+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:03.763456+00:00",
       "2026-11-25T00:07:03.773459+00:00"
     ],
-    "epgUpdatedAt": "2026-12-02T04:31:07.305596Z",
+    "epgUpdatedAt": "2026-12-03T05:03:24.158208Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -2555,7 +2555,22 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "487083d019f53328d1bb98df",
+          "channelId": "SkySportCalcio.it",
+          "startUtc": "2026-12-08T17:45:00Z",
+          "endUtc": "2026-12-08T19:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport Calcio",
+          "channelAliases": [
+            "Sky Sport Calcio",
+            "Sky Calcio"
+          ]
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208469",
@@ -2569,7 +2584,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "13fc3842ab4a1804924b3cb2",
+          "channelId": "SkySportArena.it",
+          "startUtc": "2026-12-08T17:45:00Z",
+          "endUtc": "2026-12-08T19:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport Arena",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208340",
@@ -2625,7 +2652,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "a502f476be5f76683f8ab548",
+          "channelId": "SkySportArena.it",
+          "startUtc": "2026-12-08T20:00:00Z",
+          "endUtc": "2026-12-08T22:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport Arena",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208412",
@@ -2639,7 +2678,21 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "2de2418ade1f625aefb985c9",
+          "channelId": "SkySport4K.it",
+          "startUtc": "2026-12-08T20:00:00Z",
+          "endUtc": "2026-12-08T22:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 4K",
+          "channelAliases": [
+            "Sky Sport 4K"
+          ]
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208419",
@@ -2653,7 +2706,22 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "750138391d6f2455c00528fb",
+          "channelId": "SkySportCalcio.it",
+          "startUtc": "2026-12-08T20:00:00Z",
+          "endUtc": "2026-12-08T22:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport Calcio",
+          "channelAliases": [
+            "Sky Sport Calcio",
+            "Sky Calcio"
+          ]
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208453",
