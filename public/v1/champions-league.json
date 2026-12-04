@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "champions-league",
   "season": "2026-2027",
-  "generatedAt": "2026-12-03T06:37:45.302920Z",
+  "generatedAt": "2026-12-04T05:58:29.784695Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-03T06:37:45.192914+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:03.763456+00:00",
       "2026-11-25T00:07:03.773459+00:00"
     ],
-    "epgUpdatedAt": "2026-12-03T05:03:24.158208Z",
+    "epgUpdatedAt": "2026-12-04T05:58:28.481993Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -2763,7 +2763,22 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "3037f5fd0a5620916dad7d11",
+          "channelId": "SkySportCalcio.it",
+          "startUtc": "2026-12-09T17:45:00Z",
+          "endUtc": "2026-12-09T19:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport Calcio",
+          "channelAliases": [
+            "Sky Sport Calcio",
+            "Sky Calcio"
+          ]
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208344",
@@ -2791,7 +2806,36 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "9ac00f407c5632cf375745f8",
+          "channelId": "SkySportCalcio.it",
+          "startUtc": "2026-12-09T20:00:00Z",
+          "endUtc": "2026-12-09T22:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport Calcio",
+          "channelAliases": [
+            "Sky Sport Calcio",
+            "Sky Calcio"
+          ]
+        },
+        {
+          "programmeId": "dc372f70aadafa1e5933d293",
+          "channelId": "TV8.it",
+          "startUtc": "2026-12-09T20:00:00Z",
+          "endUtc": "2026-12-09T22:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - TV8",
+          "channelAliases": [
+            "TV8",
+            "TV 8"
+          ]
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208369",
