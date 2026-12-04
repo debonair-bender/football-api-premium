@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T05:58:28.481993Z",
+  "updatedAt": "2026-12-04T14:52:47.640059Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -235,18 +235,18 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "621a939f8e9ed91a49b328ee",
+          "programmeId": "ed6a9dea70936ea18ffc66e4",
           "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-06T17:00:00Z",
+          "startUtc": "2026-12-06T16:55:00Z",
           "endUtc": "2026-12-06T19:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "a74a335cc2ca0ea617f2a314",
+          "programmeId": "552dd11f3adb67fd885f963f",
           "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-06T17:00:00Z",
+          "startUtc": "2026-12-06T16:55:00Z",
           "endUtc": "2026-12-06T19:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
@@ -319,18 +319,18 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "f1f90cdbef221d98339b793c",
+          "programmeId": "05903ef08e11fb43e34a6c5b",
           "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-07T19:45:00Z",
+          "startUtc": "2026-12-07T19:40:00Z",
           "endUtc": "2026-12-07T21:45:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "64234e5cc7c1b08f94c1a0ae",
+          "programmeId": "285d7b2374d0ca17c223819d",
           "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-07T19:45:00Z",
+          "startUtc": "2026-12-07T19:40:00Z",
           "endUtc": "2026-12-07T21:45:00Z",
           "broadcastType": "live",
           "confidence": "high",
@@ -383,6 +383,15 @@
       "kickoffUtc": "2026-12-08T17:45:00Z",
       "broadcasts": [
         {
+          "programmeId": "d982a5b7a199ea0971a9856b",
+          "channelId": "SkySport254.it",
+          "startUtc": "2026-12-08T17:00:00Z",
+          "endUtc": "2026-12-08T19:55:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
+        {
           "programmeId": "487083d019f53328d1bb98df",
           "channelId": "SkySportCalcio.it",
           "startUtc": "2026-12-08T17:45:00Z",
@@ -401,6 +410,15 @@
       "awayTeam": "Feyenoord",
       "kickoffUtc": "2026-12-08T17:45:00Z",
       "broadcasts": [
+        {
+          "programmeId": "657ef3a7916cf4bc729ea3ed",
+          "channelId": "SkySport255.it",
+          "startUtc": "2026-12-08T17:00:00Z",
+          "endUtc": "2026-12-08T19:55:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
         {
           "programmeId": "13fc3842ab4a1804924b3cb2",
           "channelId": "SkySportArena.it",
@@ -428,7 +446,17 @@
       "homeTeam": "Manchester United",
       "awayTeam": "RB Leipzig",
       "kickoffUtc": "2026-12-08T20:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "4bebf15c9afdf2768142dc68",
+          "channelId": "SkySport257.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "champions-league:208355",
@@ -437,7 +465,17 @@
       "homeTeam": "Aston Villa",
       "awayTeam": "Paris Saint Germain",
       "kickoffUtc": "2026-12-08T20:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "da2df901502810603efe1a78",
+          "channelId": "SkySport255.it",
+          "startUtc": "2026-12-08T19:55:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "champions-league:208374",
@@ -446,7 +484,17 @@
       "homeTeam": "Bayern München",
       "awayTeam": "Slavia Praha",
       "kickoffUtc": "2026-12-08T20:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "99c17ed3759cb6db11ab1b63",
+          "channelId": "SkySport256.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "champions-league:208409",
@@ -456,6 +504,15 @@
       "awayTeam": "Club Brugge KV",
       "kickoffUtc": "2026-12-08T20:00:00Z",
       "broadcasts": [
+        {
+          "programmeId": "9971dc2a03bcaa68f36f1bfa",
+          "channelId": "SkySport253.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
         {
           "programmeId": "a502f476be5f76683f8ab548",
           "channelId": "SkySportArena.it",
@@ -476,6 +533,15 @@
       "kickoffUtc": "2026-12-08T20:00:00Z",
       "broadcasts": [
         {
+          "programmeId": "0efbc7f0c056220c06201476",
+          "channelId": "SkySport252.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
+        {
           "programmeId": "2de2418ade1f625aefb985c9",
           "channelId": "SkySport4K.it",
           "startUtc": "2026-12-08T20:00:00Z",
@@ -495,6 +561,15 @@
       "kickoffUtc": "2026-12-08T20:00:00Z",
       "broadcasts": [
         {
+          "programmeId": "3782106a7c00369452606e32",
+          "channelId": "SkySport254.it",
+          "startUtc": "2026-12-08T19:55:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
+        {
           "programmeId": "750138391d6f2455c00528fb",
           "channelId": "SkySportCalcio.it",
           "startUtc": "2026-12-08T20:00:00Z",
@@ -512,7 +587,26 @@
       "homeTeam": "AEK Athens FC",
       "awayTeam": "Galatasaray",
       "kickoffUtc": "2026-12-08T20:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "a5db0640c1368c00a80d42cd",
+          "channelId": "SkySport.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
+        {
+          "programmeId": "a47bca3555502d5c49f12ead",
+          "channelId": "SkySport258.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "champions-league:208438",
@@ -521,7 +615,17 @@
       "homeTeam": "Real Betis",
       "awayTeam": "Como",
       "kickoffUtc": "2026-12-09T17:45:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "589c67c6505ce83f7678a807",
+          "channelId": "SkySport253.it",
+          "startUtc": "2026-12-09T17:00:00Z",
+          "endUtc": "2026-12-09T21:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "champions-league:208466",
@@ -531,6 +635,15 @@
       "awayTeam": "Shakhtar Donetsk",
       "kickoffUtc": "2026-12-09T17:45:00Z",
       "broadcasts": [
+        {
+          "programmeId": "89ba47af109b6d5bc1083f23",
+          "channelId": "SkySport254.it",
+          "startUtc": "2026-12-09T17:00:00Z",
+          "endUtc": "2026-12-09T19:55:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
         {
           "programmeId": "3037f5fd0a5620916dad7d11",
           "channelId": "SkySportCalcio.it",
@@ -594,7 +707,17 @@
       "homeTeam": "Liverpool",
       "awayTeam": "FC Porto",
       "kickoffUtc": "2026-12-09T20:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "3cadf45c806a70a379384509",
+          "channelId": "SkySport254.it",
+          "startUtc": "2026-12-09T19:55:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "champions-league:208349",
@@ -604,6 +727,15 @@
       "awayTeam": "Real Madrid",
       "kickoffUtc": "2026-12-09T20:00:00Z",
       "broadcasts": [
+        {
+          "programmeId": "560e8e16491041460f367b4a",
+          "channelId": "SkySport252.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
         {
           "programmeId": "9ac00f407c5632cf375745f8",
           "channelId": "SkySportCalcio.it",
@@ -631,7 +763,26 @@
       "homeTeam": "Lens",
       "awayTeam": "Bodo/Glimt",
       "kickoffUtc": "2026-12-09T20:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "c51e4b31130c92c8538d24e7",
+          "channelId": "SkySport.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
+        {
+          "programmeId": "727fb0b2985505ddaf6b1903",
+          "channelId": "SkySport258.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "champions-league:208375",
@@ -649,7 +800,17 @@
       "homeTeam": "VfB Stuttgart",
       "awayTeam": "Lille",
       "kickoffUtc": "2026-12-09T20:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "85b712cdc65933ff108ac988",
+          "channelId": "SkySport256.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "champions-league:208388",
@@ -658,7 +819,17 @@
       "homeTeam": "PSV Eindhoven",
       "awayTeam": "Atletico Madrid",
       "kickoffUtc": "2026-12-09T20:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "f18e7ccea9ddaabad595d1b1",
+          "channelId": "SkySport255.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "medium",
+          "evidence": "teams_in_description_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "champions-league:208477",
@@ -667,7 +838,17 @@
       "homeTeam": "Lask Linz",
       "awayTeam": "Fenerbahçe",
       "kickoffUtc": "2026-12-09T20:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "3791314ecaabc8f81a143762",
+          "channelId": "SkySport257.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     }
   ]
 }

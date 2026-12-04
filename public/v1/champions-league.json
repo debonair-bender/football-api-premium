@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "champions-league",
   "season": "2026-2027",
-  "generatedAt": "2026-12-04T07:37:42.998855Z",
+  "generatedAt": "2026-12-04T14:52:49.386978Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-03T06:37:45.192914+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:03.763456+00:00",
       "2026-11-25T00:07:03.773459+00:00"
     ],
-    "epgUpdatedAt": "2026-12-04T05:58:28.481993Z",
+    "epgUpdatedAt": "2026-12-04T14:52:47.640059Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -2557,6 +2557,17 @@
       "minute": null,
       "broadcasts": [
         {
+          "programmeId": "d982a5b7a199ea0971a9856b",
+          "channelId": "SkySport254.it",
+          "startUtc": "2026-12-08T17:00:00Z",
+          "endUtc": "2026-12-08T19:55:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 254",
+          "channelAliases": []
+        },
+        {
           "programmeId": "487083d019f53328d1bb98df",
           "channelId": "SkySportCalcio.it",
           "startUtc": "2026-12-08T17:45:00Z",
@@ -2586,6 +2597,17 @@
       "minute": null,
       "broadcasts": [
         {
+          "programmeId": "657ef3a7916cf4bc729ea3ed",
+          "channelId": "SkySport255.it",
+          "startUtc": "2026-12-08T17:00:00Z",
+          "endUtc": "2026-12-08T19:55:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 255",
+          "channelAliases": []
+        },
+        {
           "programmeId": "13fc3842ab4a1804924b3cb2",
           "channelId": "SkySportArena.it",
           "startUtc": "2026-12-08T17:45:00Z",
@@ -2610,7 +2632,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "4bebf15c9afdf2768142dc68",
+          "channelId": "SkySport257.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 257",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208355",
@@ -2624,7 +2658,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "da2df901502810603efe1a78",
+          "channelId": "SkySport255.it",
+          "startUtc": "2026-12-08T19:55:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 255",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208374",
@@ -2638,7 +2684,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "99c17ed3759cb6db11ab1b63",
+          "channelId": "SkySport256.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 256",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208409",
@@ -2653,6 +2711,17 @@
       "awayScore": null,
       "minute": null,
       "broadcasts": [
+        {
+          "programmeId": "9971dc2a03bcaa68f36f1bfa",
+          "channelId": "SkySport253.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 253",
+          "channelAliases": []
+        },
         {
           "programmeId": "a502f476be5f76683f8ab548",
           "channelId": "SkySportArena.it",
@@ -2679,6 +2748,17 @@
       "awayScore": null,
       "minute": null,
       "broadcasts": [
+        {
+          "programmeId": "0efbc7f0c056220c06201476",
+          "channelId": "SkySport252.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 252",
+          "channelAliases": []
+        },
         {
           "programmeId": "2de2418ade1f625aefb985c9",
           "channelId": "SkySport4K.it",
@@ -2708,6 +2788,17 @@
       "minute": null,
       "broadcasts": [
         {
+          "programmeId": "3782106a7c00369452606e32",
+          "channelId": "SkySport254.it",
+          "startUtc": "2026-12-08T19:55:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 254",
+          "channelAliases": []
+        },
+        {
           "programmeId": "750138391d6f2455c00528fb",
           "channelId": "SkySportCalcio.it",
           "startUtc": "2026-12-08T20:00:00Z",
@@ -2735,7 +2826,30 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "a5db0640c1368c00a80d42cd",
+          "channelId": "SkySport.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport",
+          "channelAliases": []
+        },
+        {
+          "programmeId": "a47bca3555502d5c49f12ead",
+          "channelId": "SkySport258.it",
+          "startUtc": "2026-12-08T19:00:00Z",
+          "endUtc": "2026-12-09T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 258",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208438",
@@ -2749,7 +2863,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "589c67c6505ce83f7678a807",
+          "channelId": "SkySport253.it",
+          "startUtc": "2026-12-09T17:00:00Z",
+          "endUtc": "2026-12-09T21:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 253",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208466",
@@ -2764,6 +2890,17 @@
       "awayScore": null,
       "minute": null,
       "broadcasts": [
+        {
+          "programmeId": "89ba47af109b6d5bc1083f23",
+          "channelId": "SkySport254.it",
+          "startUtc": "2026-12-09T17:00:00Z",
+          "endUtc": "2026-12-09T19:55:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 254",
+          "channelAliases": []
+        },
         {
           "programmeId": "3037f5fd0a5620916dad7d11",
           "channelId": "SkySportCalcio.it",
@@ -2792,7 +2929,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "3cadf45c806a70a379384509",
+          "channelId": "SkySport254.it",
+          "startUtc": "2026-12-09T19:55:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 254",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208349",
@@ -2807,6 +2956,17 @@
       "awayScore": null,
       "minute": null,
       "broadcasts": [
+        {
+          "programmeId": "560e8e16491041460f367b4a",
+          "channelId": "SkySport252.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 252",
+          "channelAliases": []
+        },
         {
           "programmeId": "9ac00f407c5632cf375745f8",
           "channelId": "SkySportCalcio.it",
@@ -2849,7 +3009,30 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "c51e4b31130c92c8538d24e7",
+          "channelId": "SkySport.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport",
+          "channelAliases": []
+        },
+        {
+          "programmeId": "727fb0b2985505ddaf6b1903",
+          "channelId": "SkySport258.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 258",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208375",
@@ -2877,7 +3060,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "85b712cdc65933ff108ac988",
+          "channelId": "SkySport256.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 256",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208388",
@@ -2891,7 +3086,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "f18e7ccea9ddaabad595d1b1",
+          "channelId": "SkySport255.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "medium",
+          "evidence": "teams_in_description_and_time",
+          "channelName": "IT - Sky Sport 255",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208477",
@@ -2905,7 +3112,19 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "3791314ecaabc8f81a143762",
+          "channelId": "SkySport257.it",
+          "startUtc": "2026-12-09T19:00:00Z",
+          "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 257",
+          "channelAliases": []
+        }
+      ]
     },
     {
       "id": "champions-league:2026-2027:208405",
