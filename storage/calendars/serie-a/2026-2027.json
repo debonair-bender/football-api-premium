@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-01T01:27:42.545626+00:00",
+  "updatedAt": "2026-12-04T20:29:50.905033+00:00",
   "matches": [
     {
       "id": "186094",
@@ -1854,9 +1854,9 @@
       "awayTeam": "AS Roma",
       "stadium": "Renato Dall'Ara",
       "city": "Bologna",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401874984"
     },
     {
