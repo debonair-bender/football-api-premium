@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-04T20:29:50.905033+00:00",
+  "updatedAt": "2026-12-05T06:46:34.560801+00:00",
   "matches": [
     {
       "id": "186094",
@@ -1854,8 +1854,8 @@
       "awayTeam": "AS Roma",
       "stadium": "Renato Dall'Ara",
       "city": "Bologna",
-      "status": "LIVE",
-      "homeScore": 0,
+      "status": "FINISHED",
+      "homeScore": 1,
       "awayScore": 0,
       "espnId": "401874984"
     },
@@ -1995,6 +1995,21 @@
       "espnId": "401875107"
     },
     {
+      "id": "186237",
+      "timestamp": 1797018300,
+      "date": "2026-12-11",
+      "time": "19:45",
+      "round": 15,
+      "homeTeam": "Udinese",
+      "awayTeam": "Frosinone",
+      "stadium": "Stadio Friuli",
+      "city": "Udine",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401874775"
+    },
+    {
       "id": "186234",
       "timestamp": 1797183000,
       "date": "2026-12-13",
@@ -2032,20 +2047,6 @@
       "awayTeam": "AC Milan",
       "stadium": "STADIO DIEGO ARMANDO MARADONA",
       "city": "NAPLES",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "186237",
-      "timestamp": 1797183000,
-      "date": "2026-12-13",
-      "time": "17:30",
-      "round": 15,
-      "homeTeam": "Udinese",
-      "awayTeam": "Frosinone",
-      "stadium": "BLUENERGY STADIUM - STADIO FRIULI",
-      "city": "UDINE",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null

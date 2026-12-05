@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-05T04:23:50.303988Z",
+  "generatedAt": "2026-12-05T06:46:35.737508Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-04T20:29:50.905033+00:00",
+    "calendarUpdatedAt": "2026-12-05T06:46:34.560801+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -1842,8 +1842,8 @@
       "kickoffUtc": "2026-12-04T19:45:00Z",
       "round": 14,
       "venue": "Renato Dall'Ara",
-      "status": "LIVE",
-      "homeScore": 0,
+      "status": "FINISHED",
+      "homeScore": 1,
       "awayScore": 0,
       "minute": null,
       "broadcasts": []
@@ -2182,6 +2182,20 @@
       ]
     },
     {
+      "id": "serie-a:2026-2027:186237",
+      "competition": "serie-a",
+      "homeTeam": "Udinese",
+      "awayTeam": "Frosinone",
+      "kickoffUtc": "2026-12-11T19:45:00Z",
+      "round": 15,
+      "venue": "Stadio Friuli",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "minute": null,
+      "broadcasts": []
+    },
+    {
       "id": "serie-a:2026-2027:186234",
       "competition": "serie-a",
       "homeTeam": "Lazio",
@@ -2217,20 +2231,6 @@
       "kickoffUtc": "2026-12-13T17:30:00Z",
       "round": 15,
       "venue": "STADIO DIEGO ARMANDO MARADONA",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "broadcasts": []
-    },
-    {
-      "id": "serie-a:2026-2027:186237",
-      "competition": "serie-a",
-      "homeTeam": "Udinese",
-      "awayTeam": "Frosinone",
-      "kickoffUtc": "2026-12-13T17:30:00Z",
-      "round": 15,
-      "venue": "BLUENERGY STADIUM - STADIO FRIULI",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null,

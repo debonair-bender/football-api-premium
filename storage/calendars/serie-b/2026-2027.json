@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-04T20:29:51.715093+00:00",
+  "updatedAt": "2026-12-05T06:46:35.189559+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2003,8 +2003,8 @@
       "awayTeam": "Sampdoria",
       "stadium": "Arena Garibaldi - Stadio Romeo Anconetani",
       "city": "Pisa",
-      "status": "HT",
-      "homeScore": 0,
+      "status": "FINISHED",
+      "homeScore": 2,
       "awayScore": 0,
       "espnId": "401899511"
     },

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-05T04:23:50.303988Z",
+  "generatedAt": "2026-12-05T06:46:35.737508Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-04T20:29:51.715093+00:00",
+    "calendarUpdatedAt": "2026-12-05T06:46:35.189559+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -1987,8 +1987,8 @@
       "kickoffUtc": "2026-12-04T19:30:00Z",
       "round": 15,
       "venue": "Arena Garibaldi - Stadio Romeo Anconetani",
-      "status": "HT",
-      "homeScore": 0,
+      "status": "FINISHED",
+      "homeScore": 2,
       "awayScore": 0,
       "minute": null,
       "broadcasts": []
