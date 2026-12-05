@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-05T06:46:35.737508Z",
+  "generatedAt": "2026-12-05T14:24:24.708109Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-05T06:46:34.560801+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
     ],
-    "epgUpdatedAt": "2026-12-05T04:23:48.527126Z",
+    "epgUpdatedAt": "2026-12-05T14:24:23.040792Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -1862,10 +1862,10 @@
       "minute": null,
       "broadcasts": [
         {
-          "programmeId": "3130628edab9b686627e25f2",
+          "programmeId": "60f4b5d06f48c5a03319b0ae",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-05T14:00:00Z",
-          "endUtc": "2026-12-05T16:25:00Z",
+          "startUtc": "2026-12-05T13:30:00Z",
+          "endUtc": "2026-12-05T16:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time",
@@ -1891,10 +1891,10 @@
       "minute": null,
       "broadcasts": [
         {
-          "programmeId": "6f41460b04c9f24d2afe4bc2",
+          "programmeId": "1424b9cd434ddc59de8a6f88",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-05T17:00:00Z",
-          "endUtc": "2026-12-05T18:50:00Z",
+          "startUtc": "2026-12-05T16:00:00Z",
+          "endUtc": "2026-12-05T19:52:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time",
@@ -1973,10 +1973,10 @@
       "minute": null,
       "broadcasts": [
         {
-          "programmeId": "9420da52f06c85b4e46f0d36",
+          "programmeId": "ac5f1a6672092b93ef8fa194",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-06T11:30:00Z",
-          "endUtc": "2026-12-06T12:05:00Z",
+          "startUtc": "2026-12-06T11:00:00Z",
+          "endUtc": "2026-12-06T13:30:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time",
@@ -2002,10 +2002,10 @@
       "minute": null,
       "broadcasts": [
         {
-          "programmeId": "1517d15f0aea2b9e616aca03",
+          "programmeId": "9bab3315a76ead774a143880",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-06T14:00:00Z",
-          "endUtc": "2026-12-06T15:40:00Z",
+          "startUtc": "2026-12-06T13:30:00Z",
+          "endUtc": "2026-12-06T15:57:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time",
@@ -2084,10 +2084,10 @@
       "minute": null,
       "broadcasts": [
         {
-          "programmeId": "6f4530baba63470d738e900d",
+          "programmeId": "21e6988c46064e2026778676",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-06T19:45:00Z",
-          "endUtc": "2026-12-06T20:20:00Z",
+          "startUtc": "2026-12-06T18:30:00Z",
+          "endUtc": "2026-12-06T23:30:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time",
@@ -2113,10 +2113,10 @@
       "minute": null,
       "broadcasts": [
         {
-          "programmeId": "d3fe81bc450ddd79abba1ac8",
+          "programmeId": "ac48472e16906052b2b9d3a4",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-07T17:30:00Z",
-          "endUtc": "2026-12-07T19:40:00Z",
+          "startUtc": "2026-12-07T17:15:00Z",
+          "endUtc": "2026-12-07T19:45:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time",
@@ -2193,7 +2193,22 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "23248c001299d42846ff4533",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-11T19:45:00Z",
+          "endUtc": "2026-12-11T21:55:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - ZONA DAZN",
+          "channelAliases": [
+            "Zona DAZN",
+            "Zona DAZN 1"
+          ]
+        }
+      ]
     },
     {
       "id": "serie-a:2026-2027:186234",

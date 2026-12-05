@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:23:48.527126Z",
+  "updatedAt": "2026-12-05T14:24:23.040792Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -13,10 +13,10 @@
       "kickoffUtc": "2026-12-05T14:00:00Z",
       "broadcasts": [
         {
-          "programmeId": "3130628edab9b686627e25f2",
+          "programmeId": "60f4b5d06f48c5a03319b0ae",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-05T14:00:00Z",
-          "endUtc": "2026-12-05T16:25:00Z",
+          "startUtc": "2026-12-05T13:30:00Z",
+          "endUtc": "2026-12-05T16:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -68,10 +68,10 @@
       "kickoffUtc": "2026-12-05T17:00:00Z",
       "broadcasts": [
         {
-          "programmeId": "6f41460b04c9f24d2afe4bc2",
+          "programmeId": "1424b9cd434ddc59de8a6f88",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-05T17:00:00Z",
-          "endUtc": "2026-12-05T18:50:00Z",
+          "startUtc": "2026-12-05T16:00:00Z",
+          "endUtc": "2026-12-05T19:52:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -133,10 +133,10 @@
       "kickoffUtc": "2026-12-06T11:30:00Z",
       "broadcasts": [
         {
-          "programmeId": "9420da52f06c85b4e46f0d36",
+          "programmeId": "ac5f1a6672092b93ef8fa194",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-06T11:30:00Z",
-          "endUtc": "2026-12-06T12:05:00Z",
+          "startUtc": "2026-12-06T11:00:00Z",
+          "endUtc": "2026-12-06T13:30:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -152,10 +152,10 @@
       "kickoffUtc": "2026-12-06T14:00:00Z",
       "broadcasts": [
         {
-          "programmeId": "1517d15f0aea2b9e616aca03",
+          "programmeId": "9bab3315a76ead774a143880",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-06T14:00:00Z",
-          "endUtc": "2026-12-06T15:40:00Z",
+          "startUtc": "2026-12-06T13:30:00Z",
+          "endUtc": "2026-12-06T15:57:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -244,10 +244,10 @@
       "kickoffUtc": "2026-12-06T19:45:00Z",
       "broadcasts": [
         {
-          "programmeId": "6f4530baba63470d738e900d",
+          "programmeId": "21e6988c46064e2026778676",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-06T19:45:00Z",
-          "endUtc": "2026-12-06T20:20:00Z",
+          "startUtc": "2026-12-06T18:30:00Z",
+          "endUtc": "2026-12-06T23:30:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -263,10 +263,10 @@
       "kickoffUtc": "2026-12-07T17:30:00Z",
       "broadcasts": [
         {
-          "programmeId": "d3fe81bc450ddd79abba1ac8",
+          "programmeId": "ac48472e16906052b2b9d3a4",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-07T17:30:00Z",
-          "endUtc": "2026-12-07T19:40:00Z",
+          "startUtc": "2026-12-07T17:15:00Z",
+          "endUtc": "2026-12-07T19:45:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -364,10 +364,10 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "487083d019f53328d1bb98df",
+          "programmeId": "3248e09545a6d6ff98190281",
           "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-08T17:45:00Z",
-          "endUtc": "2026-12-08T19:45:00Z",
+          "startUtc": "2026-12-08T17:40:00Z",
+          "endUtc": "2026-12-08T19:40:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -392,10 +392,10 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "13fc3842ab4a1804924b3cb2",
+          "programmeId": "dc840406edafc6a491beab66",
           "channelId": "SkySportArena.it",
-          "startUtc": "2026-12-08T17:45:00Z",
-          "endUtc": "2026-12-08T19:45:00Z",
+          "startUtc": "2026-12-08T17:40:00Z",
+          "endUtc": "2026-12-08T19:35:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -486,10 +486,10 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "a502f476be5f76683f8ab548",
+          "programmeId": "74fc46f1203acd12f9df82a0",
           "channelId": "SkySportArena.it",
-          "startUtc": "2026-12-08T20:00:00Z",
-          "endUtc": "2026-12-08T22:00:00Z",
+          "startUtc": "2026-12-08T19:55:00Z",
+          "endUtc": "2026-12-08T21:55:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -514,9 +514,9 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "2de2418ade1f625aefb985c9",
+          "programmeId": "48f3a92bd98b51892381d41b",
           "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-08T20:00:00Z",
+          "startUtc": "2026-12-08T19:55:00Z",
           "endUtc": "2026-12-08T22:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
@@ -542,9 +542,9 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "750138391d6f2455c00528fb",
+          "programmeId": "11b477bbcff9337999c9ae84",
           "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-08T20:00:00Z",
+          "startUtc": "2026-12-08T19:55:00Z",
           "endUtc": "2026-12-08T22:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
@@ -617,10 +617,10 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "3037f5fd0a5620916dad7d11",
+          "programmeId": "b143596603363240004047f3",
           "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-09T17:45:00Z",
-          "endUtc": "2026-12-09T19:45:00Z",
+          "startUtc": "2026-12-09T17:40:00Z",
+          "endUtc": "2026-12-09T19:35:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -709,18 +709,18 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "9ac00f407c5632cf375745f8",
+          "programmeId": "44f2c41beab4c72ca72955fe",
           "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-09T20:00:00Z",
+          "startUtc": "2026-12-09T19:55:00Z",
           "endUtc": "2026-12-09T22:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "dc372f70aadafa1e5933d293",
+          "programmeId": "ce3b138983c2962f065bab09",
           "channelId": "TV8.it",
-          "startUtc": "2026-12-09T20:00:00Z",
+          "startUtc": "2026-12-09T19:55:00Z",
           "endUtc": "2026-12-09T22:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
@@ -816,6 +816,25 @@
           "channelId": "SkySport257.it",
           "startUtc": "2026-12-09T19:00:00Z",
           "endUtc": "2026-12-10T00:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
+    },
+    {
+      "fixtureId": "serie-a:186237",
+      "calendarId": "186237",
+      "competition": "serie-a",
+      "homeTeam": "Udinese",
+      "awayTeam": "Frosinone",
+      "kickoffUtc": "2026-12-11T19:45:00Z",
+      "broadcasts": [
+        {
+          "programmeId": "23248c001299d42846ff4533",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-11T19:45:00Z",
+          "endUtc": "2026-12-11T21:55:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
