@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-05T14:24:24.708109Z",
+  "generatedAt": "2026-12-05T20:04:02.231467Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-05T06:46:34.560801+00:00",
+    "calendarUpdatedAt": "2026-12-05T20:04:00.509079+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -1856,9 +1856,9 @@
       "kickoffUtc": "2026-12-05T14:00:00Z",
       "round": 14,
       "venue": "U-Power Stadium",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": [
         {
@@ -1885,9 +1885,9 @@
       "kickoffUtc": "2026-12-05T17:00:00Z",
       "round": 14,
       "venue": "Stadio Benito Stirpe",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 4,
+      "awayScore": 4,
       "minute": null,
       "broadcasts": [
         {
@@ -1914,9 +1914,9 @@
       "kickoffUtc": "2026-12-05T19:45:00Z",
       "round": 14,
       "venue": "Stadio Diego Armando Maradona",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": [
         {

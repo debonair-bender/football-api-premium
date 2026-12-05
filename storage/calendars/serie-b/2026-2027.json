@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-05T06:46:35.189559+00:00",
+  "updatedAt": "2026-12-05T20:04:01.260187+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2018,9 +2018,9 @@
       "awayTeam": "Carrarese",
       "stadium": "Estadio Dino Manuzzi",
       "city": "Cesena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 2,
       "espnId": "401899518"
     },
     {
@@ -2033,9 +2033,9 @@
       "awayTeam": "Arezzo",
       "stadium": "Alberto Braglia",
       "city": "Modena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 0,
       "espnId": "401899513"
     },
     {
@@ -2048,9 +2048,9 @@
       "awayTeam": "Ascoli",
       "stadium": "Stadio Danilo Martelli",
       "city": "Mantova",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "espnId": "401899514"
     },
     {
@@ -2063,9 +2063,9 @@
       "awayTeam": "Vicenza Virtus",
       "stadium": "Euganeo",
       "city": "Padova",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899512"
     },
     {
@@ -2078,9 +2078,9 @@
       "awayTeam": "Benevento",
       "stadium": "Romeo Menti di Castellammare",
       "city": "Castellammare di Stabia",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401899515"
     },
     {
