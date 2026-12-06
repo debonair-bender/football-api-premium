@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-05T20:04:01.260187+00:00",
+  "updatedAt": "2026-12-06T06:34:37.154941+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2078,8 +2078,8 @@
       "awayTeam": "Benevento",
       "stadium": "Romeo Menti di Castellammare",
       "city": "Castellammare di Stabia",
-      "status": "LIVE",
-      "homeScore": 0,
+      "status": "FINISHED",
+      "homeScore": 2,
       "awayScore": 1,
       "espnId": "401899515"
     },
@@ -2294,34 +2294,6 @@
       "espnId": "401899505"
     },
     {
-      "id": "202670",
-      "timestamp": 1797084000,
-      "date": "2026-12-12",
-      "time": "14:00",
-      "round": 17,
-      "homeTeam": "Sampdoria",
-      "awayTeam": "Vicenza Virtus",
-      "stadium": "STADIO LUIGI FERRARIS",
-      "city": "GENOA",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "202671",
-      "timestamp": 1797084000,
-      "date": "2026-12-12",
-      "time": "14:00",
-      "round": 17,
-      "homeTeam": "Cesena",
-      "awayTeam": "Palermo",
-      "stadium": "STADIO DINO MANUZZI",
-      "city": "CESENA",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "202672",
       "timestamp": 1797084000,
       "date": "2026-12-12",
@@ -2371,11 +2343,12 @@
       "round": 17,
       "homeTeam": "Pisa",
       "awayTeam": "Ascoli",
-      "stadium": "ARENA GARIBALDI - STADIO ROMEO ANCONETANI",
-      "city": "PISA",
-      "status": "DA GIOCARE",
+      "stadium": "Arena Garibaldi - Stadio Romeo Anconetani",
+      "city": "Pisa",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899493"
     },
     {
       "id": "202676",
@@ -2385,11 +2358,12 @@
       "round": 17,
       "homeTeam": "Juve Stabia",
       "awayTeam": "Padova",
-      "stadium": "STADIO ROMEO MENTI",
-      "city": "CASTELLAMMARE DI STABIA",
-      "status": "DA GIOCARE",
+      "stadium": "Romeo Menti di Castellammare",
+      "city": "Castellammare di Stabia",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899496"
     },
     {
       "id": "202677",
@@ -2427,11 +2401,42 @@
       "round": 17,
       "homeTeam": "Mantova",
       "awayTeam": "Benevento",
-      "stadium": "STADIO DANILO MARTELLI",
-      "city": "MANTOVA",
-      "status": "DA GIOCARE",
+      "stadium": "Stadio Danilo Martelli",
+      "city": "Mantova",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899495"
+    },
+    {
+      "id": "202671",
+      "timestamp": 1797092100,
+      "date": "2026-12-12",
+      "time": "16:15",
+      "round": 17,
+      "homeTeam": "Cesena",
+      "awayTeam": "Palermo",
+      "stadium": "Estadio Dino Manuzzi",
+      "city": "Cesena",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899498"
+    },
+    {
+      "id": "202670",
+      "timestamp": 1797100200,
+      "date": "2026-12-12",
+      "time": "18:30",
+      "round": 17,
+      "homeTeam": "Sampdoria",
+      "awayTeam": "Vicenza Virtus",
+      "stadium": "Stadio Luigi Ferraris",
+      "city": "Genova",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899492"
     },
     {
       "id": "202680",
