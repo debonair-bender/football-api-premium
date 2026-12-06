@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-06T06:34:37.154941+00:00",
+  "updatedAt": "2026-12-06T20:03:47.672341+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2093,9 +2093,9 @@
       "awayTeam": "Catanzaro",
       "stadium": "Stadio Giovanni Zini",
       "city": "Cremona",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899517"
     },
     {
@@ -2108,9 +2108,9 @@
       "awayTeam": "Sudtirol",
       "stadium": "Partenio",
       "city": "Avellino",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899519"
     },
     {
@@ -2123,9 +2123,9 @@
       "awayTeam": "Palermo",
       "stadium": "Stadio Marcantonio Bentegodi",
       "city": "Verona",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "espnId": "401899516"
     },
     {
@@ -2138,9 +2138,9 @@
       "awayTeam": "Empoli",
       "stadium": "Comunale Aldo Gastaldi",
       "city": "Chiavari",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401899510"
     },
     {

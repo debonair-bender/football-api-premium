@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-06T06:34:36.005341+00:00",
+  "updatedAt": "2026-12-06T20:03:46.909055+00:00",
   "matches": [
     {
       "id": "186094",
@@ -1914,9 +1914,9 @@
       "awayTeam": "Torino",
       "stadium": "Stadio Luigi Ferraris",
       "city": "Genova",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "espnId": "401875017"
     },
     {
@@ -1929,9 +1929,9 @@
       "awayTeam": "Atalanta",
       "stadium": "Olimpico",
       "city": "Roma",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "espnId": "401875029"
     },
     {
@@ -1944,9 +1944,9 @@
       "awayTeam": "Udinese",
       "stadium": "Allianz Stadium",
       "city": "Torino",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 4,
+      "awayScore": 0,
       "espnId": "401875006"
     },
     {
@@ -1959,9 +1959,9 @@
       "awayTeam": "Parma",
       "stadium": "San Siro",
       "city": "Milano",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401874995"
     },
     {

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-06T13:32:14.480159Z",
+  "generatedAt": "2026-12-06T20:03:48.517072Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-06T06:34:37.154941+00:00",
+    "calendarUpdatedAt": "2026-12-06T20:03:47.672341+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -2071,9 +2071,9 @@
       "kickoffUtc": "2026-12-06T14:00:00Z",
       "round": 15,
       "venue": "Stadio Giovanni Zini",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": []
     },
@@ -2085,9 +2085,9 @@
       "kickoffUtc": "2026-12-06T14:00:00Z",
       "round": 15,
       "venue": "Partenio",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": []
     },
@@ -2099,9 +2099,9 @@
       "kickoffUtc": "2026-12-06T16:15:00Z",
       "round": 15,
       "venue": "Stadio Marcantonio Bentegodi",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": []
     },
@@ -2113,9 +2113,9 @@
       "kickoffUtc": "2026-12-06T18:30:00Z",
       "round": 15,
       "venue": "Comunale Aldo Gastaldi",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": []
     },
