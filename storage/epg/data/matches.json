@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T05:03:19.665305Z",
+  "updatedAt": "2026-12-08T16:45:12.149742Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -792,7 +792,26 @@
       "homeTeam": "Juventus",
       "awayTeam": "Monza",
       "kickoffUtc": "2026-12-14T19:45:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "5d0d88d48fa20207204730c2",
+          "channelId": "SkySport4K.it",
+          "startUtc": "2026-12-14T19:45:00Z",
+          "endUtc": "2026-12-14T21:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
+        {
+          "programmeId": "4bebf30f330f0f02b04058af",
+          "channelId": "SkySportCalcio.it",
+          "startUtc": "2026-12-14T19:45:00Z",
+          "endUtc": "2026-12-14T21:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     }
   ]
 }

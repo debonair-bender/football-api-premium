@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-08T05:03:19.665305Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-08T16:45:12.149742Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -61,30 +61,18 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 13/12 19:30 | Modena - Catanzaro | serie-b | Nessuna associazione |
 | 13/12 20:45 | Napoli - AC Milan | serie-a | IT - ZONA DAZN (live, high) |
 | 14/12 18:30 | Atalanta - Genoa | serie-a | Nessuna associazione |
-| 14/12 20:45 | Juventus - Monza | serie-a | Nessuna associazione |
+| 14/12 20:45 | Juventus - Monza | serie-a | IT - Sky Sport 4K (live, high); IT - Sky Sport Calcio (live, high) |
 
 ## Catalogo EPG filtrato
 
 | Inizio | Fine | Canale | Programma | Tipo | Competizioni rilevate |
 | --- | --- | --- | --- | --- | --- |
-| 07/12 20:00 | 08/12 00:30 | IT - Sky Sport 251 | Fiorentina - Cagliari | live | serie-a |
-| 07/12 22:00 | 08/12 02:00 | IT - Sky Sport 253 | No Game Today | unknown |  |
-| 07/12 22:00 | 08/12 02:00 | IT - Sky Sport 254 | No Game Today | unknown |  |
-| 07/12 22:00 | 08/12 02:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
-| 07/12 22:00 | 08/12 02:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
-| 07/12 22:00 | 08/12 02:00 | IT - Sky Sport 257 | No Game Today | unknown |  |
-| 07/12 22:00 | 08/12 02:00 | IT - Sky Sport 258 | No Game Today | unknown |  |
-| 07/12 22:50 | 08/12 00:40 | IT - Sky Sport Max | Fiorentina - Cagliari Serie A | unknown | serie-a |
-| 07/12 23:22 | 08/12 00:30 | IT - ZONA DAZN | Here We Go: Storia di Fabrizio Romano | unknown |  |
-| 07/12 23:55 | 08/12 01:45 | IT - Sky Sport 4K | Fiorentina - Cagliari | unknown |  |
-| 08/12 00:00 | 08/12 04:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
-| 08/12 00:00 | 08/12 00:30 | IT - Sky Sport Calcio | Il Toro Di Mondonico | unknown |  |
-| 08/12 00:00 | 08/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
-| 08/12 00:30 | 08/12 04:30 | IT - Sky Sport 251 | Signing Off | unknown |  |
 | 08/12 01:00 | 08/12 01:25 | IT - Sky Sport Calcio | Ep.14 | unknown | champions-league |
 | 08/12 01:25 | 08/12 02:30 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
 | 08/12 01:40 | 08/12 02:05 | IT - Sky Sport Arena | Il Toro Di Mondonico | unknown |  |
 | 08/12 01:45 | 08/12 03:30 | IT - Sky Sport 4K | Napoli - Lecce | unknown |  |
+| 08/12 02:00 | 08/12 06:00 | IT - Sky Sport 251 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Potenza/ Savoia 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
+| 08/12 02:00 | 08/12 06:00 | IT - Sky Sport 252 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Campobasso/ Spezia 08/12/2026 on 2026-12-08 at 09:30AM EST | unknown |  |
 | 08/12 02:00 | 08/12 06:00 | IT - Sky Sport 253 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Altamura/ Desenzano 08/12/2026 on 2026-12-08 at 10:00AM EST | unknown |  |
 | 08/12 02:00 | 08/12 06:00 | IT - Sky Sport 254 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Carpi/ Cittadella 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
 | 08/12 02:00 | 08/12 06:00 | IT - Sky Sport 255 | Next Game: Viking - Feyenoord on 2026-12-08 at 12:00PM EST | unknown |  |
@@ -97,12 +85,12 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 08/12 03:15 | 08/12 04:15 | IT - Sky Sport Legend | Gilles Villeneuve "Il canadese volante | unknown |  |
 | 08/12 03:30 | 08/12 05:15 | IT - Sky Sport 4K | Juventus - Udinese | unknown |  |
 | 08/12 03:30 | 08/12 04:00 | IT - Sky Sport Calcio | Juventus - Udinese | unknown |  |
-| 08/12 04:00 | 08/12 08:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
 | 08/12 04:00 | 08/12 06:00 | IT - Sky Sport Calcio | Manchester City - Napoli | unknown | champions-league |
 | 08/12 04:05 | 08/12 06:00 | IT - Sky Sport Arena | Umana Reyer Venezia - Bertram Derthona Tortona | unknown | serie-a |
-| 08/12 04:30 | 08/12 08:30 | IT - Sky Sport 251 | Signing Off | unknown |  |
 | 08/12 05:15 | 08/12 05:30 | IT - Sky Sport 4K | Lens - Como | unknown |  |
 | 08/12 05:30 | 08/12 06:00 | IT - Sky Sport 4K | Manchester City - Napoli | unknown | champions-league |
+| 08/12 06:00 | 08/12 10:00 | IT - Sky Sport 251 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Potenza/ Savoia 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
+| 08/12 06:00 | 08/12 10:00 | IT - Sky Sport 252 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Campobasso/ Spezia 08/12/2026 on 2026-12-08 at 09:30AM EST | unknown |  |
 | 08/12 06:00 | 08/12 10:00 | IT - Sky Sport 253 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Altamura/ Desenzano 08/12/2026 on 2026-12-08 at 10:00AM EST | unknown |  |
 | 08/12 06:00 | 08/12 10:00 | IT - Sky Sport 254 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Carpi/ Cittadella 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
 | 08/12 06:00 | 08/12 10:00 | IT - Sky Sport 255 | Next Game: Viking - Feyenoord on 2026-12-08 at 12:00PM EST | unknown |  |
@@ -114,18 +102,16 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 08/12 06:25 | 08/12 07:20 | IT - Sky Sport Arena | Uefa Nations League Magazine 2026/2027 Review Ep.3 30/11/2026 | unknown |  |
 | 08/12 07:20 | 08/12 07:55 | IT - Sky Sport Arena | Il Toro Di Mondonico | unknown |  |
 | 08/12 07:55 | 08/12 09:55 | IT - Sky Sport Arena | Acqua S.Bernardo Cantù - Openjobmetis Varese | unknown | serie-a |
-| 08/12 08:00 | 08/12 09:00 | IT - Sky Sport 252 | Signing Off | unknown |  |
 | 08/12 08:00 | 08/12 08:25 | IT - Sky Sport Calcio | Ep.14 | unknown | champions-league |
 | 08/12 08:00 | 08/12 09:47 | IT - ZONA DAZN | Monza - Como | unknown | serie-a |
 | 08/12 08:25 | 08/12 10:15 | IT - Sky Sport Calcio | FC Bayern Monaco - Paderborn | unknown |  |
-| 08/12 08:30 | 08/12 09:00 | IT - Sky Sport 251 | Signing Off | unknown |  |
 | 08/12 08:45 | 08/12 09:00 | IT - Sky Sport F1 | Lusail | unknown | serie-a |
-| 08/12 09:00 | 08/12 13:00 | IT - Sky Sport 251 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Potenza/ Savoia 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
-| 08/12 09:00 | 08/12 13:00 | IT - Sky Sport 252 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Campobasso/ Spezia 08/12/2026 on 2026-12-08 at 09:30AM EST | unknown |  |
 | 08/12 09:15 | 08/12 10:20 | IT - RAI Sport | Serie B | unknown | serie-b |
 | 08/12 09:15 | 08/12 10:20 | IT - Rai Sport 1 | Serie B | unknown | serie-b |
 | 08/12 09:25 | 08/12 11:10 | IT - Sky Sport Max | Napoli - Lecce Serie A | unknown | serie-a |
 | 08/12 09:47 | 08/12 11:34 | IT - ZONA DAZN | Bologna - Roma | unknown | serie-a |
+| 08/12 10:00 | 08/12 14:00 | IT - Sky Sport 251 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Potenza/ Savoia 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
+| 08/12 10:00 | 08/12 14:00 | IT - Sky Sport 252 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Campobasso/ Spezia 08/12/2026 on 2026-12-08 at 09:30AM EST | unknown |  |
 | 08/12 10:00 | 08/12 14:00 | IT - Sky Sport 253 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Altamura/ Desenzano 08/12/2026 on 2026-12-08 at 10:00AM EST | unknown |  |
 | 08/12 10:00 | 08/12 14:00 | IT - Sky Sport 254 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Carpi/ Cittadella 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
 | 08/12 10:00 | 08/12 14:00 | IT - Sky Sport 255 | Next Game: Viking - Feyenoord on 2026-12-08 at 12:00PM EST | unknown |  |
@@ -145,18 +131,18 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 08/12 12:31 | 08/12 14:17 | IT - ZONA DAZN | Lazio - Atalanta | unknown | serie-a |
 | 08/12 12:55 | 08/12 13:55 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
 | 08/12 13:00 | 08/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
-| 08/12 13:00 | 08/12 14:30 | IT - Sky Sport 251 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Potenza/ Savoia 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
-| 08/12 13:00 | 08/12 15:30 | IT - Sky Sport 252 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Campobasso/ Spezia 08/12/2026 on 2026-12-08 at 09:30AM EST | unknown |  |
 | 08/12 13:30 | 08/12 14:00 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
 | 08/12 13:55 | 08/12 15:50 | IT - Sky Sport Calcio | Napoli - Club Brugge | live |  |
 | 08/12 13:55 | 08/12 15:50 | IT - Sky Sport Max | Juventus - Udinese Serie A | unknown | serie-a |
+| 08/12 14:00 | 08/12 14:30 | IT - Sky Sport 251 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Potenza/ Savoia 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
+| 08/12 14:00 | 08/12 15:30 | IT - Sky Sport 252 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Campobasso/ Spezia 08/12/2026 on 2026-12-08 at 09:30AM EST | unknown |  |
 | 08/12 14:00 | 08/12 16:00 | IT - Sky Sport 253 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Altamura/ Desenzano 08/12/2026 on 2026-12-08 at 10:00AM EST | unknown |  |
 | 08/12 14:00 | 08/12 14:30 | IT - Sky Sport 254 | Next Game: Calcio Serie C Coppa Italia Quarti Finale Carpi/ Cittadella 08/12/2026 on 2026-12-08 at 08:30AM EST | unknown |  |
 | 08/12 14:00 | 08/12 18:00 | IT - Sky Sport 255 | Next Game: Viking - Feyenoord on 2026-12-08 at 12:00PM EST | unknown |  |
 | 08/12 14:00 | 08/12 18:00 | IT - Sky Sport 256 | Next Game: Bayern Monaco - Slavia Praga on 2026-12-08 at 02:00PM EST | unknown |  |
 | 08/12 14:00 | 08/12 18:00 | IT - Sky Sport 257 | Next Game: Manchester UTD - Lipsia on 2026-12-08 at 02:00PM EST | unknown |  |
 | 08/12 14:00 | 08/12 18:00 | IT - Sky Sport 258 | Next Game: AEK Atene - Galatasaray on 2026-12-08 at 02:00PM EST | unknown |  |
-| 08/12 14:00 | 08/12 15:45 | IT - Sky Sport 4K | Juventus - Udinese | unknown |  |
+| 08/12 14:00 | 08/12 15:35 | IT - Sky Sport 4K | Juventus - Udinese | unknown |  |
 | 08/12 14:30 | 08/12 18:00 | IT - Sky Sport 251 | Calcio Serie C Coppa Italia Quarti Finale Potenza/ Savoia 08/12/2026 | live |  |
 | 08/12 14:30 | 08/12 18:00 | IT - Sky Sport 254 | Calcio Serie C Coppa Italia Quarti Finale Carpi/ Cittadella 08/12/2026 | live |  |
 | 08/12 14:45 | 08/12 15:00 | IT - Sky Sport F1 | Lusail | unknown | serie-a |
@@ -169,8 +155,8 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 08/12 16:00 | 08/12 20:00 | IT - Sky Sport 253 | Calcio Serie C Coppa Italia Quarti Finale Altamura/ Desenzano 08/12/2026 | live |  |
 | 08/12 16:20 | 08/12 18:10 | IT - Sky Sport Calcio | Fiorentina - Cagliari | unknown |  |
 | 08/12 16:20 | 08/12 18:20 | IT - Sky Sport Max | Calcio Serie C Coppa... (Diretta) | live |  |
-| 08/12 17:15 | 08/12 17:30 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
-| 08/12 17:30 | 08/12 19:25 | IT - Sky Sport 4K | Inter - VfB Stoccarda | unknown |  |
+| 08/12 17:05 | 08/12 17:20 | IT - Sky Sport 4K | Como - AEK Atene | unknown |  |
+| 08/12 17:20 | 08/12 19:25 | IT - Sky Sport 4K | Inter - VfB Stoccarda | unknown |  |
 | 08/12 17:50 | 08/12 20:35 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 08/12 17:50 | 08/12 20:35 | IT - Rai Sport 1 | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 08/12 18:00 | 08/12 18:35 | IT - Sky Sport24 | 08/12/2026 Sky Calcio Show | unknown |  |
@@ -382,11 +368,13 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 10/12 05:45 | 10/12 06:00 | IT - Sky Sport F1 | Lusail | unknown | serie-a |
 | 10/12 06:00 | 10/12 09:00 | IT - Sky Sport 253 | Signing Off | unknown |  |
 | 10/12 06:00 | 10/12 08:00 | IT - Sky Sport Calcio | Betis - Como | unknown |  |
+| 10/12 06:00 | 10/12 07:00 | IT - Sky Sport Max | Ep.6 UEFA Europa e Conference League Magazine | unknown |  |
 | 10/12 06:00 | 10/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 10/12 08:00 | 10/12 08:30 | IT - Sky Sport Calcio | Roma - Sporting Lisbona | unknown | champions-league |
 | 10/12 08:00 | 10/12 09:45 | IT - Sky Sport Legend | Bayern M. - Inter 2010 | unknown | champions-league |
 | 10/12 08:00 | 10/12 09:50 | IT - ZONA DAZN | Athletic Bilbao - Real Madrid | unknown |  |
 | 10/12 08:30 | 10/12 10:30 | IT - Sky Sport Calcio | Liverpool - Porto | unknown |  |
+| 10/12 08:45 | 10/12 09:15 | IT - Sky Sport NBA | Ep.11 Basket Room Serie A | unknown | serie-a |
 | 10/12 09:00 | 10/12 13:00 | IT - Sky Sport 251 | Next Game: Diretta Gol Uel/ Uecl 10/12/2026 on 2026-12-10 at 12:00PM EST | live |  |
 | 10/12 09:00 | 10/12 13:00 | IT - Sky Sport 252 | Next Game: Kairat Almaty - Univ Craiova on 2026-12-10 at 10:00AM EST | unknown |  |
 | 10/12 09:00 | 10/12 13:00 | IT - Sky Sport 253 | Next Game: Hapoel Beer Sheva - Juventus on 2026-12-10 at 12:00PM EST | unknown |  |
@@ -397,6 +385,7 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 10/12 09:00 | 10/12 13:00 | IT - Sky Sport 258 | Next Game: Olympique Lione - Saint-Gilloise on 2026-12-10 at 02:00PM EST | unknown |  |
 | 10/12 09:00 | 10/12 11:00 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
 | 10/12 09:00 | 10/12 10:00 | IT - Sky Sport Arena | Ep.6 | unknown |  |
+| 10/12 09:30 | 10/12 11:30 | IT - Sky Sport Max | Betis - Como UEFA Champions League | unknown | champions-league |
 | 10/12 09:45 | 10/12 10:00 | IT - Sky Sport Legend | Gli invincibili | unknown |  |
 | 10/12 09:50 | 10/12 10:20 | IT - ZONA DAZN | Come l'Inter ha vinto lo Scudetto | unknown |  |
 | 10/12 10:00 | 10/12 10:45 | IT - Sky Sport Legend | Forti come un leone | unknown |  |
@@ -408,10 +397,12 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 10/12 11:45 | 10/12 12:00 | IT - Sky Sport F1 | Lusail | unknown | serie-a |
 | 10/12 12:00 | 10/12 13:45 | IT - Sky Sport 4K | Fiorentina - Cagliari | unknown |  |
 | 10/12 12:00 | 10/12 14:00 | IT - Sky Sport Calcio | Arsenal - Real Madrid | unknown |  |
+| 10/12 12:00 | 10/12 13:00 | IT - Sky Sport Max | Ep.6 UEFA Europa e Conference League Magazine | unknown |  |
 | 10/12 12:00 | 10/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 10/12 12:10 | 10/12 12:40 | IT - ZONA DAZN | 10a g | unknown | serie-a |
 | 10/12 12:15 | 10/12 12:45 | IT - Sky Sport Legend | Vialli | unknown |  |
 | 10/12 12:40 | 10/12 15:00 | IT - ZONA DAZN | Atletico Madrid - Real Betis | unknown |  |
+| 10/12 13:00 | 10/12 13:30 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
 | 10/12 13:00 | 10/12 17:00 | IT - Sky Sport 251 | Next Game: Diretta Gol Uel/ Uecl 10/12/2026 on 2026-12-10 at 12:00PM EST | live |  |
 | 10/12 13:00 | 10/12 16:00 | IT - Sky Sport 252 | Next Game: Kairat Almaty - Univ Craiova on 2026-12-10 at 10:00AM EST | unknown |  |
 | 10/12 13:00 | 10/12 17:00 | IT - Sky Sport 253 | Next Game: Hapoel Beer Sheva - Juventus on 2026-12-10 at 12:00PM EST | unknown |  |
@@ -420,10 +411,13 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 10/12 13:00 | 10/12 17:00 | IT - Sky Sport 256 | Next Game: Olympique Marsiglia - Celta Vigo on 2026-12-10 at 12:00PM EST | unknown |  |
 | 10/12 13:00 | 10/12 17:00 | IT - Sky Sport 257 | Next Game: Benfica - OFI Creta on 2026-12-10 at 02:00PM EST | unknown |  |
 | 10/12 13:00 | 10/12 17:00 | IT - Sky Sport 258 | Next Game: Olympique Lione - Saint-Gilloise on 2026-12-10 at 02:00PM EST | unknown |  |
+| 10/12 13:30 | 10/12 14:00 | IT - Sky Sport24 | Il Calcio e' Servito | unknown |  |
 | 10/12 13:45 | 10/12 15:30 | IT - Sky Sport 4K | Juventus - Udinese | unknown |  |
 | 10/12 14:00 | 10/12 14:15 | IT - Sky Sport Calcio | Ep.31 | unknown |  |
 | 10/12 14:15 | 10/12 16:15 | IT - Sky Sport Calcio | Betis - Como | unknown |  |
 | 10/12 14:30 | 10/12 16:30 | IT - Sky Sport Legend | Milan - Liverpool 2007 | unknown | champions-league |
+| 10/12 15:25 | 10/12 17:25 | IT - RAI Sport | Serie C | unknown |  |
+| 10/12 15:25 | 10/12 17:25 | IT - Rai Sport 1 | Serie C | unknown |  |
 | 10/12 15:30 | 10/12 17:30 | IT - Sky Sport Arena | Verona - Tours Vb | unknown | champions-league |
 | 10/12 15:35 | 10/12 17:25 | IT - ZONA DAZN | Bologna - Roma | unknown | serie-a |
 | 10/12 16:00 | 10/12 20:00 | IT - Sky Sport 252 | Kairat Almaty - Univ Craiova | live |  |
@@ -436,11 +430,13 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 10/12 17:00 | 10/12 18:00 | IT - Sky Sport 256 | Next Game: Olympique Marsiglia - Celta Vigo on 2026-12-10 at 12:00PM EST | unknown |  |
 | 10/12 17:00 | 10/12 20:00 | IT - Sky Sport 257 | Next Game: Benfica - OFI Creta on 2026-12-10 at 02:00PM EST | unknown |  |
 | 10/12 17:00 | 10/12 20:00 | IT - Sky Sport 258 | Next Game: Olympique Lione - Saint-Gilloise on 2026-12-10 at 02:00PM EST | unknown |  |
+| 10/12 17:00 | 10/12 17:30 | IT - Sky Sport NBA | Ep.11 Basket Room Serie A | unknown | serie-a |
 | 10/12 17:25 | 10/12 18:05 | IT - ZONA DAZN | Ep. 4 | unknown |  |
 | 10/12 17:30 | 10/12 17:45 | IT - Sky Sport 4K | Betis - Como | unknown |  |
 | 10/12 17:30 | 10/12 18:00 | IT - Sky Sport Legend | Milito | unknown |  |
 | 10/12 17:45 | 10/12 18:15 | IT - Sky Sport 4K | Napoli - Club Bruges | unknown |  |
 | 10/12 17:45 | 10/12 18:00 | IT - Sky Sport F1 | Lusail | unknown | serie-a |
+| 10/12 18:00 | 10/12 18:45 | IT - Sky Sport24 | 10/12/2026 Sky Calcio Show | unknown |  |
 | 10/12 18:00 | 10/12 20:55 | IT - Sky Sport 251 | Diretta Gol Uel/ Uecl 10/12/2026 | live |  |
 | 10/12 18:00 | 10/12 22:00 | IT - Sky Sport 253 | Hapoel Beer Sheva - Juventus | live |  |
 | 10/12 18:00 | 10/12 22:00 | IT - Sky Sport 254 | Riga Fc - Atalanta | live |  |
@@ -455,6 +451,7 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 10/12 18:45 | 10/12 20:45 | IT - Sky Sport Calcio | Jagiellonia Bialystok - Crystal Palace | live |  |
 | 10/12 18:45 | 10/12 19:00 | IT - Sky Sport Legend | La dinastia di Sir Alex | unknown |  |
 | 10/12 20:00 | 11/12 01:30 | IT - Sky Sport | Olympique Lione - Saint-Gilloise | live |  |
+| 10/12 20:00 | 10/12 21:00 | IT - Sky Sport24 | 10/12/2026 Sky Calcio Show | unknown |  |
 | 10/12 20:00 | 11/12 01:30 | IT - Sky Sport 252 | Milan - Sunderland | live |  |
 | 10/12 20:00 | 11/12 01:30 | IT - Sky Sport 257 | Benfica - OFI Creta | live |  |
 | 10/12 20:00 | 11/12 01:30 | IT - Sky Sport 258 | Olympique Lione - Saint-Gilloise | live |  |
@@ -467,12 +464,14 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 10/12 20:55 | 11/12 01:30 | IT - Sky Sport 251 | Diretta Gol Uel/ Uecl 10/12/2026 | live |  |
 | 10/12 20:55 | 11/12 01:30 | IT - Sky Sport 255 | Bayer Leverkusen - Besiktas | live |  |
 | 10/12 20:55 | 11/12 01:30 | IT - Sky Sport 256 | Bournemouth - Viktoria Plzen | live |  |
+| 10/12 21:00 | 10/12 21:30 | IT - Sky Sport24 | 10/12/2026 Sky Calcio Show | unknown |  |
 | 10/12 21:00 | 10/12 23:00 | IT - Sky Sport 4K | Milan - Sunderland | live |  |
 | 10/12 21:00 | 10/12 23:00 | IT - Sky Sport Arena | Diretta Gol Uel/ Uecl 10/12/2026 | live |  |
 | 10/12 21:00 | 10/12 23:00 | IT - Sky Sport Calcio | Bayer Leverkusen - Besiktas | live |  |
 | 10/12 21:00 | 10/12 22:00 | IT - Sky Sport Legend | Sintesi Juventus - Ajax 1996/1997 | unknown |  |
 | 10/12 21:00 | 10/12 23:00 | IT - TV8 | Bayer Leverkusen - Besiktas | live |  |
 | 10/12 22:45 | 10/12 23:35 | IT - ZONA DAZN |  | unknown | serie-a |
+| 10/12 23:00 | 11/12 00:00 | IT - Sky Sport24 | 10/12/2026 Sky Calcio Show | unknown |  |
 | 10/12 23:00 | 11/12 00:00 | IT - Sky Sport 4K | 10/12/2026 | live |  |
 | 10/12 23:00 | 10/12 23:30 | IT - Sky Sport Calcio | Hapoel Beer Sheva - Juventus | unknown |  |
 | 10/12 23:00 | 11/12 01:00 | IT - Sky Sport Legend | Milan - Liverpool 2007 | unknown | champions-league |
@@ -487,11 +486,13 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 11/12 01:00 | 11/12 01:30 | IT - Sky Sport 4K | Hapoel Beer Sheva - Juventus | unknown |  |
 | 11/12 01:30 | 11/12 03:30 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
 | 11/12 01:30 | 11/12 02:00 | IT - Sky Sport Arena | Il Toro Di Mondonico | unknown |  |
+| 11/12 02:00 | 11/12 04:00 | IT - Sky Sport Max | Betis - Como UEFA Champions League | unknown | champions-league |
 | 11/12 02:30 | 11/12 02:45 | IT - Sky Sport Calcio | Hapoel Beer Sheva - Juventus | unknown |  |
 | 11/12 02:45 | 11/12 03:15 | IT - Sky Sport Calcio | Bundesliga Weekly | unknown |  |
 | 11/12 03:00 | 11/12 04:45 | IT - Sky Sport Legend | Bayern M. - Inter 2010 | unknown | champions-league |
 | 11/12 03:15 | 11/12 03:45 | IT - Sky Sport Calcio | Ep.28 | unknown |  |
 | 11/12 03:30 | 11/12 04:00 | IT - Sky Sport 4K | Borussia Dortmund - Inter | unknown | champions-league |
+| 11/12 03:30 | 11/12 04:00 | IT - Sky Sport NBA | Ep.11 Basket Room Serie A | unknown | serie-a |
 | 11/12 03:45 | 11/12 04:15 | IT - Sky Sport Calcio | Milan - Sunderland | unknown |  |
 | 11/12 04:00 | 11/12 06:00 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
 | 11/12 04:15 | 11/12 06:00 | IT - Sky Sport Calcio | Riga Fc - Atalanta | unknown |  |
@@ -680,3 +681,56 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 14/12 00:00 | 14/12 01:00 | IT - Sky Sport Legend | Parte 2 | unknown | champions-league |
 | 14/12 00:00 | 14/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 14/12 00:15 | 14/12 02:00 | IT - Sky Sport 4K | Parma - Fiorentina | unknown |  |
+| 14/12 01:30 | 14/12 03:30 | IT - Sky Sport Calcio | Parma - Fiorentina | unknown |  |
+| 14/12 01:45 | 14/12 02:00 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
+| 14/12 02:00 | 14/12 04:00 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
+| 14/12 02:00 | 14/12 02:45 | IT - Sky Sport Legend | Parte 1 | unknown |  |
+| 14/12 02:45 | 14/12 03:30 | IT - Sky Sport Legend | Tokyo | unknown |  |
+| 14/12 03:30 | 14/12 05:15 | IT - Sky Sport Calcio | TSG 1899 Hoffenheim - FC Bayern Monaco | unknown |  |
+| 14/12 03:30 | 14/12 03:45 | IT - Sky Sport Legend | Tutti i gol di Del Piero in Champions | unknown | champions-league |
+| 14/12 04:00 | 14/12 04:15 | IT - Sky Sport 4K | Betis - Como | unknown |  |
+| 14/12 04:15 | 14/12 06:00 | IT - Sky Sport 4K | Como - Bologna | unknown |  |
+| 14/12 05:00 | 14/12 06:00 | IT - Sky Sport Tennis |  | unknown |  |
+| 14/12 05:15 | 14/12 05:45 | IT - Sky Sport Calcio | Ep.6 | unknown |  |
+| 14/12 05:45 | 14/12 06:00 | IT - Sky Sport Calcio | Borussia Dortmund - Inter | unknown | champions-league |
+| 14/12 06:00 | 14/12 08:00 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
+| 14/12 06:00 | 14/12 08:00 | IT - Sky Sport Calcio | Parma - Fiorentina | unknown |  |
+| 14/12 06:00 | 14/12 07:00 | IT - Sky Sport Legend | Lippi | unknown |  |
+| 14/12 06:00 | 14/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 14/12 06:30 | 14/12 07:30 | IT - Sky Sport Arena | Uefa Nations League Magazine 2026/2027 Review Ep.3 30/11/2026 | unknown |  |
+| 14/12 07:45 | 14/12 08:00 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
+| 14/12 08:00 | 14/12 09:45 | IT - Sky Sport 4K | Parma - Fiorentina | unknown |  |
+| 14/12 08:45 | 14/12 10:30 | IT - Sky Sport Legend | Bayern M. - Milan 11/04/07 | unknown | champions-league |
+| 14/12 09:00 | 14/12 10:45 | IT - Sky Sport Calcio | TSG 1899 Hoffenheim - FC Bayern Monaco | unknown |  |
+| 14/12 09:45 | 14/12 11:45 | IT - Sky Sport 4K | Milan - Sunderland | unknown |  |
+| 14/12 10:30 | 14/12 12:30 | IT - Sky Sport Legend | Milan - Liverpool 2007 | unknown | champions-league |
+| 14/12 10:45 | 14/12 12:30 | IT - Sky Sport Calcio | Arsenal - Bournemouth | unknown |  |
+| 14/12 11:45 | 14/12 12:00 | IT - Sky Sport 4K | Betis - Como | unknown |  |
+| 14/12 12:00 | 14/12 13:45 | IT - Sky Sport 4K | Como - Bologna | unknown |  |
+| 14/12 12:00 | 14/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 14/12 12:30 | 14/12 13:30 | IT - Sky Sport Calcio | Ep.17 | unknown | serie-a |
+| 14/12 13:45 | 14/12 14:00 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
+| 14/12 14:00 | 14/12 16:00 | IT - Sky Sport Calcio | Parma - Fiorentina | unknown |  |
+| 14/12 16:00 | 14/12 18:00 | IT - Sky Sport Calcio | Crystal P. - Manchester Utd | unknown |  |
+| 14/12 16:15 | 14/12 18:15 | IT - Sky Sport 4K | Roma - Sporting Lisbona | unknown | champions-league |
+| 14/12 18:00 | 15/12 00:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 14/12 18:15 | 14/12 20:00 | IT - Sky Sport 4K | Parma - Fiorentina | unknown |  |
+| 14/12 19:00 | 14/12 20:00 | IT - Sky Sport Calcio | Ep.17 | unknown | serie-a |
+| 14/12 20:00 | 14/12 20:45 | IT - Sky Sport 4K | Sky Calcio - L'originale | live | serie-a |
+| 14/12 20:00 | 14/12 20:45 | IT - Sky Sport Calcio | Sky Calcio - L'originale | live | serie-a |
+| 14/12 20:30 | 14/12 20:45 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
+| 14/12 20:45 | 14/12 22:45 | IT - Sky Sport 4K | Juventus - Monza | live |  |
+| 14/12 20:45 | 14/12 22:45 | IT - Sky Sport Calcio | Juventus - Monza | live |  |
+| 14/12 20:45 | 14/12 21:00 | IT - Sky Sport Legend | Kakà: tutti i gol in Champions League | unknown | champions-league |
+| 14/12 21:00 | 14/12 23:00 | IT - Sky Sport Arena | Hull City - Tottenham | live |  |
+| 14/12 21:00 | 14/12 21:30 | IT - Sky Sport Legend | Totti | unknown |  |
+| 14/12 22:30 | 14/12 23:15 | IT - Sky Sport Legend | Parte 1 | unknown |  |
+| 14/12 22:45 | 14/12 23:00 | IT - Sky Sport 4K | Anteprima Sky Calcio L'...... (Diretta) | live | serie-a |
+| 14/12 22:45 | 14/12 23:00 | IT - Sky Sport Calcio | Anteprima Sky Calcio L'...... (Diretta) | live | serie-a |
+| 14/12 23:00 | 15/12 00:00 | IT - Sky Sport 4K | Sky Calcio - L'originale | live | serie-a |
+| 14/12 23:00 | 15/12 00:00 | IT - Sky Sport Calcio | Sky Calcio - L'originale | live | serie-a |
+| 14/12 23:15 | 15/12 00:00 | IT - Sky Sport Legend | Tokyo | unknown |  |
+| 14/12 23:45 | 15/12 01:30 | IT - Sky Sport Arena | Juventus - Monza | unknown |  |
+| 15/12 00:00 | 15/12 01:45 | IT - Sky Sport 4K | Juventus - Monza | unknown |  |
+| 15/12 00:00 | 15/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
+| 15/12 00:45 | 15/12 01:45 | IT - Sky Sport Legend | Enzo Ferrari | unknown |  |

@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-08T05:03:21.033653Z",
+  "generatedAt": "2026-12-08T16:45:13.435546Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-08T01:33:56.391448+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
     ],
-    "epgUpdatedAt": "2026-12-08T05:03:19.665305Z",
+    "epgUpdatedAt": "2026-12-08T16:45:12.149742Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -2258,7 +2258,35 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "5d0d88d48fa20207204730c2",
+          "channelId": "SkySport4K.it",
+          "startUtc": "2026-12-14T19:45:00Z",
+          "endUtc": "2026-12-14T21:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 4K",
+          "channelAliases": [
+            "Sky Sport 4K"
+          ]
+        },
+        {
+          "programmeId": "4bebf30f330f0f02b04058af",
+          "channelId": "SkySportCalcio.it",
+          "startUtc": "2026-12-14T19:45:00Z",
+          "endUtc": "2026-12-14T21:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport Calcio",
+          "channelAliases": [
+            "Sky Sport Calcio",
+            "Sky Calcio"
+          ]
+        }
+      ]
     },
     {
       "id": "serie-a:2026-2027:186244",
