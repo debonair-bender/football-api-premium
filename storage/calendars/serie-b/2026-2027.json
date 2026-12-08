@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-07T07:03:45.277425+00:00",
+  "updatedAt": "2026-12-08T17:52:48.337473+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2153,9 +2153,9 @@
       "awayTeam": "Padova",
       "stadium": "Stadio Ciro Vigorito",
       "city": "Benevento",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 1,
       "espnId": "401899507"
     },
     {
@@ -2168,9 +2168,9 @@
       "awayTeam": "Pisa",
       "stadium": "Dei Marmi",
       "city": "Carrara",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 0,
       "espnId": "401899506"
     },
     {
@@ -2183,9 +2183,9 @@
       "awayTeam": "Mantova",
       "stadium": "Romeo Menti di Vicenza",
       "city": "Vicenza",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 4,
       "espnId": "401899502"
     },
     {
@@ -2198,9 +2198,9 @@
       "awayTeam": "Juve Stabia",
       "stadium": "Stadio Cino e Lillo Del Duca",
       "city": "Ascoli Piceno",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 2,
+      "awayScore": 3,
       "espnId": "401899508"
     },
     {

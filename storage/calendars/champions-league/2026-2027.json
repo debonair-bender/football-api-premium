@@ -2,7 +2,7 @@
   "competition": "UEFA Champions League",
   "season": "2026/2027",
   "total": 234,
-  "updatedAt": "2026-12-03T06:37:45.192914+00:00",
+  "updatedAt": "2026-12-08T17:52:48.911767+00:00",
   "matches": [
     {
       "id": "198857",
@@ -2552,9 +2552,9 @@
       "awayTeam": "Sabah FA",
       "stadium": "Estadio de la Cerámica",
       "city": "Villarreal",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401915372"
     },
     {
@@ -2567,9 +2567,9 @@
       "awayTeam": "Feyenoord",
       "stadium": "Viking Stadion",
       "city": "Stavanger",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401915290"
     },
     {
