@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-07T07:03:44.791454+00:00",
+  "updatedAt": "2026-12-08T01:33:56.391448+00:00",
   "matches": [
     {
       "id": "186094",
@@ -1974,9 +1974,9 @@
       "awayTeam": "Sassuolo",
       "stadium": "Stadio Pier Luigi Penzo",
       "city": "Venezia",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "espnId": "401875011"
     },
     {
@@ -1989,9 +1989,9 @@
       "awayTeam": "Cagliari",
       "stadium": "Stadio Artemio Franchi",
       "city": "Firenze",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 1,
       "espnId": "401875107"
     },
     {
@@ -2100,34 +2100,6 @@
       "espnId": "401874761"
     },
     {
-      "id": "186238",
-      "timestamp": 1797183000,
-      "date": "2026-12-13",
-      "time": "17:30",
-      "round": 15,
-      "homeTeam": "Juventus",
-      "awayTeam": "Monza",
-      "stadium": "ALLIANZ STADIUM",
-      "city": "TURIN",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "186239",
-      "timestamp": 1797183000,
-      "date": "2026-12-13",
-      "time": "17:30",
-      "round": 15,
-      "homeTeam": "Atalanta",
-      "awayTeam": "Genoa",
-      "stadium": "NEW BALANCE ARENA",
-      "city": "BERGAMO",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "186236",
       "timestamp": 1797191100,
       "date": "2026-12-13",
@@ -2141,6 +2113,36 @@
       "homeScore": null,
       "awayScore": null,
       "espnId": "401875028"
+    },
+    {
+      "id": "186239",
+      "timestamp": 1797269400,
+      "date": "2026-12-14",
+      "time": "17:30",
+      "round": 15,
+      "homeTeam": "Atalanta",
+      "awayTeam": "Genoa",
+      "stadium": "New Balance Arena",
+      "city": "Bergamo",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401875032"
+    },
+    {
+      "id": "186238",
+      "timestamp": 1797277500,
+      "date": "2026-12-14",
+      "time": "19:45",
+      "round": 15,
+      "homeTeam": "Juventus",
+      "awayTeam": "Monza",
+      "stadium": "Allianz Stadium",
+      "city": "Torino",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401874783"
     },
     {
       "id": "186244",

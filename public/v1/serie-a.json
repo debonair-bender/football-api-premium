@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-07T15:24:34.068065Z",
+  "generatedAt": "2026-12-08T01:33:58.094564Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-07T07:03:44.791454+00:00",
+    "calendarUpdatedAt": "2026-12-08T01:33:56.391448+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -1954,9 +1954,9 @@
       "kickoffUtc": "2026-12-07T17:30:00Z",
       "round": 14,
       "venue": "Stadio Pier Luigi Penzo",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": [
         {
@@ -1983,9 +1983,9 @@
       "kickoffUtc": "2026-12-07T19:45:00Z",
       "round": 14,
       "venue": "Stadio Artemio Franchi",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": [
         {
@@ -2258,34 +2258,6 @@
       ]
     },
     {
-      "id": "serie-a:2026-2027:186238",
-      "competition": "serie-a",
-      "homeTeam": "Juventus",
-      "awayTeam": "Monza",
-      "kickoffUtc": "2026-12-13T17:30:00Z",
-      "round": 15,
-      "venue": "ALLIANZ STADIUM",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "broadcasts": []
-    },
-    {
-      "id": "serie-a:2026-2027:186239",
-      "competition": "serie-a",
-      "homeTeam": "Atalanta",
-      "awayTeam": "Genoa",
-      "kickoffUtc": "2026-12-13T17:30:00Z",
-      "round": 15,
-      "venue": "NEW BALANCE ARENA",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "broadcasts": []
-    },
-    {
       "id": "serie-a:2026-2027:186236",
       "competition": "serie-a",
       "homeTeam": "Napoli",
@@ -2313,6 +2285,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "serie-a:2026-2027:186239",
+      "competition": "serie-a",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Genoa",
+      "kickoffUtc": "2026-12-14T17:30:00Z",
+      "round": 15,
+      "venue": "New Balance Arena",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "minute": null,
+      "broadcasts": []
+    },
+    {
+      "id": "serie-a:2026-2027:186238",
+      "competition": "serie-a",
+      "homeTeam": "Juventus",
+      "awayTeam": "Monza",
+      "kickoffUtc": "2026-12-14T19:45:00Z",
+      "round": 15,
+      "venue": "Allianz Stadium",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "minute": null,
+      "broadcasts": []
     },
     {
       "id": "serie-a:2026-2027:186244",
