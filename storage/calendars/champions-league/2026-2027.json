@@ -2,7 +2,7 @@
   "competition": "UEFA Champions League",
   "season": "2026/2027",
   "total": 234,
-  "updatedAt": "2026-12-08T17:52:48.911767+00:00",
+  "updatedAt": "2026-12-09T03:27:37.094579+00:00",
   "matches": [
     {
       "id": "198857",
@@ -2552,9 +2552,9 @@
       "awayTeam": "Sabah FA",
       "stadium": "Estadio de la Cerámica",
       "city": "Villarreal",
-      "status": "LIVE",
-      "homeScore": 0,
-      "awayScore": 0,
+      "status": "FINISHED",
+      "homeScore": 4,
+      "awayScore": 2,
       "espnId": "401915372"
     },
     {
@@ -2567,9 +2567,9 @@
       "awayTeam": "Feyenoord",
       "stadium": "Viking Stadion",
       "city": "Stavanger",
-      "status": "LIVE",
-      "homeScore": 0,
-      "awayScore": 0,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 2,
       "espnId": "401915290"
     },
     {
@@ -2582,9 +2582,9 @@
       "awayTeam": "RB Leipzig",
       "stadium": "Old Trafford",
       "city": "Manchester",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401915371"
     },
     {
@@ -2597,9 +2597,9 @@
       "awayTeam": "Paris Saint Germain",
       "stadium": "Villa Park",
       "city": "Birmingham",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401915286"
     },
     {
@@ -2612,9 +2612,9 @@
       "awayTeam": "Slavia Praha",
       "stadium": "Allianz Arena",
       "city": "München",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 5,
       "espnId": "401915284"
     },
     {
@@ -2627,9 +2627,9 @@
       "awayTeam": "Club Brugge KV",
       "stadium": "Stadio Diego Armando Maradona",
       "city": "Napoli",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "espnId": "401915287"
     },
     {
@@ -2642,9 +2642,9 @@
       "awayTeam": "Sporting CP",
       "stadium": "Olimpico",
       "city": "Roma",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401915288"
     },
     {
@@ -2657,9 +2657,9 @@
       "awayTeam": "Manchester City",
       "stadium": "Spotify Camp Nou",
       "city": "Barcelona",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "espnId": "401915285"
     },
     {
@@ -2672,9 +2672,9 @@
       "awayTeam": "Galatasaray",
       "stadium": "OPAP Arena",
       "city": "Athens",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 3,
       "espnId": "401915289"
     },
     {

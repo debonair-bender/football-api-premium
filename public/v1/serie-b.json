@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-09T02:38:44.935250Z",
+  "generatedAt": "2026-12-09T03:27:37.216768Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-08T17:52:48.337473+00:00",
+    "calendarUpdatedAt": "2026-12-09T03:27:35.244570+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -2169,8 +2169,8 @@
       "kickoffUtc": "2026-12-08T16:15:00Z",
       "round": 16,
       "venue": "Stadio Cino e Lillo Del Duca",
-      "status": "LIVE",
-      "homeScore": 2,
+      "status": "FINISHED",
+      "homeScore": 3,
       "awayScore": 3,
       "minute": null,
       "broadcasts": []
@@ -2183,9 +2183,9 @@
       "kickoffUtc": "2026-12-08T18:30:00Z",
       "round": 16,
       "venue": "Stadio Luigi Ferraris",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": []
     },

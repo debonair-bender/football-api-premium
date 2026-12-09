@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-08T17:52:48.337473+00:00",
+  "updatedAt": "2026-12-09T03:27:35.244570+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2198,8 +2198,8 @@
       "awayTeam": "Juve Stabia",
       "stadium": "Stadio Cino e Lillo Del Duca",
       "city": "Ascoli Piceno",
-      "status": "LIVE",
-      "homeScore": 2,
+      "status": "FINISHED",
+      "homeScore": 3,
       "awayScore": 3,
       "espnId": "401899508"
     },
@@ -2213,9 +2213,9 @@
       "awayTeam": "Modena",
       "stadium": "Stadio Luigi Ferraris",
       "city": "Genova",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899500"
     },
     {
