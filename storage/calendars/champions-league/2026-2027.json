@@ -2,7 +2,7 @@
   "competition": "UEFA Champions League",
   "season": "2026/2027",
   "total": 234,
-  "updatedAt": "2026-12-09T03:27:37.094579+00:00",
+  "updatedAt": "2026-12-09T20:15:10.864960+00:00",
   "matches": [
     {
       "id": "198857",
@@ -2687,9 +2687,9 @@
       "awayTeam": "Como",
       "stadium": "Estadio La Cartuja",
       "city": "Sevilla",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401915283"
     },
     {
@@ -2702,9 +2702,9 @@
       "awayTeam": "Shakhtar Donetsk",
       "stadium": "Národny Futbalovy Stadión",
       "city": "Bratislava",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 3,
       "espnId": "401915282"
     },
     {
@@ -2717,9 +2717,9 @@
       "awayTeam": "FC Porto",
       "stadium": "Anfield",
       "city": "Liverpool",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401915369"
     },
     {
@@ -2732,9 +2732,9 @@
       "awayTeam": "Real Madrid",
       "stadium": "Emirates Stadium",
       "city": "London",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 1,
+      "awayScore": 2,
       "espnId": "401915367"
     },
     {
@@ -2747,9 +2747,9 @@
       "awayTeam": "Bodo/Glimt",
       "stadium": "Stade Bollaert-Delelis",
       "city": "Lens",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401915370"
     },
     {
@@ -2762,9 +2762,9 @@
       "awayTeam": "Inter",
       "stadium": "Signal Iduna Park",
       "city": "Aue",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401915368"
     },
     {
@@ -2777,9 +2777,9 @@
       "awayTeam": "Lille",
       "stadium": "MHPArena",
       "city": "Stuttgart",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401915365"
     },
     {
@@ -2792,9 +2792,9 @@
       "awayTeam": "Atletico Madrid",
       "stadium": "Philips Stadion",
       "city": "Eindhoven",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401915366"
     },
     {
@@ -2807,9 +2807,9 @@
       "awayTeam": "Fenerbahçe",
       "stadium": "Raiffeisen Arena (Linz)",
       "city": "Linz",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401915281"
     },
     {

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "champions-league",
   "season": "2026-2027",
-  "generatedAt": "2026-12-09T16:46:57.567996Z",
+  "generatedAt": "2026-12-09T20:15:10.988239Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-09T03:27:37.094579+00:00",
+    "calendarUpdatedAt": "2026-12-09T20:15:10.864960+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:03.763456+00:00",
       "2026-11-25T00:07:03.773459+00:00"
@@ -2677,9 +2677,9 @@
       "kickoffUtc": "2026-12-09T17:45:00Z",
       "round": 6,
       "venue": "Estadio La Cartuja",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": [
         {
@@ -2703,9 +2703,9 @@
       "kickoffUtc": "2026-12-09T17:45:00Z",
       "round": 6,
       "venue": "Národny Futbalovy Stadión",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 3,
       "minute": null,
       "broadcasts": [
         {
@@ -2743,9 +2743,9 @@
       "kickoffUtc": "2026-12-09T20:00:00Z",
       "round": 6,
       "venue": "Anfield",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": [
         {
@@ -2769,9 +2769,9 @@
       "kickoffUtc": "2026-12-09T20:00:00Z",
       "round": 6,
       "venue": "Emirates Stadium",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 1,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": [
         {
@@ -2823,9 +2823,9 @@
       "kickoffUtc": "2026-12-09T20:00:00Z",
       "round": 6,
       "venue": "Stade Bollaert-Delelis",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": [
         {
@@ -2860,9 +2860,9 @@
       "kickoffUtc": "2026-12-09T20:00:00Z",
       "round": 6,
       "venue": "Signal Iduna Park",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": []
     },
@@ -2874,9 +2874,9 @@
       "kickoffUtc": "2026-12-09T20:00:00Z",
       "round": 6,
       "venue": "MHPArena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": [
         {
@@ -2900,9 +2900,9 @@
       "kickoffUtc": "2026-12-09T20:00:00Z",
       "round": 6,
       "venue": "Philips Stadion",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": [
         {
@@ -2926,9 +2926,9 @@
       "kickoffUtc": "2026-12-09T20:00:00Z",
       "round": 6,
       "venue": "Raiffeisen Arena (Linz)",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": [
         {

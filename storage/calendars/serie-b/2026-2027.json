@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-09T03:27:35.244570+00:00",
+  "updatedAt": "2026-12-09T20:15:09.908798+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2228,9 +2228,9 @@
       "awayTeam": "Avellino",
       "stadium": "Stadio Marcantonio Bentegodi",
       "city": "Verona",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899503"
     },
     {
@@ -2243,9 +2243,9 @@
       "awayTeam": "Sudtirol",
       "stadium": "Stadio Carlo Castellani - Computer Gross Arena",
       "city": "Empoli",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401899504"
     },
     {
@@ -2258,9 +2258,9 @@
       "awayTeam": "Cremonese",
       "stadium": "Stadio Renzo Barbera",
       "city": "Palermo",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899501"
     },
     {
@@ -2273,9 +2273,9 @@
       "awayTeam": "Cesena",
       "stadium": "Stadio Città di Arezzo",
       "city": "Arezzo",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899509"
     },
     {
@@ -2288,9 +2288,9 @@
       "awayTeam": "Virtus Entella",
       "stadium": "Stadio Nicola Ceravolo",
       "city": "Catanzaro",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899505"
     },
     {
