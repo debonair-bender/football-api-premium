@@ -2,7 +2,7 @@
   "competition": "UEFA Champions League",
   "season": "2026/2027",
   "total": 234,
-  "updatedAt": "2026-12-09T20:15:10.864960+00:00",
+  "updatedAt": "2026-12-10T13:43:58.458258+00:00",
   "matches": [
     {
       "id": "198857",
@@ -2717,9 +2717,9 @@
       "awayTeam": "FC Porto",
       "stadium": "Anfield",
       "city": "Liverpool",
-      "status": "LIVE",
-      "homeScore": 0,
-      "awayScore": 0,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 2,
       "espnId": "401915369"
     },
     {
@@ -2732,9 +2732,9 @@
       "awayTeam": "Real Madrid",
       "stadium": "Emirates Stadium",
       "city": "London",
-      "status": "LIVE",
-      "homeScore": 1,
-      "awayScore": 2,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 4,
       "espnId": "401915367"
     },
     {
@@ -2747,8 +2747,8 @@
       "awayTeam": "Bodo/Glimt",
       "stadium": "Stade Bollaert-Delelis",
       "city": "Lens",
-      "status": "LIVE",
-      "homeScore": 0,
+      "status": "FINISHED",
+      "homeScore": 4,
       "awayScore": 0,
       "espnId": "401915370"
     },
@@ -2762,9 +2762,9 @@
       "awayTeam": "Inter",
       "stadium": "Signal Iduna Park",
       "city": "Aue",
-      "status": "LIVE",
-      "homeScore": 0,
-      "awayScore": 0,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "espnId": "401915368"
     },
     {
@@ -2777,7 +2777,7 @@
       "awayTeam": "Lille",
       "stadium": "MHPArena",
       "city": "Stuttgart",
-      "status": "LIVE",
+      "status": "FINISHED",
       "homeScore": 0,
       "awayScore": 1,
       "espnId": "401915365"
@@ -2792,9 +2792,9 @@
       "awayTeam": "Atletico Madrid",
       "stadium": "Philips Stadion",
       "city": "Eindhoven",
-      "status": "LIVE",
-      "homeScore": 0,
-      "awayScore": 0,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401915366"
     },
     {
@@ -2807,9 +2807,9 @@
       "awayTeam": "Fenerbahçe",
       "stadium": "Raiffeisen Arena (Linz)",
       "city": "Linz",
-      "status": "LIVE",
-      "homeScore": 0,
-      "awayScore": 0,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "espnId": "401915281"
     },
     {

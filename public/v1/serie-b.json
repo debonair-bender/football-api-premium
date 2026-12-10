@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-10T06:53:44.344519Z",
+  "generatedAt": "2026-12-10T13:43:58.558947Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-09T20:15:09.908798+00:00",
+    "calendarUpdatedAt": "2026-12-10T13:43:57.414225+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -2211,9 +2211,9 @@
       "kickoffUtc": "2026-12-09T19:00:00Z",
       "round": 16,
       "venue": "Stadio Carlo Castellani - Computer Gross Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "homeScore": 0,
-      "awayScore": 1,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": []
     },
@@ -2225,9 +2225,9 @@
       "kickoffUtc": "2026-12-09T19:00:00Z",
       "round": 16,
       "venue": "Stadio Renzo Barbera",
-      "status": "LIVE",
-      "homeScore": 1,
-      "awayScore": 1,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": []
     },
@@ -2239,8 +2239,8 @@
       "kickoffUtc": "2026-12-09T19:00:00Z",
       "round": 16,
       "venue": "Stadio Città di Arezzo",
-      "status": "LIVE",
-      "homeScore": 1,
+      "status": "FINISHED",
+      "homeScore": 2,
       "awayScore": 1,
       "minute": null,
       "broadcasts": []
@@ -2253,9 +2253,9 @@
       "kickoffUtc": "2026-12-09T19:00:00Z",
       "round": 16,
       "venue": "Stadio Nicola Ceravolo",
-      "status": "LIVE",
-      "homeScore": 1,
-      "awayScore": 0,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": []
     },
