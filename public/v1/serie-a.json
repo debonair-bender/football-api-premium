@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-10T13:43:58.558947Z",
+  "generatedAt": "2026-12-11T00:13:15.556300Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-08T01:33:56.391448+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
     ],
-    "epgUpdatedAt": "2026-12-10T06:53:42.590846Z",
+    "epgUpdatedAt": "2026-12-11T00:13:13.837238Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -2075,6 +2075,17 @@
       "minute": null,
       "broadcasts": [
         {
+          "programmeId": "00cc207e32209089bd1ca14d",
+          "channelId": "SkySport251.it",
+          "startUtc": "2026-12-12T19:00:00Z",
+          "endUtc": "2026-12-12T23:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 251",
+          "channelAliases": []
+        },
+        {
           "programmeId": "52d86a2f6ac569548c73a865",
           "channelId": "SkySport4K.it",
           "startUtc": "2026-12-12T19:45:00Z",
@@ -2175,6 +2186,17 @@
       "minute": null,
       "broadcasts": [
         {
+          "programmeId": "281393c81a20cfd8c1a3f0cf",
+          "channelId": "SkySport251.it",
+          "startUtc": "2026-12-13T16:00:00Z",
+          "endUtc": "2026-12-13T20:15:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 251",
+          "channelAliases": []
+        },
+        {
           "programmeId": "c60dbacdac228b5ae96add3b",
           "channelId": "SkySport4K.it",
           "startUtc": "2026-12-13T17:00:00Z",
@@ -2259,6 +2281,17 @@
       "awayScore": null,
       "minute": null,
       "broadcasts": [
+        {
+          "programmeId": "9e7fd68d933e081f5a7de926",
+          "channelId": "SkySport251.it",
+          "startUtc": "2026-12-14T19:00:00Z",
+          "endUtc": "2026-12-14T23:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time",
+          "channelName": "IT - Sky Sport 251",
+          "channelAliases": []
+        },
         {
           "programmeId": "5d0d88d48fa20207204730c2",
           "channelId": "SkySport4K.it",
