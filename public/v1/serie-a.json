@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-11T08:59:49.045063Z",
+  "generatedAt": "2026-12-11T15:12:22.917187Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-08T01:33:56.391448+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
     ],
-    "epgUpdatedAt": "2026-12-11T00:13:13.837238Z",
+    "epgUpdatedAt": "2026-12-11T15:12:20.912736Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -2086,9 +2086,9 @@
           "channelAliases": []
         },
         {
-          "programmeId": "52d86a2f6ac569548c73a865",
+          "programmeId": "342a5c9bd1817ee07beb2a86",
           "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-12T19:45:00Z",
+          "startUtc": "2026-12-12T19:40:00Z",
           "endUtc": "2026-12-12T21:45:00Z",
           "broadcastType": "live",
           "confidence": "high",
@@ -2099,9 +2099,9 @@
           ]
         },
         {
-          "programmeId": "9e82b081f6eefa040728dc13",
+          "programmeId": "e11c23619306402ac62aaf90",
           "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-12T19:45:00Z",
+          "startUtc": "2026-12-12T19:40:00Z",
           "endUtc": "2026-12-12T21:45:00Z",
           "broadcastType": "live",
           "confidence": "high",

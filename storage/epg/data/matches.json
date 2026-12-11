@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:13:13.837238Z",
+  "updatedAt": "2026-12-11T15:12:20.912736Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -124,18 +124,18 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "52d86a2f6ac569548c73a865",
+          "programmeId": "342a5c9bd1817ee07beb2a86",
           "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-12T19:45:00Z",
+          "startUtc": "2026-12-12T19:40:00Z",
           "endUtc": "2026-12-12T21:45:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "9e82b081f6eefa040728dc13",
+          "programmeId": "e11c23619306402ac62aaf90",
           "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-12T19:45:00Z",
+          "startUtc": "2026-12-12T19:40:00Z",
           "endUtc": "2026-12-12T21:45:00Z",
           "broadcastType": "live",
           "confidence": "high",
