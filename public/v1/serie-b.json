@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-11T15:12:22.917187Z",
+  "generatedAt": "2026-12-12T05:28:26.505178Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-10T13:43:57.414225+00:00",
+    "calendarUpdatedAt": "2026-12-12T05:28:25.401380+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -2404,10 +2404,10 @@
       "competition": "serie-b",
       "homeTeam": "Hellas Verona",
       "awayTeam": "Cremonese",
-      "kickoffUtc": "2026-12-19T14:00:00Z",
+      "kickoffUtc": "2026-12-18T19:30:00Z",
       "round": 18,
-      "venue": "",
-      "status": "DA GIOCARE",
+      "venue": "Stadio Marcantonio Bentegodi",
+      "status": "SCHEDULED",
       "homeScore": null,
       "awayScore": null,
       "minute": null,

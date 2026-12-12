@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-08T01:33:56.391448+00:00",
+  "updatedAt": "2026-12-12T05:28:24.118674+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2004,9 +2004,9 @@
       "awayTeam": "Frosinone",
       "stadium": "Stadio Friuli",
       "city": "Udine",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 3,
       "espnId": "401874775"
     },
     {
@@ -2145,6 +2145,36 @@
       "espnId": "401874783"
     },
     {
+      "id": "186251",
+      "timestamp": 1797615000,
+      "date": "2026-12-18",
+      "time": "17:30",
+      "round": 16,
+      "homeTeam": "Frosinone",
+      "awayTeam": "Lazio",
+      "stadium": "Stadio Benito Stirpe",
+      "city": "Frosinone",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401875016"
+    },
+    {
+      "id": "186253",
+      "timestamp": 1797623100,
+      "date": "2026-12-18",
+      "time": "19:45",
+      "round": 16,
+      "homeTeam": "Lecce",
+      "awayTeam": "Inter",
+      "stadium": "Via Del Mare",
+      "city": "Lecce",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401874996"
+    },
+    {
       "id": "186244",
       "timestamp": 1797787800,
       "date": "2026-12-20",
@@ -2243,20 +2273,6 @@
       "awayScore": null
     },
     {
-      "id": "186251",
-      "timestamp": 1797787800,
-      "date": "2026-12-20",
-      "time": "17:30",
-      "round": 16,
-      "homeTeam": "Frosinone",
-      "awayTeam": "Lazio",
-      "stadium": "STADIO BENITO STIRPE",
-      "city": "FROSINONE",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "186252",
       "timestamp": 1797787800,
       "date": "2026-12-20",
@@ -2266,20 +2282,6 @@
       "awayTeam": "Monza",
       "stadium": "STADIO PIERLUIGI PENZO",
       "city": "VENICE",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "186253",
-      "timestamp": 1797787800,
-      "date": "2026-12-20",
-      "time": "17:30",
-      "round": 16,
-      "homeTeam": "Lecce",
-      "awayTeam": "Inter",
-      "stadium": "STADIO VIA DEL MARE",
-      "city": "LECCE",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null

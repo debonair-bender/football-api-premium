@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-11T15:12:22.917187Z",
+  "generatedAt": "2026-12-12T05:28:26.505178Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-08T01:33:56.391448+00:00",
+    "calendarUpdatedAt": "2026-12-12T05:28:24.118674+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -1982,9 +1982,9 @@
       "kickoffUtc": "2026-12-11T19:45:00Z",
       "round": 15,
       "venue": "Stadio Friuli",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 3,
       "minute": null,
       "broadcasts": [
         {
@@ -2322,6 +2322,34 @@
       ]
     },
     {
+      "id": "serie-a:2026-2027:186251",
+      "competition": "serie-a",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Lazio",
+      "kickoffUtc": "2026-12-18T17:30:00Z",
+      "round": 16,
+      "venue": "Stadio Benito Stirpe",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "minute": null,
+      "broadcasts": []
+    },
+    {
+      "id": "serie-a:2026-2027:186253",
+      "competition": "serie-a",
+      "homeTeam": "Lecce",
+      "awayTeam": "Inter",
+      "kickoffUtc": "2026-12-18T19:45:00Z",
+      "round": 16,
+      "venue": "Via Del Mare",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "minute": null,
+      "broadcasts": []
+    },
+    {
       "id": "serie-a:2026-2027:186244",
       "competition": "serie-a",
       "homeTeam": "Sassuolo",
@@ -2420,20 +2448,6 @@
       "broadcasts": []
     },
     {
-      "id": "serie-a:2026-2027:186251",
-      "competition": "serie-a",
-      "homeTeam": "Frosinone",
-      "awayTeam": "Lazio",
-      "kickoffUtc": "2026-12-20T17:30:00Z",
-      "round": 16,
-      "venue": "STADIO BENITO STIRPE",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "broadcasts": []
-    },
-    {
       "id": "serie-a:2026-2027:186252",
       "competition": "serie-a",
       "homeTeam": "Venezia",
@@ -2441,20 +2455,6 @@
       "kickoffUtc": "2026-12-20T17:30:00Z",
       "round": 16,
       "venue": "STADIO PIERLUIGI PENZO",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "broadcasts": []
-    },
-    {
-      "id": "serie-a:2026-2027:186253",
-      "competition": "serie-a",
-      "homeTeam": "Lecce",
-      "awayTeam": "Inter",
-      "kickoffUtc": "2026-12-20T17:30:00Z",
-      "round": 16,
-      "venue": "STADIO VIA DEL MARE",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null,
