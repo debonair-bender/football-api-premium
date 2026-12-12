@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-12T05:28:24.118674+00:00",
+  "updatedAt": "2026-12-12T21:48:10.191704+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2019,9 +2019,9 @@
       "awayTeam": "Venezia",
       "stadium": "Unipol Domus",
       "city": "Cagliari",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401874820"
     },
     {
@@ -2034,9 +2034,9 @@
       "awayTeam": "Sassuolo",
       "stadium": "Via Del Mare",
       "city": "Lecce",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401874982"
     },
     {
@@ -2049,9 +2049,9 @@
       "awayTeam": "Bologna",
       "stadium": "Giuseppe Sinigaglia",
       "city": "Como",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 1,
       "espnId": "401874821"
     },
     {
