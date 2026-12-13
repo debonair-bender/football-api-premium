@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-12T21:48:11.358399+00:00",
+  "updatedAt": "2026-12-13T12:24:47.809077+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2466,39 +2466,12 @@
       "round": 18,
       "homeTeam": "Benevento",
       "awayTeam": "Pisa",
-      "stadium": "STADIO CIRO VIGORITO",
-      "city": "BENEVENTO",
-      "status": "DA GIOCARE",
+      "stadium": "Stadio Ciro Vigorito",
+      "city": "Benevento",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "202682",
-      "timestamp": 1797688800,
-      "date": "2026-12-19",
-      "time": "14:00",
-      "round": 18,
-      "homeTeam": "Ascoli",
-      "awayTeam": "Modena",
-      "stadium": "STADIO CINO E LILLO DEL DUCA",
-      "city": "ASCOLI PICENO",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "202683",
-      "timestamp": 1797688800,
-      "date": "2026-12-19",
-      "time": "14:00",
-      "round": 18,
-      "homeTeam": "Empoli",
-      "awayTeam": "Sampdoria",
-      "stadium": "STADIO CARLO CASTELLANI",
-      "city": "EMPOLI",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899488"
     },
     {
       "id": "202684",
@@ -2522,11 +2495,12 @@
       "round": 18,
       "homeTeam": "Juve Stabia",
       "awayTeam": "Mantova",
-      "stadium": "STADIO ROMEO MENTI",
-      "city": "CASTELLAMMARE DI STABIA",
-      "status": "DA GIOCARE",
+      "stadium": "Romeo Menti di Castellammare",
+      "city": "Castellammare di Stabia",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899483"
     },
     {
       "id": "202686",
@@ -2536,11 +2510,12 @@
       "round": 18,
       "homeTeam": "Padova",
       "awayTeam": "Cesena",
-      "stadium": "STADIO EUGANEO",
-      "city": "PADOVA",
-      "status": "DA GIOCARE",
+      "stadium": "Euganeo",
+      "city": "Padova",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899481"
     },
     {
       "id": "202687",
@@ -2550,11 +2525,12 @@
       "round": 18,
       "homeTeam": "Carrarese",
       "awayTeam": "Avellino",
-      "stadium": "STADIO DEI MARMI",
-      "city": "CARRARA",
-      "status": "DA GIOCARE",
+      "stadium": "Dei Marmi",
+      "city": "Carrara",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899487"
     },
     {
       "id": "202688",
@@ -2564,11 +2540,12 @@
       "round": 18,
       "homeTeam": "Vicenza Virtus",
       "awayTeam": "Sudtirol",
-      "stadium": "STADIO ROMEO MENTI",
-      "city": "VICENZA",
-      "status": "DA GIOCARE",
+      "stadium": "Romeo Menti di Vicenza",
+      "city": "Vicenza",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899482"
     },
     {
       "id": "202689",
@@ -2583,6 +2560,36 @@
       "status": "DA GIOCARE",
       "homeScore": null,
       "awayScore": null
+    },
+    {
+      "id": "202683",
+      "timestamp": 1797696900,
+      "date": "2026-12-19",
+      "time": "16:15",
+      "round": 18,
+      "homeTeam": "Empoli",
+      "awayTeam": "Sampdoria",
+      "stadium": "Stadio Carlo Castellani - Computer Gross Arena",
+      "city": "Empoli",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899485"
+    },
+    {
+      "id": "202682",
+      "timestamp": 1797705000,
+      "date": "2026-12-19",
+      "time": "18:30",
+      "round": 18,
+      "homeTeam": "Ascoli",
+      "awayTeam": "Modena",
+      "stadium": "Stadio Cino e Lillo Del Duca",
+      "city": "Ascoli Piceno",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899489"
     },
     {
       "id": "202690",
