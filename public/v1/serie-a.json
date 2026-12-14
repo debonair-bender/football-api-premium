@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-13T13:30:24.105486Z",
+  "generatedAt": "2026-12-14T05:06:43.995044Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-13T12:24:47.225453+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
     ],
-    "epgUpdatedAt": "2026-12-13T13:30:22.334104Z",
+    "epgUpdatedAt": "2026-12-14T05:06:41.978716Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -2042,22 +2042,7 @@
       "homeScore": 1,
       "awayScore": 1,
       "minute": null,
-      "broadcasts": [
-        {
-          "programmeId": "167a4f5c97810a7553e12357",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-13T10:30:00Z",
-          "endUtc": "2026-12-13T13:30:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - ZONA DAZN",
-          "channelAliases": [
-            "Zona DAZN",
-            "Zona DAZN 1"
-          ]
-        }
-      ]
+      "broadcasts": []
     },
     {
       "id": "serie-a:2026-2027:186240",
@@ -2071,22 +2056,7 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": [
-        {
-          "programmeId": "b811830842942ada338425b6",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-13T13:30:00Z",
-          "endUtc": "2026-12-13T15:55:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - ZONA DAZN",
-          "channelAliases": [
-            "Zona DAZN",
-            "Zona DAZN 1"
-          ]
-        }
-      ]
+      "broadcasts": []
     },
     {
       "id": "serie-a:2026-2027:186241",
@@ -2100,46 +2070,7 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": [
-        {
-          "programmeId": "281393c81a20cfd8c1a3f0cf",
-          "channelId": "SkySport251.it",
-          "startUtc": "2026-12-13T16:00:00Z",
-          "endUtc": "2026-12-13T20:15:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - Sky Sport 251",
-          "channelAliases": []
-        },
-        {
-          "programmeId": "5587da08878f4ba5e6bade8c",
-          "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-13T16:55:00Z",
-          "endUtc": "2026-12-13T18:55:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - Sky Sport 4K",
-          "channelAliases": [
-            "Sky Sport 4K"
-          ]
-        },
-        {
-          "programmeId": "056bde72e343544510de7f4e",
-          "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-13T16:55:00Z",
-          "endUtc": "2026-12-13T19:00:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - Sky Sport Calcio",
-          "channelAliases": [
-            "Sky Sport Calcio",
-            "Sky Calcio"
-          ]
-        }
-      ]
+      "broadcasts": []
     },
     {
       "id": "serie-a:2026-2027:186236",
@@ -2153,22 +2084,7 @@
       "homeScore": null,
       "awayScore": null,
       "minute": null,
-      "broadcasts": [
-        {
-          "programmeId": "15399ec95cf5752c0c382a54",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-13T18:30:00Z",
-          "endUtc": "2026-12-13T23:30:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - ZONA DAZN",
-          "channelAliases": [
-            "Zona DAZN",
-            "Zona DAZN 1"
-          ]
-        }
-      ]
+      "broadcasts": []
     },
     {
       "id": "serie-a:2026-2027:186239",
