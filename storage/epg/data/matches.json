@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:06:41.978716Z",
+  "updatedAt": "2026-12-14T22:42:59.037208Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -145,15 +145,6 @@
       "broadcasts": []
     },
     {
-      "fixtureId": "serie-b:202684",
-      "calendarId": "202684",
-      "competition": "serie-b",
-      "homeTeam": "Palermo",
-      "awayTeam": "Virtus Entella",
-      "kickoffUtc": "2026-12-19T14:00:00Z",
-      "broadcasts": []
-    },
-    {
       "fixtureId": "serie-b:202685",
       "calendarId": "202685",
       "competition": "serie-b",
@@ -186,15 +177,6 @@
       "competition": "serie-b",
       "homeTeam": "Vicenza Virtus",
       "awayTeam": "Sudtirol",
-      "kickoffUtc": "2026-12-19T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202689",
-      "calendarId": "202689",
-      "competition": "serie-b",
-      "homeTeam": "Catanzaro",
-      "awayTeam": "Arezzo",
       "kickoffUtc": "2026-12-19T14:00:00Z",
       "broadcasts": []
     },
@@ -254,30 +236,12 @@
       ]
     },
     {
-      "fixtureId": "serie-a:186246",
-      "calendarId": "186246",
-      "competition": "serie-a",
-      "homeTeam": "Genoa",
-      "awayTeam": "Udinese",
-      "kickoffUtc": "2026-12-20T17:30:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-a:186248",
-      "calendarId": "186248",
-      "competition": "serie-a",
-      "homeTeam": "Atalanta",
-      "awayTeam": "Napoli",
-      "kickoffUtc": "2026-12-20T17:30:00Z",
-      "broadcasts": []
-    },
-    {
       "fixtureId": "serie-a:186249",
       "calendarId": "186249",
       "competition": "serie-a",
       "homeTeam": "Fiorentina",
       "awayTeam": "Bologna",
-      "kickoffUtc": "2026-12-20T17:30:00Z",
+      "kickoffUtc": "2026-12-20T11:30:00Z",
       "broadcasts": []
     },
     {
@@ -286,7 +250,7 @@
       "competition": "serie-a",
       "homeTeam": "Torino",
       "awayTeam": "Cagliari",
-      "kickoffUtc": "2026-12-20T17:30:00Z",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
       "broadcasts": []
     },
     {
@@ -295,7 +259,43 @@
       "competition": "serie-a",
       "homeTeam": "Venezia",
       "awayTeam": "Monza",
-      "kickoffUtc": "2026-12-20T17:30:00Z",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-b:202689",
+      "calendarId": "202689",
+      "competition": "serie-b",
+      "homeTeam": "Catanzaro",
+      "awayTeam": "Arezzo",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-b:202684",
+      "calendarId": "202684",
+      "competition": "serie-b",
+      "homeTeam": "Palermo",
+      "awayTeam": "Virtus Entella",
+      "kickoffUtc": "2026-12-20T16:15:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186246",
+      "calendarId": "186246",
+      "competition": "serie-a",
+      "homeTeam": "Genoa",
+      "awayTeam": "Udinese",
+      "kickoffUtc": "2026-12-20T17:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186248",
+      "calendarId": "186248",
+      "competition": "serie-a",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Napoli",
+      "kickoffUtc": "2026-12-20T19:45:00Z",
       "broadcasts": []
     }
   ]

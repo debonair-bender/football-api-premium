@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-14T05:06:41.978716Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-14T22:42:59.037208Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -21,21 +21,21 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 18/12 20:45 | Lecce - Inter | serie-a | IT - ZONA DAZN (live, high) |
 | 19/12 15:00 | Sassuolo - Parma | serie-a | IT - ZONA DAZN (live, high) |
 | 19/12 15:00 | Benevento - Pisa | serie-b | Nessuna associazione |
-| 19/12 15:00 | Palermo - Virtus Entella | serie-b | Nessuna associazione |
 | 19/12 15:00 | Juve Stabia - Mantova | serie-b | Nessuna associazione |
 | 19/12 15:00 | Padova - Cesena | serie-b | Nessuna associazione |
 | 19/12 15:00 | Carrarese - Avellino | serie-b | Nessuna associazione |
 | 19/12 15:00 | Vicenza Virtus - Sudtirol | serie-b | Nessuna associazione |
-| 19/12 15:00 | Catanzaro - Arezzo | serie-b | Nessuna associazione |
 | 19/12 17:15 | Empoli - Sampdoria | serie-b | Nessuna associazione |
 | 19/12 18:00 | AC Milan - Como | serie-a | Nessuna associazione |
 | 19/12 19:30 | Ascoli - Modena | serie-b | Nessuna associazione |
 | 19/12 20:45 | AS Roma - Juventus | serie-a | IT - Sky Sport 4K (live, high); IT - Sky Sport Calcio (live, high) |
-| 20/12 18:30 | Genoa - Udinese | serie-a | Nessuna associazione |
-| 20/12 18:30 | Atalanta - Napoli | serie-a | Nessuna associazione |
-| 20/12 18:30 | Fiorentina - Bologna | serie-a | Nessuna associazione |
-| 20/12 18:30 | Torino - Cagliari | serie-a | Nessuna associazione |
-| 20/12 18:30 | Venezia - Monza | serie-a | Nessuna associazione |
+| 20/12 12:30 | Fiorentina - Bologna | serie-a | Nessuna associazione |
+| 20/12 15:00 | Torino - Cagliari | serie-a | Nessuna associazione |
+| 20/12 15:00 | Venezia - Monza | serie-a | Nessuna associazione |
+| 20/12 15:00 | Catanzaro - Arezzo | serie-b | Nessuna associazione |
+| 20/12 17:15 | Palermo - Virtus Entella | serie-b | Nessuna associazione |
+| 20/12 18:00 | Genoa - Udinese | serie-a | Nessuna associazione |
+| 20/12 20:45 | Atalanta - Napoli | serie-a | Nessuna associazione |
 
 ## Catalogo EPG filtrato
 
