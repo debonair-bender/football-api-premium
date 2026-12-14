@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-13T12:24:47.809077+00:00",
+  "updatedAt": "2026-12-14T07:30:00.048171+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2378,9 +2378,9 @@
       "awayTeam": "Carrarese",
       "stadium": "Stadio Giovanni Zini",
       "city": "Cremona",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "espnId": "401899497"
     },
     {
@@ -2393,9 +2393,9 @@
       "awayTeam": "Arezzo",
       "stadium": "Comunale Aldo Gastaldi",
       "city": "Chiavari",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401899490"
     },
     {
@@ -2408,9 +2408,9 @@
       "awayTeam": "Hellas Verona",
       "stadium": "Stadio Druso",
       "city": "Bolzano",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899491"
     },
     {
@@ -2423,9 +2423,9 @@
       "awayTeam": "Empoli",
       "stadium": "Partenio",
       "city": "Avellino",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 4,
+      "awayScore": 3,
       "espnId": "401899499"
     },
     {
@@ -2438,9 +2438,9 @@
       "awayTeam": "Catanzaro",
       "stadium": "Alberto Braglia",
       "city": "Modena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899494"
     },
     {
@@ -2472,20 +2472,6 @@
       "homeScore": null,
       "awayScore": null,
       "espnId": "401899488"
-    },
-    {
-      "id": "202684",
-      "timestamp": 1797688800,
-      "date": "2026-12-19",
-      "time": "14:00",
-      "round": 18,
-      "homeTeam": "Palermo",
-      "awayTeam": "Virtus Entella",
-      "stadium": "STADIO RENZO BARBERA",
-      "city": "PALERMO",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
     },
     {
       "id": "202685",
@@ -2548,20 +2534,6 @@
       "espnId": "401899482"
     },
     {
-      "id": "202689",
-      "timestamp": 1797688800,
-      "date": "2026-12-19",
-      "time": "14:00",
-      "round": 18,
-      "homeTeam": "Catanzaro",
-      "awayTeam": "Arezzo",
-      "stadium": "STADIO NICOLA CERAVOLO",
-      "city": "CATANZARO",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "202683",
       "timestamp": 1797696900,
       "date": "2026-12-19",
@@ -2590,6 +2562,36 @@
       "homeScore": null,
       "awayScore": null,
       "espnId": "401899489"
+    },
+    {
+      "id": "202689",
+      "timestamp": 1797775200,
+      "date": "2026-12-20",
+      "time": "14:00",
+      "round": 18,
+      "homeTeam": "Catanzaro",
+      "awayTeam": "Arezzo",
+      "stadium": "Stadio Nicola Ceravolo",
+      "city": "Catanzaro",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899486"
+    },
+    {
+      "id": "202684",
+      "timestamp": 1797783300,
+      "date": "2026-12-20",
+      "time": "16:15",
+      "round": 18,
+      "homeTeam": "Palermo",
+      "awayTeam": "Virtus Entella",
+      "stadium": "Stadio Renzo Barbera",
+      "city": "Palermo",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899480"
     },
     {
       "id": "202690",
