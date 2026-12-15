@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-14T22:43:04.408252Z",
+  "generatedAt": "2026-12-15T09:46:02.137328Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-14T07:29:59.196397+00:00",
+    "calendarUpdatedAt": "2026-12-15T09:45:57.919353+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -2094,9 +2094,9 @@
       "kickoffUtc": "2026-12-14T17:30:00Z",
       "round": 15,
       "venue": "New Balance Arena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 3,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": [
         {
@@ -2123,9 +2123,9 @@
       "kickoffUtc": "2026-12-14T19:45:00Z",
       "round": 15,
       "venue": "Allianz Stadium",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": [
         {
