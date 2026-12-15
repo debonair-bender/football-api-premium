@@ -1,65 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T22:42:59.037208Z",
+  "updatedAt": "2026-12-15T16:50:10.014038Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
-    {
-      "fixtureId": "serie-a:186239",
-      "calendarId": "186239",
-      "competition": "serie-a",
-      "homeTeam": "Atalanta",
-      "awayTeam": "Genoa",
-      "kickoffUtc": "2026-12-14T17:30:00Z",
-      "broadcasts": [
-        {
-          "programmeId": "b5a39dd298a19aa0cc7abfc5",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-14T17:00:00Z",
-          "endUtc": "2026-12-14T20:15:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        }
-      ]
-    },
-    {
-      "fixtureId": "serie-a:186238",
-      "calendarId": "186238",
-      "competition": "serie-a",
-      "homeTeam": "Juventus",
-      "awayTeam": "Monza",
-      "kickoffUtc": "2026-12-14T19:45:00Z",
-      "broadcasts": [
-        {
-          "programmeId": "9e7fd68d933e081f5a7de926",
-          "channelId": "SkySport251.it",
-          "startUtc": "2026-12-14T19:00:00Z",
-          "endUtc": "2026-12-14T23:30:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        },
-        {
-          "programmeId": "533728d0e3a6b41586517b77",
-          "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-14T19:40:00Z",
-          "endUtc": "2026-12-14T21:45:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        },
-        {
-          "programmeId": "c31d581616af844918444d35",
-          "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-14T19:40:00Z",
-          "endUtc": "2026-12-14T21:45:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        }
-      ]
-    },
     {
       "fixtureId": "serie-a:186251",
       "calendarId": "186251",
@@ -242,7 +186,17 @@
       "homeTeam": "Fiorentina",
       "awayTeam": "Bologna",
       "kickoffUtc": "2026-12-20T11:30:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "68f420bd164c9b87c09a4f87",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-20T11:30:00Z",
+          "endUtc": "2026-12-20T12:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "serie-a:186250",
@@ -251,7 +205,17 @@
       "homeTeam": "Torino",
       "awayTeam": "Cagliari",
       "kickoffUtc": "2026-12-20T14:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "a0affd062638c56dcf469f0c",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-20T14:01:00Z",
+          "endUtc": "2026-12-20T16:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "serie-a:186252",
@@ -287,7 +251,26 @@
       "homeTeam": "Genoa",
       "awayTeam": "Udinese",
       "kickoffUtc": "2026-12-20T17:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "776f79982e8a207cfdb3d95d",
+          "channelId": "SkySport4K.it",
+          "startUtc": "2026-12-20T17:00:00Z",
+          "endUtc": "2026-12-20T19:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
+        {
+          "programmeId": "a02d6be0f571debc01dbb596",
+          "channelId": "SkySportCalcio.it",
+          "startUtc": "2026-12-20T17:00:00Z",
+          "endUtc": "2026-12-20T19:00:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "serie-a:186248",
@@ -296,7 +279,17 @@
       "homeTeam": "Atalanta",
       "awayTeam": "Napoli",
       "kickoffUtc": "2026-12-20T19:45:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "a58411d8b6f79e7aa7d428f2",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-20T19:45:00Z",
+          "endUtc": "2026-12-20T23:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     }
   ]
 }
