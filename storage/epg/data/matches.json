@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:50:10.014038Z",
+  "updatedAt": "2026-12-16T08:04:21.643352Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -12,6 +12,15 @@
       "awayTeam": "Lazio",
       "kickoffUtc": "2026-12-18T17:30:00Z",
       "broadcasts": [
+        {
+          "programmeId": "7d2731e4fd493678b6f5ade5",
+          "channelId": "SkySport251.it",
+          "startUtc": "2026-12-18T17:00:00Z",
+          "endUtc": "2026-12-18T20:45:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
         {
           "programmeId": "4adcc75309980c4d47e96d7c",
           "channelId": "SkySport4K.it",
@@ -160,6 +169,15 @@
       "kickoffUtc": "2026-12-19T19:45:00Z",
       "broadcasts": [
         {
+          "programmeId": "0a06203d61f60c8d5f7a163d",
+          "channelId": "SkySport251.it",
+          "startUtc": "2026-12-19T18:30:00Z",
+          "endUtc": "2026-12-19T23:30:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
+        {
           "programmeId": "4861ef1d3b338cea74678296",
           "channelId": "SkySport4K.it",
           "startUtc": "2026-12-19T19:45:00Z",
@@ -252,6 +270,15 @@
       "awayTeam": "Udinese",
       "kickoffUtc": "2026-12-20T17:00:00Z",
       "broadcasts": [
+        {
+          "programmeId": "b9bb947c0b86bb701bdd2151",
+          "channelId": "SkySport251.it",
+          "startUtc": "2026-12-20T16:00:00Z",
+          "endUtc": "2026-12-20T20:15:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        },
         {
           "programmeId": "776f79982e8a207cfdb3d95d",
           "channelId": "SkySport4K.it",
