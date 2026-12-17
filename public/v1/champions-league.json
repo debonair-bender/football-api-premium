@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "champions-league",
   "season": "2026-2027",
-  "generatedAt": "2026-12-17T12:38:31.440581Z",
+  "generatedAt": "2026-12-17T15:06:18.932931Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-10T13:43:58.458258+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:03.763456+00:00",
       "2026-11-25T00:07:03.773459+00:00"
     ],
-    "epgUpdatedAt": "2026-12-17T07:19:25.314877Z",
+    "epgUpdatedAt": "2026-12-17T15:06:16.998295Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
