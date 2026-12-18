@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-14T07:30:00.048171+00:00",
+  "updatedAt": "2026-12-18T21:42:59.633197+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2453,9 +2453,9 @@
       "awayTeam": "Cremonese",
       "stadium": "Stadio Marcantonio Bentegodi",
       "city": "Verona",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "espnId": "401899484"
     },
     {

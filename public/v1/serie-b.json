@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-18T18:08:47.539663Z",
+  "generatedAt": "2026-12-18T21:43:00.328046Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-14T07:30:00.048171+00:00",
+    "calendarUpdatedAt": "2026-12-18T21:42:59.633197+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -2407,9 +2407,9 @@
       "kickoffUtc": "2026-12-18T19:30:00Z",
       "round": 18,
       "venue": "Stadio Marcantonio Bentegodi",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": []
     },
