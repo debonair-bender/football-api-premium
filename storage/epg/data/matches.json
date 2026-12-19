@@ -1,74 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T22:00:36.060364Z",
+  "updatedAt": "2026-12-19T01:19:46.095875Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
-    {
-      "fixtureId": "serie-a:186251",
-      "calendarId": "186251",
-      "competition": "serie-a",
-      "homeTeam": "Frosinone",
-      "awayTeam": "Lazio",
-      "kickoffUtc": "2026-12-18T17:30:00Z",
-      "broadcasts": [
-        {
-          "programmeId": "7d2731e4fd493678b6f5ade5",
-          "channelId": "SkySport251.it",
-          "startUtc": "2026-12-18T17:00:00Z",
-          "endUtc": "2026-12-18T20:45:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        },
-        {
-          "programmeId": "f7588268ddab1b6f2b46c528",
-          "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-18T17:25:00Z",
-          "endUtc": "2026-12-18T19:30:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        },
-        {
-          "programmeId": "4c475e26d9a838ac4b469034",
-          "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-18T17:25:00Z",
-          "endUtc": "2026-12-18T19:30:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        }
-      ]
-    },
-    {
-      "fixtureId": "serie-b:202680",
-      "calendarId": "202680",
-      "competition": "serie-b",
-      "homeTeam": "Hellas Verona",
-      "awayTeam": "Cremonese",
-      "kickoffUtc": "2026-12-18T19:30:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-a:186253",
-      "calendarId": "186253",
-      "competition": "serie-a",
-      "homeTeam": "Lecce",
-      "awayTeam": "Inter",
-      "kickoffUtc": "2026-12-18T19:45:00Z",
-      "broadcasts": [
-        {
-          "programmeId": "112a4a6af4a35a0cfd0ed339",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-18T19:45:00Z",
-          "endUtc": "2026-12-18T22:15:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time"
-        }
-      ]
-    },
     {
       "fixtureId": "serie-a:186244",
       "calendarId": "186244",
