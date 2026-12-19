@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:19:46.095875Z",
+  "updatedAt": "2026-12-19T07:56:28.815714Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -13,10 +13,10 @@
       "kickoffUtc": "2026-12-19T14:00:00Z",
       "broadcasts": [
         {
-          "programmeId": "673beae1db77d288e3f10529",
+          "programmeId": "038294bfdde94f7ce9d74835",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-19T14:00:00Z",
-          "endUtc": "2026-12-19T17:30:00Z",
+          "startUtc": "2026-12-19T13:45:00Z",
+          "endUtc": "2026-12-19T16:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -84,7 +84,17 @@
       "homeTeam": "AC Milan",
       "awayTeam": "Como",
       "kickoffUtc": "2026-12-19T17:00:00Z",
-      "broadcasts": []
+      "broadcasts": [
+        {
+          "programmeId": "878d07e9033b7658fcd9fa76",
+          "channelId": "ZONADAZN.it",
+          "startUtc": "2026-12-19T16:00:00Z",
+          "endUtc": "2026-12-19T19:50:00Z",
+          "broadcastType": "live",
+          "confidence": "high",
+          "evidence": "teams_in_title_and_time"
+        }
+      ]
     },
     {
       "fixtureId": "serie-b:202682",
@@ -141,10 +151,10 @@
       "kickoffUtc": "2026-12-20T11:30:00Z",
       "broadcasts": [
         {
-          "programmeId": "68f420bd164c9b87c09a4f87",
+          "programmeId": "8ad6bdfaca3c80aaeae5707b",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-20T11:30:00Z",
-          "endUtc": "2026-12-20T12:00:00Z",
+          "startUtc": "2026-12-20T11:00:00Z",
+          "endUtc": "2026-12-20T13:45:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -160,10 +170,10 @@
       "kickoffUtc": "2026-12-20T14:00:00Z",
       "broadcasts": [
         {
-          "programmeId": "a0affd062638c56dcf469f0c",
+          "programmeId": "693858c9388d4a68b765aa6e",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-20T14:01:00Z",
-          "endUtc": "2026-12-20T16:00:00Z",
+          "startUtc": "2026-12-20T13:45:00Z",
+          "endUtc": "2026-12-20T15:55:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
@@ -215,18 +225,18 @@
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "776f79982e8a207cfdb3d95d",
+          "programmeId": "6c8ff6b53d08c385d9de9dd0",
           "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-20T17:00:00Z",
+          "startUtc": "2026-12-20T16:55:00Z",
           "endUtc": "2026-12-20T19:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
           "evidence": "teams_in_title_and_time"
         },
         {
-          "programmeId": "a02d6be0f571debc01dbb596",
+          "programmeId": "0640196d9fcae528e42a211a",
           "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-20T17:00:00Z",
+          "startUtc": "2026-12-20T16:55:00Z",
           "endUtc": "2026-12-20T19:00:00Z",
           "broadcastType": "live",
           "confidence": "high",
@@ -243,9 +253,9 @@
       "kickoffUtc": "2026-12-20T19:45:00Z",
       "broadcasts": [
         {
-          "programmeId": "a58411d8b6f79e7aa7d428f2",
+          "programmeId": "ba2dc31eb63e0b32ec1c6bcd",
           "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-20T19:45:00Z",
+          "startUtc": "2026-12-20T18:30:00Z",
           "endUtc": "2026-12-20T23:30:00Z",
           "broadcastType": "live",
           "confidence": "high",
