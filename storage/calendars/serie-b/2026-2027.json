@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-18T21:42:59.633197+00:00",
+  "updatedAt": "2026-12-19T16:43:13.406862+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2468,9 +2468,9 @@
       "awayTeam": "Pisa",
       "stadium": "Stadio Ciro Vigorito",
       "city": "Benevento",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 4,
+      "awayScore": 1,
       "espnId": "401899488"
     },
     {
@@ -2483,9 +2483,9 @@
       "awayTeam": "Mantova",
       "stadium": "Romeo Menti di Castellammare",
       "city": "Castellammare di Stabia",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 2,
       "espnId": "401899483"
     },
     {
@@ -2498,9 +2498,9 @@
       "awayTeam": "Cesena",
       "stadium": "Euganeo",
       "city": "Padova",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 0,
       "espnId": "401899481"
     },
     {
@@ -2513,9 +2513,9 @@
       "awayTeam": "Avellino",
       "stadium": "Dei Marmi",
       "city": "Carrara",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899487"
     },
     {
@@ -2528,9 +2528,9 @@
       "awayTeam": "Sudtirol",
       "stadium": "Romeo Menti di Vicenza",
       "city": "Vicenza",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401899482"
     },
     {
@@ -2543,9 +2543,9 @@
       "awayTeam": "Sampdoria",
       "stadium": "Stadio Carlo Castellani - Computer Gross Arena",
       "city": "Empoli",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899485"
     },
     {

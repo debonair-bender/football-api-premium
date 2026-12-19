@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-19T14:12:45.471838Z",
+  "generatedAt": "2026-12-19T16:43:14.903331Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-18T21:42:58.533649+00:00",
+    "calendarUpdatedAt": "2026-12-19T16:43:11.631673+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -2150,9 +2150,9 @@
       "kickoffUtc": "2026-12-19T14:00:00Z",
       "round": 16,
       "venue": "Mapei Stadium",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 4,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": [
         {

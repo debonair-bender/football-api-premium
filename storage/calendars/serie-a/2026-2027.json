@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-18T21:42:58.533649+00:00",
+  "updatedAt": "2026-12-19T16:43:11.631673+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2184,9 +2184,9 @@
       "awayTeam": "Parma",
       "stadium": "Mapei Stadium",
       "city": "Reggio Emilia",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 4,
+      "awayScore": 1,
       "espnId": "401874973"
     },
     {
