@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-19T18:28:23.726769Z",
+  "generatedAt": "2026-12-19T20:59:29.570895Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-19T16:43:13.406862+00:00",
+    "calendarUpdatedAt": "2026-12-19T20:59:29.090953+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -2491,8 +2491,8 @@
       "kickoffUtc": "2026-12-19T16:15:00Z",
       "round": 18,
       "venue": "Stadio Carlo Castellani - Computer Gross Arena",
-      "status": "LIVE",
-      "homeScore": 1,
+      "status": "FINISHED",
+      "homeScore": 2,
       "awayScore": 0,
       "minute": null,
       "broadcasts": []
@@ -2505,9 +2505,9 @@
       "kickoffUtc": "2026-12-19T18:30:00Z",
       "round": 18,
       "venue": "Stadio Cino e Lillo Del Duca",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": []
     },

@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-19T16:43:11.631673+00:00",
+  "updatedAt": "2026-12-19T20:59:28.477022+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2199,9 +2199,9 @@
       "awayTeam": "Como",
       "stadium": "San Siro",
       "city": "Milano",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401875044"
     },
     {
@@ -2214,9 +2214,9 @@
       "awayTeam": "Juventus",
       "stadium": "Olimpico",
       "city": "Roma",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 2,
       "espnId": "401874813"
     },
     {

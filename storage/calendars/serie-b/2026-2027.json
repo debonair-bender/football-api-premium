@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-19T16:43:13.406862+00:00",
+  "updatedAt": "2026-12-19T20:59:29.090953+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2543,8 +2543,8 @@
       "awayTeam": "Sampdoria",
       "stadium": "Stadio Carlo Castellani - Computer Gross Arena",
       "city": "Empoli",
-      "status": "LIVE",
-      "homeScore": 1,
+      "status": "FINISHED",
+      "homeScore": 2,
       "awayScore": 0,
       "espnId": "401899485"
     },
@@ -2558,9 +2558,9 @@
       "awayTeam": "Modena",
       "stadium": "Stadio Cino e Lillo Del Duca",
       "city": "Ascoli Piceno",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 2,
       "espnId": "401899489"
     },
     {
