@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-19T20:59:28.477022+00:00",
+  "updatedAt": "2026-12-20T04:12:23.952161+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2214,9 +2214,9 @@
       "awayTeam": "Juventus",
       "stadium": "Olimpico",
       "city": "Roma",
-      "status": "LIVE",
+      "status": "FINISHED",
       "homeScore": 0,
-      "awayScore": 2,
+      "awayScore": 3,
       "espnId": "401874813"
     },
     {

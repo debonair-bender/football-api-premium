@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-20T00:59:23.527469Z",
+  "generatedAt": "2026-12-20T04:12:25.181540Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-19T20:59:28.477022+00:00",
+    "calendarUpdatedAt": "2026-12-20T04:12:23.952161+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -2208,9 +2208,9 @@
       "kickoffUtc": "2026-12-19T19:45:00Z",
       "round": 16,
       "venue": "Olimpico",
-      "status": "LIVE",
+      "status": "FINISHED",
       "homeScore": 0,
-      "awayScore": 2,
+      "awayScore": 3,
       "minute": null,
       "broadcasts": [
         {

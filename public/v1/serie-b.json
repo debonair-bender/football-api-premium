@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-20T00:59:23.527469Z",
+  "generatedAt": "2026-12-20T04:12:25.181540Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-19T20:59:29.090953+00:00",
+    "calendarUpdatedAt": "2026-12-20T04:12:24.563178+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -2540,6 +2540,20 @@
       "broadcasts": []
     },
     {
+      "id": "serie-b:2026-2027:202694",
+      "competition": "serie-b",
+      "homeTeam": "Avellino",
+      "awayTeam": "Juve Stabia",
+      "kickoffUtc": "2026-12-26T16:15:00Z",
+      "round": 19,
+      "venue": "Partenio",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "minute": null,
+      "broadcasts": []
+    },
+    {
       "id": "serie-b:2026-2027:202690",
       "competition": "serie-b",
       "homeTeam": "Sampdoria",
@@ -2589,20 +2603,6 @@
       "kickoffUtc": "2026-12-27T14:00:00Z",
       "round": 19,
       "venue": "STADIO COMUNALE",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "broadcasts": []
-    },
-    {
-      "id": "serie-b:2026-2027:202694",
-      "competition": "serie-b",
-      "homeTeam": "Avellino",
-      "awayTeam": "Juve Stabia",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "round": 19,
-      "venue": "STADIO PARTENIO-ADRIANO LOMBARDI",
       "status": "DA GIOCARE",
       "homeScore": null,
       "awayScore": null,

@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-19T20:59:29.090953+00:00",
+  "updatedAt": "2026-12-20T04:12:24.563178+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2594,6 +2594,21 @@
       "espnId": "401899480"
     },
     {
+      "id": "202694",
+      "timestamp": 1798301700,
+      "date": "2026-12-26",
+      "time": "16:15",
+      "round": 19,
+      "homeTeam": "Avellino",
+      "awayTeam": "Juve Stabia",
+      "stadium": "Partenio",
+      "city": "Avellino",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899478"
+    },
+    {
       "id": "202690",
       "timestamp": 1798380000,
       "date": "2026-12-27",
@@ -2645,20 +2660,6 @@
       "awayTeam": "Benevento",
       "stadium": "STADIO COMUNALE",
       "city": "CHIAVARI",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "202694",
-      "timestamp": 1798380000,
-      "date": "2026-12-27",
-      "time": "14:00",
-      "round": 19,
-      "homeTeam": "Avellino",
-      "awayTeam": "Juve Stabia",
-      "stadium": "STADIO PARTENIO-ADRIANO LOMBARDI",
-      "city": "AVELLINO",
       "status": "DA GIOCARE",
       "homeScore": null,
       "awayScore": null
