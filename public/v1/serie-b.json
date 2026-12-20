@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-20T18:24:21.129284Z",
+  "generatedAt": "2026-12-20T21:15:41.393770Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-20T17:00:15.267067+00:00",
+    "calendarUpdatedAt": "2026-12-20T21:15:40.755513+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -2533,8 +2533,8 @@
       "kickoffUtc": "2026-12-20T16:15:00Z",
       "round": 18,
       "venue": "Stadio Renzo Barbera",
-      "status": "LIVE",
-      "homeScore": 3,
+      "status": "FINISHED",
+      "homeScore": 5,
       "awayScore": 0,
       "minute": null,
       "broadcasts": []

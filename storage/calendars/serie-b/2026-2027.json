@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-20T17:00:15.267067+00:00",
+  "updatedAt": "2026-12-20T21:15:40.755513+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2588,8 +2588,8 @@
       "awayTeam": "Virtus Entella",
       "stadium": "Stadio Renzo Barbera",
       "city": "Palermo",
-      "status": "LIVE",
-      "homeScore": 3,
+      "status": "FINISHED",
+      "homeScore": 5,
       "awayScore": 0,
       "espnId": "401899480"
     },

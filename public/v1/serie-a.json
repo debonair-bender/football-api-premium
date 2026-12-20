@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-20T18:24:21.129284Z",
+  "generatedAt": "2026-12-20T21:15:41.393770Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-20T17:00:14.160603+00:00",
+    "calendarUpdatedAt": "2026-12-20T21:15:40.084682+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -2264,9 +2264,9 @@
       "kickoffUtc": "2026-12-20T17:00:00Z",
       "round": 16,
       "venue": "Stadio Luigi Ferraris",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": [
         {
@@ -2317,9 +2317,9 @@
       "kickoffUtc": "2026-12-20T19:45:00Z",
       "round": 16,
       "venue": "New Balance Arena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 2,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": [
         {
