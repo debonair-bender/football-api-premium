@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-20T04:12:23.952161+00:00",
+  "updatedAt": "2026-12-20T11:48:13.128166+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2229,9 +2229,9 @@
       "awayTeam": "Bologna",
       "stadium": "Stadio Artemio Franchi",
       "city": "Firenze",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401874836"
     },
     {
