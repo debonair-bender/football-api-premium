@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-20T04:12:24.563178+00:00",
+  "updatedAt": "2026-12-20T17:00:15.267067+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2573,9 +2573,9 @@
       "awayTeam": "Arezzo",
       "stadium": "Stadio Nicola Ceravolo",
       "city": "Catanzaro",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899486"
     },
     {
@@ -2588,9 +2588,9 @@
       "awayTeam": "Virtus Entella",
       "stadium": "Stadio Renzo Barbera",
       "city": "Palermo",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 3,
+      "awayScore": 0,
       "espnId": "401899480"
     },
     {

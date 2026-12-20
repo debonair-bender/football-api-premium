@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-20T13:21:13.045942Z",
+  "generatedAt": "2026-12-20T17:00:16.180540Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-20T11:48:13.128166+00:00",
+    "calendarUpdatedAt": "2026-12-20T17:00:14.160603+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -2192,9 +2192,9 @@
       "kickoffUtc": "2026-12-20T11:30:00Z",
       "round": 16,
       "venue": "Stadio Artemio Franchi",
-      "status": "LIVE",
+      "status": "FINISHED",
       "homeScore": 1,
-      "awayScore": 0,
+      "awayScore": 3,
       "minute": null,
       "broadcasts": [
         {
@@ -2221,9 +2221,9 @@
       "kickoffUtc": "2026-12-20T14:00:00Z",
       "round": 16,
       "venue": "Stadio Olimpico Grande Torino",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": [
         {
@@ -2250,9 +2250,9 @@
       "kickoffUtc": "2026-12-20T14:00:00Z",
       "round": 16,
       "venue": "Stadio Pier Luigi Penzo",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 2,
       "minute": null,
       "broadcasts": []
     },
