@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-20T22:25:12.047561Z",
+  "generatedAt": "2026-12-21T02:08:08.806064Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-20T21:15:40.084682+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
     ],
-    "epgUpdatedAt": "2026-12-20T22:25:10.701717Z",
+    "epgUpdatedAt": "2026-12-21T02:08:06.986649Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
@@ -2196,22 +2196,7 @@
       "homeScore": 1,
       "awayScore": 3,
       "minute": null,
-      "broadcasts": [
-        {
-          "programmeId": "8ad6bdfaca3c80aaeae5707b",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-20T11:00:00Z",
-          "endUtc": "2026-12-20T13:45:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - ZONA DAZN",
-          "channelAliases": [
-            "Zona DAZN",
-            "Zona DAZN 1"
-          ]
-        }
-      ]
+      "broadcasts": []
     },
     {
       "id": "serie-a:2026-2027:186250",
@@ -2225,22 +2210,7 @@
       "homeScore": 1,
       "awayScore": 0,
       "minute": null,
-      "broadcasts": [
-        {
-          "programmeId": "693858c9388d4a68b765aa6e",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-20T13:45:00Z",
-          "endUtc": "2026-12-20T15:55:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - ZONA DAZN",
-          "channelAliases": [
-            "Zona DAZN",
-            "Zona DAZN 1"
-          ]
-        }
-      ]
+      "broadcasts": []
     },
     {
       "id": "serie-a:2026-2027:186252",
@@ -2268,46 +2238,7 @@
       "homeScore": 0,
       "awayScore": 2,
       "minute": null,
-      "broadcasts": [
-        {
-          "programmeId": "b9bb947c0b86bb701bdd2151",
-          "channelId": "SkySport251.it",
-          "startUtc": "2026-12-20T16:00:00Z",
-          "endUtc": "2026-12-20T20:15:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - Sky Sport 251",
-          "channelAliases": []
-        },
-        {
-          "programmeId": "6c8ff6b53d08c385d9de9dd0",
-          "channelId": "SkySport4K.it",
-          "startUtc": "2026-12-20T16:55:00Z",
-          "endUtc": "2026-12-20T19:00:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - Sky Sport 4K",
-          "channelAliases": [
-            "Sky Sport 4K"
-          ]
-        },
-        {
-          "programmeId": "0640196d9fcae528e42a211a",
-          "channelId": "SkySportCalcio.it",
-          "startUtc": "2026-12-20T16:55:00Z",
-          "endUtc": "2026-12-20T19:00:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - Sky Sport Calcio",
-          "channelAliases": [
-            "Sky Sport Calcio",
-            "Sky Calcio"
-          ]
-        }
-      ]
+      "broadcasts": []
     },
     {
       "id": "serie-a:2026-2027:186248",
@@ -2321,22 +2252,7 @@
       "homeScore": 2,
       "awayScore": 2,
       "minute": null,
-      "broadcasts": [
-        {
-          "programmeId": "ba2dc31eb63e0b32ec1c6bcd",
-          "channelId": "ZONADAZN.it",
-          "startUtc": "2026-12-20T18:30:00Z",
-          "endUtc": "2026-12-20T23:30:00Z",
-          "broadcastType": "live",
-          "confidence": "high",
-          "evidence": "teams_in_title_and_time",
-          "channelName": "IT - ZONA DAZN",
-          "channelAliases": [
-            "Zona DAZN",
-            "Zona DAZN 1"
-          ]
-        }
-      ]
+      "broadcasts": []
     },
     {
       "id": "serie-a:2026-2027:186254",
