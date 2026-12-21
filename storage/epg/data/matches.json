@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:08:06.986649Z",
+  "updatedAt": "2026-12-21T08:56:35.891053Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -14,21 +14,12 @@
       "broadcasts": []
     },
     {
-      "fixtureId": "serie-b:202690",
-      "calendarId": "202690",
+      "fixtureId": "serie-b:202696",
+      "calendarId": "202696",
       "competition": "serie-b",
-      "homeTeam": "Sampdoria",
-      "awayTeam": "Hellas Verona",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202691",
-      "calendarId": "202691",
-      "competition": "serie-b",
-      "homeTeam": "Cesena",
-      "awayTeam": "Pisa",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
+      "homeTeam": "Modena",
+      "awayTeam": "Palermo",
+      "kickoffUtc": "2026-12-27T11:30:00Z",
       "broadcasts": []
     },
     {
@@ -59,15 +50,6 @@
       "broadcasts": []
     },
     {
-      "fixtureId": "serie-b:202696",
-      "calendarId": "202696",
-      "competition": "serie-b",
-      "homeTeam": "Modena",
-      "awayTeam": "Palermo",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "broadcasts": []
-    },
-    {
       "fixtureId": "serie-b:202697",
       "calendarId": "202697",
       "competition": "serie-b",
@@ -92,6 +74,24 @@
       "homeTeam": "Mantova",
       "awayTeam": "Padova",
       "kickoffUtc": "2026-12-27T14:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-b:202691",
+      "calendarId": "202691",
+      "competition": "serie-b",
+      "homeTeam": "Cesena",
+      "awayTeam": "Pisa",
+      "kickoffUtc": "2026-12-27T16:15:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-b:202690",
+      "calendarId": "202690",
+      "competition": "serie-b",
+      "homeTeam": "Sampdoria",
+      "awayTeam": "Hellas Verona",
+      "kickoffUtc": "2026-12-27T18:30:00Z",
       "broadcasts": []
     }
   ]
