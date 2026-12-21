@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-20T21:15:40.084682+00:00",
+  "updatedAt": "2026-12-21T04:42:38.352098+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2289,7 +2289,7 @@
       "awayTeam": "Napoli",
       "stadium": "New Balance Arena",
       "city": "Bergamo",
-      "status": "LIVE",
+      "status": "FINISHED",
       "homeScore": 2,
       "awayScore": 2,
       "espnId": "401874777"

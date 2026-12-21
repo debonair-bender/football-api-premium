@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-20T21:15:40.755513+00:00",
+  "updatedAt": "2026-12-21T04:42:38.935924+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2609,32 +2609,19 @@
       "espnId": "401899478"
     },
     {
-      "id": "202690",
-      "timestamp": 1798380000,
+      "id": "202696",
+      "timestamp": 1798371000,
       "date": "2026-12-27",
-      "time": "14:00",
+      "time": "11:30",
       "round": 19,
-      "homeTeam": "Sampdoria",
-      "awayTeam": "Hellas Verona",
-      "stadium": "STADIO LUIGI FERRARIS",
-      "city": "GENOA",
-      "status": "DA GIOCARE",
+      "homeTeam": "Modena",
+      "awayTeam": "Palermo",
+      "stadium": "Alberto Braglia",
+      "city": "Modena",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "202691",
-      "timestamp": 1798380000,
-      "date": "2026-12-27",
-      "time": "14:00",
-      "round": 19,
-      "homeTeam": "Cesena",
-      "awayTeam": "Pisa",
-      "stadium": "STADIO DINO MANUZZI",
-      "city": "CESENA",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899473"
     },
     {
       "id": "202692",
@@ -2644,11 +2631,12 @@
       "round": 19,
       "homeTeam": "Cremonese",
       "awayTeam": "Ascoli",
-      "stadium": "STADIO GIOVANNI ZINI",
-      "city": "CREMONA",
-      "status": "DA GIOCARE",
+      "stadium": "Stadio Giovanni Zini",
+      "city": "Cremona",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899475"
     },
     {
       "id": "202693",
@@ -2658,11 +2646,12 @@
       "round": 19,
       "homeTeam": "Virtus Entella",
       "awayTeam": "Benevento",
-      "stadium": "STADIO COMUNALE",
-      "city": "CHIAVARI",
-      "status": "DA GIOCARE",
+      "stadium": "Comunale Aldo Gastaldi",
+      "city": "Chiavari",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899470"
     },
     {
       "id": "202695",
@@ -2672,25 +2661,12 @@
       "round": 19,
       "homeTeam": "Arezzo",
       "awayTeam": "Vicenza Virtus",
-      "stadium": "CITTA DI AREZZO",
-      "city": "AREZZO",
-      "status": "DA GIOCARE",
+      "stadium": "Stadio Città di Arezzo",
+      "city": "Arezzo",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "202696",
-      "timestamp": 1798380000,
-      "date": "2026-12-27",
-      "time": "14:00",
-      "round": 19,
-      "homeTeam": "Modena",
-      "awayTeam": "Palermo",
-      "stadium": "STADIO ALBERTO BRAGLIA",
-      "city": "MODENA",
-      "status": "DA GIOCARE",
-      "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899479"
     },
     {
       "id": "202697",
@@ -2700,11 +2676,12 @@
       "round": 19,
       "homeTeam": "Sudtirol",
       "awayTeam": "Carrarese",
-      "stadium": "STADIO MARCO DRUSO",
-      "city": "BOLZANO",
-      "status": "DA GIOCARE",
+      "stadium": "Stadio Druso",
+      "city": "Bolzano",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899471"
     },
     {
       "id": "202698",
@@ -2714,11 +2691,12 @@
       "round": 19,
       "homeTeam": "Catanzaro",
       "awayTeam": "Empoli",
-      "stadium": "STADIO NICOLA CERAVOLO",
-      "city": "CATANZARO",
-      "status": "DA GIOCARE",
+      "stadium": "Stadio Nicola Ceravolo",
+      "city": "Catanzaro",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899477"
     },
     {
       "id": "202699",
@@ -2728,11 +2706,42 @@
       "round": 19,
       "homeTeam": "Mantova",
       "awayTeam": "Padova",
-      "stadium": "STADIO DANILO MARTELLI",
-      "city": "MANTOVA",
-      "status": "DA GIOCARE",
+      "stadium": "Stadio Danilo Martelli",
+      "city": "Mantova",
+      "status": "SCHEDULED",
       "homeScore": null,
-      "awayScore": null
+      "awayScore": null,
+      "espnId": "401899474"
+    },
+    {
+      "id": "202691",
+      "timestamp": 1798388100,
+      "date": "2026-12-27",
+      "time": "16:15",
+      "round": 19,
+      "homeTeam": "Cesena",
+      "awayTeam": "Pisa",
+      "stadium": "Estadio Dino Manuzzi",
+      "city": "Cesena",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899476"
+    },
+    {
+      "id": "202690",
+      "timestamp": 1798396200,
+      "date": "2026-12-27",
+      "time": "18:30",
+      "round": 19,
+      "homeTeam": "Sampdoria",
+      "awayTeam": "Hellas Verona",
+      "stadium": "Stadio Luigi Ferraris",
+      "city": "Genova",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401899472"
     },
     {
       "id": "202700",
