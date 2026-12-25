@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T17:47:52.935080Z",
+  "updatedAt": "2026-12-25T22:57:12.323281Z",
   "timezone": "Europe/Rome",
   "programmes": [
     {
@@ -34,24 +34,6 @@
       "categories": [
         "Sport",
         "Sports"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "92b3fc6accdb30b0f4e1a1a3",
-      "channelId": "raisport227.it",
-      "source": "it",
-      "startUtc": "2026-12-24T23:00:00Z",
-      "endUtc": "2026-12-25T01:23:00Z",
-      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
-      "subtitle": "",
-      "description": "St2026 11a giornata: Modena - Milano - Nell'11 giornata della SuperLega Credem Banca 2026-2027, Valsa Group Modena e Allianz Milano si affrontano in una nuova sfida del massimo campionato italiano di pallavolo maschile.",
-      "categories": [
-        "Intrattenimento"
       ],
       "competitions": [
         "serie-a"
@@ -3963,6 +3945,23 @@
       "competitions": [
         "serie-a"
       ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "8028a047940f2725779ba3f2",
+      "channelId": "raiyoyo5043.it",
+      "source": "it",
+      "startUtc": "2026-12-27T05:35:00Z",
+      "endUtc": "2026-12-27T05:50:00Z",
+      "title": "Barbapapa' - Una grande famiglia felice",
+      "subtitle": "",
+      "description": "Barbaforte e Barbottina si sfidano sulla neve. / Il robot pulitore costruito da Barbabravo dimostra una passione per il calcio.",
+      "categories": [
+        "Ragazzi e Musica",
+        "Cartoni Animati"
+      ],
+      "competitions": [],
       "broadcastType": "unknown",
       "matchEligible": true
     },
