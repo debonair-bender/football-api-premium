@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T22:56:53.213345Z",
+  "updatedAt": "2026-12-25T03:09:11.957054Z",
   "timezone": "Europe/Rome",
   "channels": [
     {
@@ -1202,6 +1202,15 @@
       "id": "SkySportMax.it",
       "names": [
         "IT - Sky Sport Max"
+      ],
+      "family": "sky-sport",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "SkySportMix.it",
+      "names": [
+        "IT - Sky Sport Mix"
       ],
       "family": "sky-sport",
       "source": "it",
