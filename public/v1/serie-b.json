@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-26T20:55:34.713986Z",
+  "generatedAt": "2026-12-26T21:31:47.697640Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-21T04:42:38.935924+00:00",
+    "calendarUpdatedAt": "2026-12-26T21:31:46.439339+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
@@ -2547,9 +2547,9 @@
       "kickoffUtc": "2026-12-26T16:15:00Z",
       "round": 19,
       "venue": "Partenio",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 6,
+      "awayScore": 0,
       "minute": null,
       "broadcasts": []
     },

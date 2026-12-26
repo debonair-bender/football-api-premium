@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-21T04:42:38.935924+00:00",
+  "updatedAt": "2026-12-26T21:31:46.439339+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2603,9 +2603,9 @@
       "awayTeam": "Juve Stabia",
       "stadium": "Partenio",
       "city": "Avellino",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 6,
+      "awayScore": 0,
       "espnId": "401899478"
     },
     {
