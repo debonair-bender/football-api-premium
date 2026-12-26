@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-26T16:26:28.017858Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-26T20:55:33.268694Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
