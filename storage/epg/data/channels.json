@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T07:16:48.714818Z",
+  "updatedAt": "2026-12-27T14:40:30.924119Z",
   "timezone": "Europe/Rome",
   "channels": [
     {
@@ -1028,6 +1028,15 @@
         "IT - Rai Yoyo"
       ],
       "family": "rai",
+      "source": "it",
+      "aliases": []
+    },
+    {
+      "id": "SkySport.it",
+      "names": [
+        "IT - Sky Sport"
+      ],
+      "family": "sky-sport",
       "source": "it",
       "aliases": []
     },
