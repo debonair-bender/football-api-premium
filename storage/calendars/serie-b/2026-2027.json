@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-26T21:31:46.439339+00:00",
+  "updatedAt": "2026-12-27T12:51:40.110422+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2618,9 +2618,9 @@
       "awayTeam": "Palermo",
       "stadium": "Alberto Braglia",
       "city": "Modena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 0,
+      "awayScore": 1,
       "espnId": "401899473"
     },
     {
