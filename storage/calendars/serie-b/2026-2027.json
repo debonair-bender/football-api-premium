@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-27T12:51:40.110422+00:00",
+  "updatedAt": "2026-12-27T21:58:16.366898+00:00",
   "matches": [
     {
       "id": "202519",
@@ -2618,8 +2618,8 @@
       "awayTeam": "Palermo",
       "stadium": "Alberto Braglia",
       "city": "Modena",
-      "status": "LIVE",
-      "homeScore": 0,
+      "status": "FINISHED",
+      "homeScore": 1,
       "awayScore": 1,
       "espnId": "401899473"
     },
@@ -2633,9 +2633,9 @@
       "awayTeam": "Ascoli",
       "stadium": "Stadio Giovanni Zini",
       "city": "Cremona",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899475"
     },
     {
@@ -2648,9 +2648,9 @@
       "awayTeam": "Benevento",
       "stadium": "Comunale Aldo Gastaldi",
       "city": "Chiavari",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899470"
     },
     {
@@ -2663,9 +2663,9 @@
       "awayTeam": "Vicenza Virtus",
       "stadium": "Stadio Città di Arezzo",
       "city": "Arezzo",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 1,
       "espnId": "401899479"
     },
     {
@@ -2678,9 +2678,9 @@
       "awayTeam": "Carrarese",
       "stadium": "Stadio Druso",
       "city": "Bolzano",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 3,
       "espnId": "401899471"
     },
     {
@@ -2693,9 +2693,9 @@
       "awayTeam": "Empoli",
       "stadium": "Stadio Nicola Ceravolo",
       "city": "Catanzaro",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 0,
+      "awayScore": 0,
       "espnId": "401899477"
     },
     {
@@ -2708,9 +2708,9 @@
       "awayTeam": "Padova",
       "stadium": "Stadio Danilo Martelli",
       "city": "Mantova",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 1,
+      "awayScore": 0,
       "espnId": "401899474"
     },
     {
@@ -2723,9 +2723,9 @@
       "awayTeam": "Pisa",
       "stadium": "Estadio Dino Manuzzi",
       "city": "Cesena",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 0,
       "espnId": "401899476"
     },
     {
@@ -2738,9 +2738,9 @@
       "awayTeam": "Hellas Verona",
       "stadium": "Stadio Luigi Ferraris",
       "city": "Genova",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 2,
+      "awayScore": 3,
       "espnId": "401899472"
     },
     {
