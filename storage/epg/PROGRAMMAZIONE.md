@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-27T00:51:11.217168Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-27T07:16:48.714818Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -23,16 +23,16 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 27/12 15:00 | Mantova - Padova | serie-b | Nessuna associazione |
 | 27/12 17:15 | Cesena - Pisa | serie-b | Nessuna associazione |
 | 27/12 19:30 | Sampdoria - Hellas Verona | serie-b | Nessuna associazione |
-| 03/01 18:30 | Cagliari - Genoa | serie-a | Nessuna associazione |
+| 02/01 12:30 | Cagliari - Genoa | serie-a | Nessuna associazione |
+| 02/01 15:00 | Fiorentina - Lazio | serie-a | Nessuna associazione |
+| 02/01 15:00 | Torino - Venezia | serie-a | Nessuna associazione |
+| 02/01 18:00 | AS Roma - Frosinone | serie-a | Nessuna associazione |
+| 02/01 20:45 | Monza - AC Milan | serie-a | Nessuna associazione |
 | 03/01 18:30 | Udinese - Atalanta | serie-a | Nessuna associazione |
-| 03/01 18:30 | AS Roma - Frosinone | serie-a | Nessuna associazione |
 | 03/01 18:30 | Bologna - Juventus | serie-a | Nessuna associazione |
-| 03/01 18:30 | Fiorentina - Lazio | serie-a | Nessuna associazione |
-| 03/01 18:30 | Torino - Venezia | serie-a | Nessuna associazione |
 | 03/01 18:30 | Inter - Sassuolo | serie-a | Nessuna associazione |
 | 03/01 18:30 | Parma - Napoli | serie-a | Nessuna associazione |
 | 03/01 18:30 | Como - Lecce | serie-a | Nessuna associazione |
-| 03/01 18:30 | Monza - AC Milan | serie-a | Nessuna associazione |
 
 ## Catalogo EPG filtrato
 
