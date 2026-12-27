@@ -1,90 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T19:49:17.551156Z",
+  "updatedAt": "2026-12-27T23:56:34.105754Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
-    {
-      "fixtureId": "serie-b:202696",
-      "calendarId": "202696",
-      "competition": "serie-b",
-      "homeTeam": "Modena",
-      "awayTeam": "Palermo",
-      "kickoffUtc": "2026-12-27T11:30:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202692",
-      "calendarId": "202692",
-      "competition": "serie-b",
-      "homeTeam": "Cremonese",
-      "awayTeam": "Ascoli",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202693",
-      "calendarId": "202693",
-      "competition": "serie-b",
-      "homeTeam": "Virtus Entella",
-      "awayTeam": "Benevento",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202695",
-      "calendarId": "202695",
-      "competition": "serie-b",
-      "homeTeam": "Arezzo",
-      "awayTeam": "Vicenza Virtus",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202697",
-      "calendarId": "202697",
-      "competition": "serie-b",
-      "homeTeam": "Sudtirol",
-      "awayTeam": "Carrarese",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202698",
-      "calendarId": "202698",
-      "competition": "serie-b",
-      "homeTeam": "Catanzaro",
-      "awayTeam": "Empoli",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202699",
-      "calendarId": "202699",
-      "competition": "serie-b",
-      "homeTeam": "Mantova",
-      "awayTeam": "Padova",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202691",
-      "calendarId": "202691",
-      "competition": "serie-b",
-      "homeTeam": "Cesena",
-      "awayTeam": "Pisa",
-      "kickoffUtc": "2026-12-27T16:15:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-b:202690",
-      "calendarId": "202690",
-      "competition": "serie-b",
-      "homeTeam": "Sampdoria",
-      "awayTeam": "Hellas Verona",
-      "kickoffUtc": "2026-12-27T18:30:00Z",
-      "broadcasts": []
-    },
     {
       "fixtureId": "serie-a:186254",
       "calendarId": "186254",
