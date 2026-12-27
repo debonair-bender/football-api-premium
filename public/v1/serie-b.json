@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competition": "serie-b",
   "season": "2026-2027",
-  "generatedAt": "2026-12-27T14:40:32.227150Z",
+  "generatedAt": "2026-12-27T19:49:19.499195Z",
   "sources": {
     "calendarUpdatedAt": "2026-12-27T12:51:40.110422+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.875235+00:00",
       "2026-11-25T00:07:02.885246+00:00"
     ],
-    "epgUpdatedAt": "2026-12-27T14:40:30.924119Z",
+    "epgUpdatedAt": "2026-12-27T19:49:17.551156Z",
     "epgState": "ok",
     "epgCalendarState": "ok"
   },
