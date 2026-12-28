@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T23:56:34.105754Z",
+  "updatedAt": "2026-12-28T06:38:27.490847Z",
   "timezone": "Europe/Rome",
   "channels": [
     {
@@ -412,15 +412,6 @@
       "id": "skysporttennis.it",
       "names": [
         "IT - Sky Sport Tennis"
-      ],
-      "family": "sky-sport",
-      "source": "it",
-      "aliases": []
-    },
-    {
-      "id": "skysportuno.it",
-      "names": [
-        "IT - Sky Sport Uno"
       ],
       "family": "sky-sport",
       "source": "it",

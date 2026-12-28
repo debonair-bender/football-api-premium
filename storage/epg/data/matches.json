@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T23:56:34.105754Z",
+  "updatedAt": "2026-12-28T06:38:27.490847Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -50,39 +50,21 @@
       "broadcasts": []
     },
     {
-      "fixtureId": "serie-a:186255",
-      "calendarId": "186255",
-      "competition": "serie-a",
-      "homeTeam": "Udinese",
-      "awayTeam": "Atalanta",
-      "kickoffUtc": "2027-01-03T17:30:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-a:186257",
-      "calendarId": "186257",
-      "competition": "serie-a",
-      "homeTeam": "Bologna",
-      "awayTeam": "Juventus",
-      "kickoffUtc": "2027-01-03T17:30:00Z",
-      "broadcasts": []
-    },
-    {
       "fixtureId": "serie-a:186260",
       "calendarId": "186260",
       "competition": "serie-a",
       "homeTeam": "Inter",
       "awayTeam": "Sassuolo",
-      "kickoffUtc": "2027-01-03T17:30:00Z",
+      "kickoffUtc": "2027-01-03T11:30:00Z",
       "broadcasts": []
     },
     {
-      "fixtureId": "serie-a:186261",
-      "calendarId": "186261",
+      "fixtureId": "serie-a:186255",
+      "calendarId": "186255",
       "competition": "serie-a",
-      "homeTeam": "Parma",
-      "awayTeam": "Napoli",
-      "kickoffUtc": "2027-01-03T17:30:00Z",
+      "homeTeam": "Udinese",
+      "awayTeam": "Atalanta",
+      "kickoffUtc": "2027-01-03T14:00:00Z",
       "broadcasts": []
     },
     {
@@ -91,7 +73,25 @@
       "competition": "serie-a",
       "homeTeam": "Como",
       "awayTeam": "Lecce",
-      "kickoffUtc": "2027-01-03T17:30:00Z",
+      "kickoffUtc": "2027-01-03T14:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186261",
+      "calendarId": "186261",
+      "competition": "serie-a",
+      "homeTeam": "Parma",
+      "awayTeam": "Napoli",
+      "kickoffUtc": "2027-01-03T17:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186257",
+      "calendarId": "186257",
+      "competition": "serie-a",
+      "homeTeam": "Bologna",
+      "awayTeam": "Juventus",
+      "kickoffUtc": "2027-01-03T19:45:00Z",
       "broadcasts": []
     }
   ]
