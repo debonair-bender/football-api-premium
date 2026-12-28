@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T06:38:27.490847Z",
+  "updatedAt": "2026-12-28T17:51:20.616048Z",
   "timezone": "Europe/Rome",
   "programmes": [
     {
@@ -413,24 +413,6 @@
       "categories": [
         "Sport",
         "Sports"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
-      "id": "9fae04d5ae5176a85ed5c79e",
-      "channelId": "raisport227.it",
-      "source": "it",
-      "startUtc": "2026-12-28T05:00:00Z",
-      "endUtc": "2026-12-28T07:35:00Z",
-      "title": "Pallavolo: Serie A Femminile",
-      "subtitle": "",
-      "description": "Pallavolo. Serie A1 Tigota': Busto Arsizio-Conegliano -1a g.ta.",
-      "categories": [
-        "Intrattenimento"
       ],
       "competitions": [
         "serie-a"
@@ -1240,14 +1222,14 @@
       "matchEligible": true
     },
     {
-      "id": "bc22db2604706ec958248ef7",
+      "id": "f8a102bf751ed6968483d7e3",
       "channelId": "raisport227.it",
       "source": "it",
       "startUtc": "2026-12-28T18:25:00Z",
       "endUtc": "2026-12-28T19:30:00Z",
-      "title": "Serie B",
+      "title": "BordoCampo 2026",
       "subtitle": "",
-      "description": "BordoCampo - Settimanale dedicato interamente alla cadetteria: sintesi, gol, interviste e analisi approfondite sui protagonisti del torneo di Serie B.",
+      "description": "St2026 BordoCampo del 28/12/2026 - Settimanale dedicato interamente alla cadetteria: sintesi, gol, interviste e analisi approfondite sui protagonisti del torneo di Serie B.",
       "categories": [
         "Intrattenimento"
       ],
@@ -1490,24 +1472,6 @@
       "matchEligible": true
     },
     {
-      "id": "15a4b8c81af8857d68fc6802",
-      "channelId": "raisport227.it",
-      "source": "it",
-      "startUtc": "2026-12-28T22:30:00Z",
-      "endUtc": "2026-12-29T00:10:00Z",
-      "title": "Pallavolo: Serie A Femminile",
-      "subtitle": "",
-      "description": "Pallavolo. Serie A1 Tigota': Busto Arsizio-Conegliano -1a g.ta.",
-      "categories": [
-        "Intrattenimento"
-      ],
-      "competitions": [
-        "serie-a"
-      ],
-      "broadcastType": "unknown",
-      "matchEligible": true
-    },
-    {
       "id": "0f03c7df471e2a68ee42c8ad",
       "channelId": "skysportcalcio.it",
       "source": "it",
@@ -1599,14 +1563,14 @@
       "matchEligible": true
     },
     {
-      "id": "8e2388e2094e78db4084fe6a",
+      "id": "8b4509ca01e976d4263eb171",
       "channelId": "raisport227.it",
       "source": "it",
       "startUtc": "2026-12-29T00:10:00Z",
       "endUtc": "2026-12-29T02:45:00Z",
-      "title": "Pallavolo: Serie A Maschile",
+      "title": "Stag. 2026 - Pallavolo: Serie A Maschile",
       "subtitle": "",
-      "description": "Pallavolo. Super Lega Credem Banca: Cisterna-Trentino - 1a g.ta.",
+      "description": "St2026 12a giornata: Milano - Monza - L'Allianz Cloud ospita il derby lombardo tra Allianz Milano e Vero Volley Monza, valido per la prima giornata del girone di ritorno della SuperLega Credem Banca 2026-2027. I padroni di casa cercano...",
       "categories": [
         "Intrattenimento"
       ],
@@ -2609,6 +2573,23 @@
       "matchEligible": true
     },
     {
+      "id": "c0b7242f0a9a00943a8e8fae",
+      "channelId": "raiyoyo5043.it",
+      "source": "it",
+      "startUtc": "2026-12-29T18:10:00Z",
+      "endUtc": "2026-12-29T18:15:00Z",
+      "title": "Team Nuggets - Una classe scatenata! - Stag. 1 Ep. 29 - Giochiamo a calcio o alla famiglia?",
+      "subtitle": "",
+      "description": "St1 Ep29 Giochiamo a calcio o alla famiglia? - Karla e Buzz decidono di sfidare Pomo e Pedro ad una interessantissima partita a calcio. Nonostante le due non riescano inizialmente ad avere la meglio, capiranno come fare per far gol piu' facilme...",
+      "categories": [
+        "Ragazzi e Musica",
+        "Cartoni Animati"
+      ],
+      "competitions": [],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "fb34eafdf2d4febd928514a8",
       "channelId": "skysportmix.it",
       "source": "it",
@@ -3554,6 +3535,24 @@
       "matchEligible": true
     },
     {
+      "id": "7ca2d10d18425d80974349e0",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-30T10:00:00Z",
+      "endUtc": "2026-12-30T12:35:00Z",
+      "title": "Pallavolo: Serie A Maschile",
+      "subtitle": "",
+      "description": "Pallavolo. Super Lega Credem Banca: Cisterna-Trentino - 1a g.ta.",
+      "categories": [
+        "Intrattenimento"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
       "id": "e448e4d8ad3445283c7a7563",
       "channelId": "event-24220",
       "source": "it",
@@ -4223,6 +4222,24 @@
       "categories": [
         "Sport",
         "Sports"
+      ],
+      "competitions": [
+        "serie-a"
+      ],
+      "broadcastType": "unknown",
+      "matchEligible": true
+    },
+    {
+      "id": "278b19e87998b84be7cb7b1f",
+      "channelId": "raisport227.it",
+      "source": "it",
+      "startUtc": "2026-12-30T19:20:00Z",
+      "endUtc": "2026-12-30T22:00:00Z",
+      "title": "Pallavolo: Serie A Maschile",
+      "subtitle": "",
+      "description": "Pallavolo. Super Lega Credem Banca: Cisterna-Trentino - 1a g.ta.",
+      "categories": [
+        "Intrattenimento"
       ],
       "competitions": [
         "serie-a"

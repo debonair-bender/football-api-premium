@@ -1,6 +1,6 @@
 # Programmazione calcio
 
-Ultima acquisizione riuscita: 2026-12-28T06:38:27.490847Z. Orari: Europe/Rome.
+Ultima acquisizione riuscita: 2026-12-28T17:51:20.616048Z. Orari: Europe/Rome.
 
 Solo Sky Calcio, Sky Sport, DAZN/Zona DAZN, TV8 e RAI secondo config.json.
 
@@ -52,7 +52,6 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 28/12 05:30 | 28/12 06:00 | IT - Sky Sport Legend | Vialli | unknown |  |
 | 28/12 06:00 | 28/12 12:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 28/12 06:00 | 28/12 08:35 | IT - RAI Sport | Pallavolo: Serie A Femminile | unknown | serie-a |
-| 28/12 06:00 | 28/12 08:35 | IT - RAI Sport 227 | Pallavolo: Serie A Femminile | unknown | serie-a |
 | 28/12 06:00 | 28/12 10:00 | IT - Sky Sport 251 | No Game Today | unknown |  |
 | 28/12 06:00 | 28/12 10:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
 | 28/12 06:00 | 28/12 10:00 | IT - Sky Sport 256 | No Game Today | unknown |  |
@@ -98,7 +97,7 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 28/12 19:00 | 28/12 20:50 | IT - Sky Sport NBA | Virtus Bologna -  Derthona Basket Lega Basket Serie A | unknown | serie-a |
 | 28/12 19:15 | 28/12 19:45 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
 | 28/12 19:20 | 28/12 21:00 | IT - Sky Sport Legend | Barcellona - Man Utd 2011 | unknown | champions-league |
-| 28/12 19:25 | 28/12 20:30 | IT - RAI Sport 227 | Serie B | unknown | serie-b |
+| 28/12 19:25 | 28/12 20:30 | IT - RAI Sport 227 | BordoCampo 2026 | unknown | serie-b |
 | 28/12 20:00 | 28/12 20:30 | IT - Sky Sport Calcio | Regine D'inghilterra Le Italiane In Wsl | unknown |  |
 | 28/12 20:30 | 28/12 22:30 | IT - Sky Sport Calcio | Crystal Palace - Arsenal | unknown |  |
 | 28/12 20:40 | 28/12 21:00 | IT - Sky Sport F1 | Ep.15 | unknown | serie-a |
@@ -112,13 +111,12 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 28/12 22:55 | 28/12 23:20 | IT - Rai Gulp 5042 | La Compagnia dei Celestini - Stag. 2 Ep. 5 - Un match per Machos | unknown |  |
 | 28/12 23:00 | 28/12 23:30 | IT - Sky Sport Calcio | Golden Boy 2026 | unknown |  |
 | 28/12 23:30 | 29/12 01:10 | IT - RAI Sport | Pallavolo: Serie A Femminile | unknown | serie-a |
-| 28/12 23:30 | 29/12 01:10 | IT - RAI Sport 227 | Pallavolo: Serie A Femminile | unknown | serie-a |
 | 28/12 23:30 | 29/12 00:00 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
 | 29/12 00:00 | 29/12 06:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 29/12 00:00 | 29/12 00:30 | IT - Sky Sport Calcio | Champions League: Messi tutti i gol | unknown | champions-league |
 | 29/12 00:30 | 29/12 02:15 | IT - Sky Sport Calcio | Milan - Inter | unknown |  |
 | 29/12 01:10 | 29/12 03:45 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
-| 29/12 01:10 | 29/12 03:45 | IT - RAI Sport 227 | Pallavolo: Serie A Maschile | unknown | serie-a |
+| 29/12 01:10 | 29/12 03:45 | IT - RAI Sport 227 | Stag. 2026 - Pallavolo: Serie A Maschile | unknown | serie-a |
 | 29/12 01:10 | 29/12 02:10 | IT - Sky Sport Legend | Ep. 1 | unknown |  |
 | 29/12 02:00 | 29/12 06:00 | IT - Sky Sport 251 | Next Game: Hull City - Leeds United on 2026-12-29 at 02:00PM EST | unknown |  |
 | 29/12 02:00 | 29/12 06:00 | IT - Sky Sport 255 | No Game Today | unknown |  |
@@ -174,6 +172,7 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 29/12 18:00 | 29/12 18:30 | IT - Sky Sport Calcio | Golden Boy 2026 | unknown |  |
 | 29/12 18:05 | 29/12 18:30 | IT - Rai Storia 5054 | La legge | unknown |  |
 | 29/12 18:30 | 29/12 19:00 | IT - Sky Sport Calcio | Speciale Ucl: Cammino Como 23/12/2026 | unknown | champions-league |
+| 29/12 19:10 | 29/12 19:15 | IT - Rai Yoyo 5043 | Team Nuggets - Una classe scatenata! - Stag. 1 Ep. 29 - Giochiamo a calcio o alla famiglia? | unknown |  |
 | 29/12 19:30 | 29/12 20:00 | IT - Sky Sport Mix | Il Toro Di Mondonico | unknown |  |
 | 29/12 20:00 | 30/12 00:00 | IT - Sky Sport 251 | Hull City - Leeds United | unknown |  |
 | 29/12 20:00 | 29/12 20:30 | IT - Sky Sport Calcio | Liverpool, Football and Music | unknown |  |
@@ -227,6 +226,7 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 30/12 10:30 | 30/12 12:15 | IT - Sky Sport Calcio | Juventus - Atalanta | unknown |  |
 | 30/12 10:30 | 30/12 12:00 | IT - Sky Sport Legend | Il Processo del 6 Dicembre 1993 | unknown |  |
 | 30/12 11:00 | 30/12 13:35 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
+| 30/12 11:00 | 30/12 13:35 | IT - RAI Sport 227 | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 30/12 12:00 | 30/12 18:00 | IT - ZONA DAZN 2 | Nessun evento in onda | unknown | serie-a |
 | 30/12 12:00 | 30/12 12:30 | IT - Sky Sport Legend | Vialli | unknown |  |
 | 30/12 12:00 | 30/12 14:30 | IT - Sky Sport Max | Conegliano - Novara CEV Champions League F | unknown | champions-league |
@@ -265,6 +265,7 @@ La voce 'unknown' indica che la guida non specifica diretta o replica.
 | 30/12 20:00 | 30/12 20:30 | IT - Sky Sport Calcio | Golden Boy 2026 | unknown |  |
 | 30/12 20:00 | 30/12 21:45 | IT - Sky Sport Legend | Quarti di finale di ritorno: Barcellona - Arsenal 06/04/10 | unknown | champions-league |
 | 30/12 20:20 | 30/12 23:00 | IT - RAI Sport | Pallavolo: Serie A Maschile | unknown | serie-a |
+| 30/12 20:20 | 30/12 23:00 | IT - RAI Sport 227 | Pallavolo: Serie A Maschile | unknown | serie-a |
 | 30/12 20:30 | 30/12 23:15 | IT - Sky Sport Calcio | 18ga Diretta Gol | live |  |
 | 30/12 21:00 | 31/12 00:30 | IT - Sky Sport 256 | Ipswich - Chelsea | unknown |  |
 | 30/12 21:15 | 30/12 23:15 | IT - Sky Sport Arena | Aston Villa - Liverpool | unknown |  |
