@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2026-12-29T18:03:33.228006Z",
+  "generatedAt": "2026-12-29T23:15:15.633248Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-28T05:24:01.164618+00:00",
+    "calendarUpdatedAt": "2026-12-29T23:15:14.432276+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -2395,6 +2395,48 @@
       "broadcasts": []
     },
     {
+      "id": "serie-a:2026-2027:186268",
+      "competition": "serie-a",
+      "homeTeam": "Genoa",
+      "awayTeam": "Monza",
+      "kickoffUtc": "2027-01-05T17:30:00Z",
+      "round": 18,
+      "venue": "Stadio Luigi Ferraris",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "minute": null,
+      "broadcasts": []
+    },
+    {
+      "id": "serie-a:2026-2027:186272",
+      "competition": "serie-a",
+      "homeTeam": "Venezia",
+      "awayTeam": "AS Roma",
+      "kickoffUtc": "2027-01-05T17:30:00Z",
+      "round": 18,
+      "venue": "Stadio Pier Luigi Penzo",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "minute": null,
+      "broadcasts": []
+    },
+    {
+      "id": "serie-a:2026-2027:186266",
+      "competition": "serie-a",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Fiorentina",
+      "kickoffUtc": "2027-01-05T19:45:00Z",
+      "round": 18,
+      "venue": "San Siro",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "minute": null,
+      "broadcasts": []
+    },
+    {
       "id": "serie-a:2026-2027:186264",
       "competition": "serie-a",
       "homeTeam": "Lazio",
@@ -2423,20 +2465,6 @@
       "broadcasts": []
     },
     {
-      "id": "serie-a:2026-2027:186266",
-      "competition": "serie-a",
-      "homeTeam": "AC Milan",
-      "awayTeam": "Fiorentina",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
-      "round": 18,
-      "venue": "",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "broadcasts": []
-    },
-    {
       "id": "serie-a:2026-2027:186267",
       "competition": "serie-a",
       "homeTeam": "Napoli",
@@ -2444,20 +2472,6 @@
       "kickoffUtc": "2027-01-06T17:30:00Z",
       "round": 18,
       "venue": "STADIO DIEGO ARMANDO MARADONA",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "broadcasts": []
-    },
-    {
-      "id": "serie-a:2026-2027:186268",
-      "competition": "serie-a",
-      "homeTeam": "Genoa",
-      "awayTeam": "Monza",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
-      "round": 18,
-      "venue": "STADIO LUIGI FERRARIS",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null,
@@ -2500,20 +2514,6 @@
       "kickoffUtc": "2027-01-06T17:30:00Z",
       "round": 18,
       "venue": "STADIO BENITO STIRPE",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "broadcasts": []
-    },
-    {
-      "id": "serie-a:2026-2027:186272",
-      "competition": "serie-a",
-      "homeTeam": "Venezia",
-      "awayTeam": "AS Roma",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
-      "round": 18,
-      "venue": "STADIO PIERLUIGI PENZO",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null,

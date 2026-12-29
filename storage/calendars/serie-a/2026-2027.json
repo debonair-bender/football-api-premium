@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-28T05:24:01.164618+00:00",
+  "updatedAt": "2026-12-29T23:15:14.432276+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2445,6 +2445,51 @@
       "espnId": "401875000"
     },
     {
+      "id": "186268",
+      "timestamp": 1799170200,
+      "date": "2027-01-05",
+      "time": "17:30",
+      "round": 18,
+      "homeTeam": "Genoa",
+      "awayTeam": "Monza",
+      "stadium": "Stadio Luigi Ferraris",
+      "city": "Genova",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401875126"
+    },
+    {
+      "id": "186272",
+      "timestamp": 1799170200,
+      "date": "2027-01-05",
+      "time": "17:30",
+      "round": 18,
+      "homeTeam": "Venezia",
+      "awayTeam": "AS Roma",
+      "stadium": "Stadio Pier Luigi Penzo",
+      "city": "Venezia",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401875099"
+    },
+    {
+      "id": "186266",
+      "timestamp": 1799178300,
+      "date": "2027-01-05",
+      "time": "19:45",
+      "round": 18,
+      "homeTeam": "AC Milan",
+      "awayTeam": "Fiorentina",
+      "stadium": "San Siro",
+      "city": "Milano",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401875034"
+    },
+    {
       "id": "186264",
       "timestamp": 1799256600,
       "date": "2027-01-06",
@@ -2473,20 +2518,6 @@
       "awayScore": null
     },
     {
-      "id": "186266",
-      "timestamp": 1799256600,
-      "date": "2027-01-06",
-      "time": "17:30",
-      "round": 18,
-      "homeTeam": "AC Milan",
-      "awayTeam": "Fiorentina",
-      "stadium": "",
-      "city": "MILAN",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "186267",
       "timestamp": 1799256600,
       "date": "2027-01-06",
@@ -2496,20 +2527,6 @@
       "awayTeam": "Cagliari",
       "stadium": "STADIO DIEGO ARMANDO MARADONA",
       "city": "NAPLES",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "186268",
-      "timestamp": 1799256600,
-      "date": "2027-01-06",
-      "time": "17:30",
-      "round": 18,
-      "homeTeam": "Genoa",
-      "awayTeam": "Monza",
-      "stadium": "STADIO LUIGI FERRARIS",
-      "city": "GENOA",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null
@@ -2552,20 +2569,6 @@
       "awayTeam": "Bologna",
       "stadium": "STADIO BENITO STIRPE",
       "city": "FROSINONE",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "186272",
-      "timestamp": 1799256600,
-      "date": "2027-01-06",
-      "time": "17:30",
-      "round": 18,
-      "homeTeam": "Venezia",
-      "awayTeam": "AS Roma",
-      "stadium": "STADIO PIERLUIGI PENZO",
-      "city": "VENICE",
       "status": "TO BE PLAYED",
       "homeScore": null,
       "awayScore": null
