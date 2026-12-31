@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-30T23:24:26.316440+00:00",
+  "updatedAt": "2026-12-31T23:16:16.405479+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2550,34 +2550,6 @@
       "espnId": "401874843"
     },
     {
-      "id": "186265",
-      "timestamp": 1799256600,
-      "date": "2027-01-06",
-      "time": "17:30",
-      "round": 18,
-      "homeTeam": "Sassuolo",
-      "awayTeam": "Udinese",
-      "stadium": "",
-      "city": "REGGIO EMILIA",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "186267",
-      "timestamp": 1799256600,
-      "date": "2027-01-06",
-      "time": "17:30",
-      "round": 18,
-      "homeTeam": "Napoli",
-      "awayTeam": "Cagliari",
-      "stadium": "STADIO DIEGO ARMANDO MARADONA",
-      "city": "NAPLES",
-      "status": "TO BE PLAYED",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "186264",
       "timestamp": 1799264700,
       "date": "2027-01-06",
@@ -2591,6 +2563,36 @@
       "homeScore": null,
       "awayScore": null,
       "espnId": "401874778"
+    },
+    {
+      "id": "186265",
+      "timestamp": 1799343000,
+      "date": "2027-01-07",
+      "time": "17:30",
+      "round": 18,
+      "homeTeam": "Sassuolo",
+      "awayTeam": "Udinese",
+      "stadium": "Mapei Stadium",
+      "city": "Reggio Emilia",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401874999"
+    },
+    {
+      "id": "186267",
+      "timestamp": 1799351100,
+      "date": "2027-01-07",
+      "time": "19:45",
+      "round": 18,
+      "homeTeam": "Napoli",
+      "awayTeam": "Cagliari",
+      "stadium": "Stadio Diego Armando Maradona",
+      "city": "Napoli",
+      "status": "SCHEDULED",
+      "homeScore": null,
+      "awayScore": null,
+      "espnId": "401874787"
     },
     {
       "id": "186274",
