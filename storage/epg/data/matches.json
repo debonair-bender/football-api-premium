@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T21:26:38.964168Z",
+  "updatedAt": "2026-12-31T02:44:01.774732Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -122,12 +122,39 @@
       "broadcasts": []
     },
     {
-      "fixtureId": "serie-a:186264",
-      "calendarId": "186264",
+      "fixtureId": "serie-a:186269",
+      "calendarId": "186269",
       "competition": "serie-a",
-      "homeTeam": "Lazio",
-      "awayTeam": "Inter",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
+      "homeTeam": "Juventus",
+      "awayTeam": "Torino",
+      "kickoffUtc": "2027-01-06T11:30:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186271",
+      "calendarId": "186271",
+      "competition": "serie-a",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Bologna",
+      "kickoffUtc": "2027-01-06T14:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186273",
+      "calendarId": "186273",
+      "competition": "serie-a",
+      "homeTeam": "Lecce",
+      "awayTeam": "Parma",
+      "kickoffUtc": "2027-01-06T14:00:00Z",
+      "broadcasts": []
+    },
+    {
+      "fixtureId": "serie-a:186270",
+      "calendarId": "186270",
+      "competition": "serie-a",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Como",
+      "kickoffUtc": "2027-01-06T17:00:00Z",
       "broadcasts": []
     },
     {
@@ -149,39 +176,12 @@
       "broadcasts": []
     },
     {
-      "fixtureId": "serie-a:186269",
-      "calendarId": "186269",
+      "fixtureId": "serie-a:186264",
+      "calendarId": "186264",
       "competition": "serie-a",
-      "homeTeam": "Juventus",
-      "awayTeam": "Torino",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-a:186270",
-      "calendarId": "186270",
-      "competition": "serie-a",
-      "homeTeam": "Atalanta",
-      "awayTeam": "Como",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-a:186271",
-      "calendarId": "186271",
-      "competition": "serie-a",
-      "homeTeam": "Frosinone",
-      "awayTeam": "Bologna",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-a:186273",
-      "calendarId": "186273",
-      "competition": "serie-a",
-      "homeTeam": "Lecce",
-      "awayTeam": "Parma",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
+      "homeTeam": "Lazio",
+      "awayTeam": "Inter",
+      "kickoffUtc": "2027-01-06T19:45:00Z",
       "broadcasts": []
     }
   ]
