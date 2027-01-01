@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T18:47:47.953320Z",
+  "updatedAt": "2027-01-01T00:37:50.874703Z",
   "timezone": "Europe/Rome",
   "calendarState": "ok",
   "matches": [
@@ -158,12 +158,21 @@
       "broadcasts": []
     },
     {
+      "fixtureId": "serie-a:186264",
+      "calendarId": "186264",
+      "competition": "serie-a",
+      "homeTeam": "Lazio",
+      "awayTeam": "Inter",
+      "kickoffUtc": "2027-01-06T19:45:00Z",
+      "broadcasts": []
+    },
+    {
       "fixtureId": "serie-a:186265",
       "calendarId": "186265",
       "competition": "serie-a",
       "homeTeam": "Sassuolo",
       "awayTeam": "Udinese",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
+      "kickoffUtc": "2027-01-07T17:30:00Z",
       "broadcasts": []
     },
     {
@@ -172,16 +181,7 @@
       "competition": "serie-a",
       "homeTeam": "Napoli",
       "awayTeam": "Cagliari",
-      "kickoffUtc": "2027-01-06T17:30:00Z",
-      "broadcasts": []
-    },
-    {
-      "fixtureId": "serie-a:186264",
-      "calendarId": "186264",
-      "competition": "serie-a",
-      "homeTeam": "Lazio",
-      "awayTeam": "Inter",
-      "kickoffUtc": "2027-01-06T19:45:00Z",
+      "kickoffUtc": "2027-01-07T19:45:00Z",
       "broadcasts": []
     }
   ]
