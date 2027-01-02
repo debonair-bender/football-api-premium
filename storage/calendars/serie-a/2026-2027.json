@@ -2,7 +2,7 @@
   "competition": "Serie A",
   "season": "2026/2027",
   "total": 380,
-  "updatedAt": "2026-12-31T23:16:16.405479+00:00",
+  "updatedAt": "2027-01-02T13:15:24.920975+00:00",
   "matches": [
     {
       "id": "186094",
@@ -2304,9 +2304,9 @@
       "awayTeam": "Genoa",
       "stadium": "Unipol Domus",
       "city": "Cagliari",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 2,
+      "awayScore": 1,
       "espnId": "401875057"
     },
     {

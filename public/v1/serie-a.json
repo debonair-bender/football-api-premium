@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "competition": "serie-a",
   "season": "2026-2027",
-  "generatedAt": "2027-01-02T06:20:18.414375Z",
+  "generatedAt": "2027-01-02T13:15:26.670946Z",
   "sources": {
-    "calendarUpdatedAt": "2026-12-31T23:16:16.405479+00:00",
+    "calendarUpdatedAt": "2027-01-02T13:15:24.920975+00:00",
     "liveUpdatedAt": [
       "2026-11-25T00:07:02.018085+00:00",
       "2026-11-25T00:07:02.030271+00:00"
@@ -2262,9 +2262,9 @@
       "kickoffUtc": "2027-01-02T11:30:00Z",
       "round": 17,
       "venue": "Unipol Domus",
-      "status": "SCHEDULED",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 2,
+      "awayScore": 1,
       "minute": null,
       "broadcasts": []
     },
